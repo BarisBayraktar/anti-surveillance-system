@@ -1337,7 +1337,7 @@
      "name": "Breezy Weather",
      "url": "https://github.com/breezy-weather/breezy-weather",
      "license": "LGPL-3.0-only",
-     "pick": false,
+     "pick": true,
      "note": "Android weather app with many selectable sources (Open-Meteo and others), widgets and alerts; no ads or trackers (F-Droid, IzzyOnDroid)",
      "class": "weak copyleft"
     }
