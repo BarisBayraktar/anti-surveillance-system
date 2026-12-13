@@ -13,7 +13,7 @@ category** with its license. The same data drives the install warning and
 | 2. Block trackers everywhere | [Portmaster](https://safing.io) (Windows, GNU/Linux), [LuLu](https://objective-see.org/products/lulu.html) (macOS) | [BlockAds](https://github.com/pass-with-high-score/blockads-android) or [RethinkDNS](https://rethinkdns.com) (Android), encrypted-DNS profile (iOS) |
 | 3. Cut OS telemetry | [WinUtil](https://github.com/ChrisTitusTech/winutil) or `os/windows/harden.ps1`; `os/macos/harden.sh` | `os/android/harden.sh`; `os/ios/README.md` |
 | 4. Messaging | [Signal](https://signal.org), [SimpleX](https://simplex.chat) or [Jami](https://jami.net) | [Signal](https://signal.org) / [Molly](https://molly.im), [SimpleX](https://simplex.chat) or [Jami](https://jami.net) |
-| 5. Passwords + 2FA | [KeePassXC](https://keepassxc.org) or [Bitwarden](https://bitwarden.com) | [KeePassDX](https://www.keepassdx.com), [Aegis](https://getaegis.app) / [Stratum](https://stratumauth.com) |
+| 5. Passwords + 2FA | [KeePassXC](https://keepassxc.org), [Bitwarden](https://bitwarden.com) or [Proton Pass](https://proton.me/pass) | [KeePassDX](https://www.keepassdx.com), [Bitwarden](https://bitwarden.com) or [Proton Pass](https://proton.me/pass); [Aegis](https://getaegis.app) / [Stratum](https://stratumauth.com) for 2FA codes |
 | 6. Hide your IP | [Mullvad VPN](https://mullvad.net) or [Tor Browser](https://www.torproject.org) | [Orbot](https://orbot.app) (always-on, block without VPN) |
 | 7. Email aliases | [DuckDuckGo Email Protection](https://duckduckgo.com/email/), [Firefox Relay](https://relay.firefox.com), [SimpleLogin / Proton Pass](https://simplelogin.io) or [addy.io](https://addy.io): a different address for every site | same services (apps / browser extensions) |
 
