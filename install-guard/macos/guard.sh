@@ -42,7 +42,10 @@ for v in cat["vendors"]:
     for cid in v["categories"]:
         c = cats[cid]
         lines.append(f"{c['name']}:")
-        lines += [f"   {a['name']}  {a['license']} ({a['class']})" for a in c["alternatives"][:3]]
+        # A vendor's "suggest" list picks the alternatives shown first.
+        sug = v.get("suggest", [])
+        alts = sorted(c["alternatives"], key=lambda a: (sug.index(a["name"]) if a["name"] in sug else len(sug)))
+        lines += [f"   {a['name']}  {a['license']} ({a['class']})" for a in alts[:3]]
     print(g["title"] + "\t" + v["name"] + "\t" + "\n".join(lines).replace("\\", "\\\\").replace('"', '\\"'))
     break
 PY

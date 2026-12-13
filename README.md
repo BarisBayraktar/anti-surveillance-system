@@ -14,11 +14,12 @@ reach: apps, OS telemetry, smart TVs and phones.
            os/windows/kernel-anticheat.ps1   report / firewall / disable / restore ring-0 anti-cheat
            os/macos  os/android  os/ios      telemetry packs, Orbot (Tor) setup, encrypted-DNS profile
  install   install-guard/             factual privacy warning before installing from surveillance vendors
-           catalog/ALTERNATIVES.md    33 categories, 142 alternatives, license-classed
+           catalog/ALTERNATIVES.md    35 categories, 186 alternatives, license-classed
  brokers   brokers/                   getting existing data deleted (BADBOOL, DROP, GDPR)
 ```
 
 What's planned, and what each OS can and can't do: [ROADMAP.md](ROADMAP.md).
+Not sure where to start? See [RECOMMENDED-SOFTWARE.md](RECOMMENDED-SOFTWARE.md).
 
 ## Build
 
@@ -94,7 +95,7 @@ Every script saves the old values first and has an undo.
 
 ## Install guard (`install-guard/`)
 
-When you start an installer from one of 28 vendors (Google, Meta, Amazon, X,
+When you start an installer from one of 29 vendors (Google, Meta, Amazon, X,
 Microsoft, ByteDance, Zoom, Adobe, Tencent and others), the guard shows:
 
 > The software you are about to install is not respecting you, it just works for oligarchs who control it! Are you sure?
@@ -149,5 +150,4 @@ the scripts above. The v1 extension, lists and README are in `legacy/`.
 
 GPL-3.0-or-later (`COPYING`). Future network components will be
 AGPL-3.0-or-later. No CLA: see [CONTRIBUTING.md](CONTRIBUTING.md).
-Third-party tools referenced: WinUtil (MIT, invoked, not bundled), BADBOOL
-(CC BY-NC-SA 4.0, linked, not bundled).
+Third-party tools referenced: WinUtil (MIT, invoked, not bundled).

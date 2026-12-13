@@ -37,7 +37,9 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 - [Photos](#photos)
 - [AI assistants](#ai)
 - [Code editor & hosting](#code)
+- [Math & scientific computing](#science)
 - [Graphics & design](#graphics)
+- [CAD & 3D design](#cad)
 - [Video & streaming](#video_edit)
 - [PDF](#pdf)
 - [Antivirus / 'security suites'](#antivirus)
@@ -56,9 +58,12 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 |---|---|---|---|
 | [Firefox + arkenfox user.js](https://github.com/arkenfox/user.js) | MPL-2.0 | weak copyleft | hardened prefs; or use integrations/firefox policies |
 | [LibreWolf](https://librewolf.net) | MPL-2.0 | weak copyleft | Firefox, hardened out of the box |
+| [GNU IceCat](https://www.gnu.org/software/gnuzilla/) | MPL-2.0 | weak copyleft | GNU's Firefox ESR fork, ships only free software |
+| [Zen Browser](https://zen-browser.app) | MPL-2.0 | weak copyleft | Firefox-based, vertical tabs and workspaces |
 | [Mullvad Browser](https://mullvad.net/browser) | MPL-2.0 | weak copyleft | Tor Browser's anti-fingerprinting without Tor |
 | [Tor Browser](https://www.torproject.org) | MPL-2.0 | weak copyleft | strongest anonymity |
 | [ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) | BSD-3-Clause | permissive | if you need Chromium |
+| [Helium](https://helium.computer) | GPL-3.0-only | copyleft | Chromium-based (ungoogled-chromium), uBlock Origin built in |
 | [IronFox](https://gitlab.com/ironfox-oss/IronFox) | MPL-2.0 | weak copyleft | hardened Firefox for Android |
 | [Cromite](https://github.com/uazo/cromite) | GPL-3.0-only | copyleft | hardened Chromium for Android |
 
@@ -72,6 +77,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [SearXNG](https://docs.searxng.org) | AGPL-3.0-or-later | copyleft | self-hostable metasearch; public instances at searx.space |
 | [Mojeek](https://www.mojeek.com) | proprietary | proprietary | independent index, no tracking |
 | [Kagi](https://kagi.com) | service | service | paid, no ads |
+| [DuckDuckGo](https://duckduckgo.com) | service | service | no search history or profiling; results largely from Bing; shows contextual (non-tracking) ads |
 
 <a id="email"></a>
 ## Email
@@ -80,8 +86,9 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 
 | | License | Class | Notes |
 |---|---|---|---|
-| [Proton Mail](https://proton.me/mail) | GPL-3.0-only | copyleft | E2EE, open-source clients; clients GPL; the service itself is hosted |
-| [Tuta](https://tuta.com) | GPL-3.0-only | copyleft | E2EE, open-source clients; clients GPL; hosted service |
+| [Proton Mail](https://proton.me/mail) | GPL-3.0-only | copyleft | E2EE hosted service; clients GPL |
+| [Tuta](https://tuta.com) | GPL-3.0-only | copyleft | E2EE hosted service; clients GPL |
+| [Aster Mail](https://astermail.org) | AGPL-3.0-only | copyleft | E2EE hosted service; clients AGPL, IMAP/SMTP bridge; new (2026) |
 | [Posteo](https://posteo.de) | service | service | cheap, anonymous payment |
 | [mailbox.org](https://mailbox.org) | service | service | full suite, PGP |
 | [Thunderbird](https://www.thunderbird.net) | MPL-2.0 | weak copyleft | desktop + Android client |
@@ -95,9 +102,15 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | | License | Class | Notes |
 |---|---|---|---|
 | [Signal](https://signal.org) | AGPL-3.0-only | copyleft | E2EE by default, minimal metadata |
+| [Molly](https://molly.im) | AGPL-3.0-only | copyleft | hardened Signal fork for Android: encrypted local database, optional no-Google (FOSS) build |
 | [SimpleX Chat](https://simplex.chat) | AGPL-3.0-only | copyleft | no user identifiers at all |
+| [Session](https://getsession.org) | GPL-3.0-only | copyleft | no phone number, messages routed over an onion network |
 | [Element (Matrix)](https://element.io) | AGPL-3.0-only | copyleft | federated, Discord/Slack replacement |
+| [Fluxer](https://fluxer.com) | AGPL-3.0-only | copyleft | Discord-style servers, voice and video; self-hostable |
+| [Stoat](https://stoat.chat) | AGPL-3.0-only | copyleft | Discord alternative (formerly Revolt); self-hostable |
 | [Briar](https://briarproject.org) | GPL-3.0-only | copyleft | peer-to-peer, works offline over Bluetooth/Wi-Fi |
+| [Jami](https://jami.net) | GPL-3.0-or-later | copyleft | GNU package, peer-to-peer (no servers), chat + audio/video calls, no phone number |
+| [Delta Chat](https://delta.chat) | GPL-3.0-only | copyleft | E2EE chat over email or chatmail servers, no phone number |
 | [Conversations / Gajim (XMPP)](https://conversations.im) | GPL-3.0-only | copyleft | federated |
 | [Zulip](https://zulip.com) | Apache-2.0 | permissive | team chat, self-hostable |
 | [Mattermost](https://mattermost.com) | AGPL-3.0-only | copyleft | Slack replacement, self-hostable |
@@ -137,7 +150,10 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [FreeTube](https://freetubeapp.io) | AGPL-3.0-only | copyleft | desktop, local subscriptions |
 | [NewPipe](https://newpipe.net) | GPL-3.0-or-later | copyleft | Android, no Google account |
 | [Tubular](https://github.com/polymorphicshade/Tubular) | GPL-3.0-or-later | copyleft | NewPipe fork with SponsorBlock |
+| [LibreTube](https://libretube.dev) | GPL-3.0-only | copyleft | Android, plays through Piped proxies so Google never sees your IP |
 | [Invidious](https://invidious.io) | AGPL-3.0-only | copyleft | web front-end |
+| [Framatube](https://framatube.org) | service | service | PeerTube instance run by the non-profit Framasoft (PeerTube's developers) |
+| [Odysee](https://odysee.com) | service | service | hosted video platform (LBRY protocol); web client MIT-licensed |
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Unlicense | permissive | download for offline viewing |
 
 <a id="maps"></a>
@@ -175,6 +191,8 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [OnlyOffice](https://www.onlyoffice.com) | AGPL-3.0-only | copyleft | best .docx/.xlsx fidelity |
 | [CryptPad](https://cryptpad.org) | AGPL-3.0-or-later | copyleft | E2EE collaborative docs in the browser |
 | [Collabora Online](https://www.collaboraoffice.com) | MPL-2.0 | weak copyleft | LibreOffice for Nextcloud |
+| [WordCraft](https://getartcraft.com/apps/wordcraft) | Apache-2.0 | permissive | word processor in Rust; early: v0.x, started autumn 2026, nightly builds |
+| [GridCraft](https://github.com/storytold/gridcraft) | Apache-2.0 | permissive | spreadsheet in Rust; early: v0.x, started autumn 2026, nightly builds |
 
 <a id="notes"></a>
 ## Notes & knowledge
@@ -184,9 +202,11 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | | License | Class | Notes |
 |---|---|---|---|
 | [Joplin](https://joplinapp.org) | AGPL-3.0-or-later | copyleft | E2EE sync, Markdown |
+| [Notesnook](https://notesnook.com) | GPL-3.0-only | copyleft | E2EE sync, Evernote/Notion replacement, self-hostable sync server |
 | [Logseq](https://logseq.com) | AGPL-3.0-only | copyleft | outliner, local files |
 | [Trilium Notes](https://github.com/TriliumNext/Notes) | AGPL-3.0-only | copyleft | hierarchical knowledge base |
 | [Standard Notes](https://standardnotes.com) | AGPL-3.0-only | copyleft | E2EE |
+| [Obsidian](https://obsidian.md) | proprietary | proprietary | closed source, but local-only: notes are plain Markdown files on your disk, no account needed; optional paid Sync is E2EE |
 
 <a id="passwords"></a>
 ## Password manager
@@ -197,7 +217,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 |---|---|---|---|
 | [KeePassXC](https://keepassxc.org) | GPL-3.0-only | copyleft | offline, desktop |
 | [KeePassDX](https://www.keepassdx.com) | GPL-3.0-or-later | copyleft | Android, same database format |
-| [Bitwarden](https://bitwarden.com) | GPL-3.0-only | copyleft | synced; self-host with Vaultwarden; clients GPL, server AGPL; self-host with Vaultwarden |
+| [Bitwarden](https://bitwarden.com) | GPL-3.0-only | copyleft | synced; clients GPL, server AGPL; self-host with Vaultwarden |
 | [Proton Pass](https://proton.me/pass) | GPL-3.0-only | copyleft | E2EE, aliases |
 
 <a id="2fa"></a>
@@ -208,6 +228,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | | License | Class | Notes |
 |---|---|---|---|
 | [Aegis](https://getaegis.app) | GPL-3.0-only | copyleft | Android, encrypted local vault |
+| [Stratum](https://stratumauth.com) | GPL-3.0-only | copyleft | Android + Wear OS (formerly Authenticator Pro), encrypted backups, imports from other apps |
 | [Ente Auth](https://ente.io/auth) | AGPL-3.0-only | copyleft | cross-platform, E2EE backup |
 | [2FAS](https://2fas.com) | GPL-3.0-only | copyleft | iOS + Android |
 
@@ -238,6 +259,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [OpenSnitch](https://github.com/evilsocket/opensnitch) | GPL-3.0-only | copyleft | Linux, interactive per-app firewall |
 | [LuLu](https://objective-see.org/products/lulu.html) | GPL-3.0-only | copyleft | macOS outbound firewall |
 | [simplewall](https://github.com/henrypp/simplewall) | GPL-3.0-only | copyleft | Windows Filtering Platform front-end |
+| [BlockAds](https://github.com/pass-with-high-score/blockads-android) | GPL-3.0-only | copyleft | Android system-wide ad/tracker blocking via local-VPN DNS, no root |
 | [RethinkDNS](https://rethinkdns.com) | Apache-2.0 | permissive | Android firewall + DNS, no root |
 | [NetGuard](https://netguard.me) | GPL-3.0-or-later | copyleft | Android per-app firewall, no root |
 
@@ -300,6 +322,9 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [mpv](https://mpv.io) | GPL-2.0-or-later | copyleft | minimal, scriptable |
 | [Jellyfin](https://jellyfin.org) | GPL-2.0-only | copyleft | Plex replacement, no account |
 | [Kodi](https://kodi.tv) | GPL-2.0-or-later | copyleft | home-theatre front-end |
+| [Syncplay](https://syncplay.pl) | Apache-2.0 | permissive | watch together in sync over mpv/VLC/MPC, replaces Teleparty-style party features |
+| [Nuvio](https://nuvio.tv) | GPL-3.0-only | copyleft | media hub for Android, Android TV, webOS/Tizen (desktop in alpha); content comes from add-ons you choose |
+| [Stremio](https://www.stremio.com) | mixed | mixed (distribution) | core MIT, apps GPL, but the bundled streaming server is closed source and sync needs an account; content comes from add-ons you choose |
 
 <a id="music"></a>
 ## Music
@@ -310,6 +335,8 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 |---|---|---|---|
 | [Navidrome](https://www.navidrome.org) | GPL-3.0-only | copyleft | self-hosted music streaming |
 | [Strawberry](https://www.strawberrymusicplayer.org) | GPL-3.0-or-later | copyleft | desktop library player |
+| [Elisa](https://apps.kde.org/elisa/) | LGPL-3.0-or-later | weak copyleft | KDE music player, simple local library |
+| [fooyin](https://fooyin.org) | GPL-3.0-only | copyleft | customisable desktop music player (foobar2000-style) |
 | [Funkwhale](https://www.funkwhale.audio) | AGPL-3.0-only | copyleft | federated music/podcasts |
 | [Bandcamp](https://bandcamp.com) | proprietary | proprietary | buy DRM-free from artists |
 | [AntennaPod](https://antennapod.org) | GPL-3.0-or-later | copyleft | podcasts on Android |
@@ -345,11 +372,28 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 
 | | License | Class | Notes |
 |---|---|---|---|
+| [Zed](https://zed.dev) | GPL-3.0-or-later | copyleft | fast native editor; turn off telemetry and AI features in settings |
+| [Kate](https://kate-editor.org) | LGPL-2.0-or-later | weak copyleft | KDE editor |
+| [GNU Emacs](https://www.gnu.org/software/emacs/) | GPL-3.0-or-later | copyleft | extensible editor, GNU project |
 | [VSCodium](https://vscodium.com) | MIT | permissive | VS Code without Microsoft telemetry |
 | [Neovim](https://neovim.io) | Apache-2.0 | permissive | terminal editor |
-| [Kate](https://kate-editor.org) | LGPL-2.0-or-later | weak copyleft | KDE editor |
 | [Forgejo](https://forgejo.org) | GPL-3.0-or-later | copyleft | self-hosted Git forge |
 | [Codeberg](https://codeberg.org) | service | service | non-profit Forgejo hosting |
+| [CodeFloe](https://codefloe.com) | service | service | community Forgejo hosting |
+| [GitLab CE](https://about.gitlab.com/install/?version=ce) | MIT | permissive | self-hosted Community Edition (not gitlab.com) |
+
+<a id="science"></a>
+## Math & scientific computing
+
+**Replaces:** MATLAB, Mathematica, SPSS
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [GNU Octave](https://octave.org) | GPL-3.0-or-later | copyleft | MATLAB-compatible language, runs most .m files |
+| [Scilab](https://www.scilab.org) | GPL-2.0-only | copyleft | numerical computing, Simulink-like Xcos |
+| [R](https://www.r-project.org) | GPL-2.0-or-later | copyleft | statistics (SPSS replacement) |
+| [Jupyter](https://jupyter.org) | BSD-3-Clause | permissive | notebooks for Python, Julia, R, Octave |
+| [Maxima](https://maxima.sourceforge.io) | GPL-2.0-only | copyleft | computer algebra (Mathematica-style symbolic math) |
 
 <a id="graphics"></a>
 ## Graphics & design
@@ -364,6 +408,21 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [darktable](https://www.darktable.org) | GPL-3.0-or-later | copyleft | RAW photo (Lightroom replacement) |
 | [Penpot](https://penpot.app) | MPL-2.0 | weak copyleft | Figma replacement, self-hostable |
 | [Blender](https://www.blender.org) | GPL-2.0-or-later | copyleft | 3D, VFX |
+| [ArtCraft](https://getartcraft.com) | Apache-2.0 | permissive | AI image/video crafting (2D + 3D staging); app is open source, but generation runs on cloud models, so prompts and images go to those providers |
+| [PhotoCraft](https://getartcraft.com/apps/photocraft) | Apache-2.0 | permissive | Photoshop-style editor in Rust; early: v0.x, started autumn 2026 |
+| [LightCraft](https://getartcraft.com/apps/lightcraft) | Apache-2.0 | permissive | non-destructive photo editor (Lightroom-style); early: v0.x, started autumn 2026, nightly builds |
+| [VectorCraft](https://getartcraft.com/apps/vectorcraft) | Apache-2.0 | permissive | vector art (Illustrator-style); early: v0.x, started autumn 2026, nightly builds |
+
+<a id="cad"></a>
+## CAD & 3D design
+
+**Replaces:** AutoCAD, Fusion 360, SolidWorks
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [FreeCAD](https://www.freecad.org) | LGPL-2.0-or-later | weak copyleft | parametric 3D CAD |
+| [LibreCAD](https://librecad.org) | GPL-2.0-only | copyleft | 2D drafting (AutoCAD-style) |
+| [CADCraft](https://github.com/storytold/cadcraft) | Apache-2.0 | permissive | CAD and drafting in Rust; early: v0.x, started autumn 2026, nightly builds |
 
 <a id="video_edit"></a>
 ## Video & streaming
@@ -376,6 +435,9 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [Shotcut](https://shotcut.org) | GPL-3.0-or-later | copyleft | simple editor |
 | [OBS Studio](https://obsproject.com) | GPL-2.0-or-later | copyleft | recording and streaming |
 | [Audacity](https://www.audacityteam.org) | GPL-3.0-only | copyleft | audio editing |
+| [Glaxnimate](https://glaxnimate.org) | GPL-3.0-or-later | copyleft | KDE vector animation & motion graphics (Lottie, SVG, GIF); After Effects-style |
+| [FilmCraft](https://getartcraft.com/apps/filmcraft) | Apache-2.0 | permissive | non-linear video editor in Rust; early: v0.x, started autumn 2026, nightly builds |
+| [EffectCraft](https://getartcraft.com/apps/effectcraft) | Apache-2.0 | permissive | motion graphics & compositing (After Effects-style); early: v0.x, started autumn 2026, nightly builds |
 
 <a id="pdf"></a>
 ## PDF
@@ -387,6 +449,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [Okular](https://okular.kde.org) | GPL-2.0-or-later | copyleft | read, annotate, sign |
 | [SumatraPDF](https://www.sumatrapdfreader.org) | GPL-3.0-only | copyleft | tiny Windows reader |
 | [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | MIT | permissive | self-hosted PDF toolbox |
+| [PdfCraft](https://getartcraft.com/apps/pdfcraft) | Apache-2.0 | permissive | PDF reader & editor in Rust; early: v0.x, started autumn 2026, nightly builds |
 
 <a id="antivirus"></a>
 ## Antivirus / 'security suites'
@@ -395,7 +458,6 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 
 | | License | Class | Notes |
 |---|---|---|---|
-| [Built-in Microsoft Defender](https://support.microsoft.com/windows/stay-protected-with-the-windows-security-app-2ae0363d-0ada-c064-8b56-6a39afb6a963) | proprietary | proprietary | sufficient on Windows; third-party suites add data collection (the FTC fined Avast in 2024 for selling browsing data) |
 | [ClamAV](https://www.clamav.net) | GPL-2.0-only | copyleft | on-demand scanning |
 
 <a id="gaming"></a>
@@ -485,3 +547,4 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | LastPass | LastPass | Proprietary software, Requires an online account, Sends telemetry by default | [passwords](#passwords) |
 | Plex | Plex | Proprietary software, Advertising business, Requires an online account, Sends telemetry by default | [media](#media) |
 | Apple (on Windows) | iTunes, iCloud, Apple Music | Proprietary software, Requires an online account, Sends telemetry by default | [music](#music), [cloud](#cloud) |
+| Autodesk | AutoCAD, Fusion 360, Autodesk, Maya, 3ds Max | Proprietary software, Requires an online account, Sends telemetry by default | [cad](#cad), [graphics](#graphics) |

@@ -25,6 +25,20 @@
      "class": "weak copyleft"
     },
     {
+     "name": "GNU IceCat",
+     "url": "https://www.gnu.org/software/gnuzilla/",
+     "license": "MPL-2.0",
+     "note": "GNU's Firefox ESR fork, ships only free software",
+     "class": "weak copyleft"
+    },
+    {
+     "name": "Zen Browser",
+     "url": "https://zen-browser.app",
+     "license": "MPL-2.0",
+     "note": "Firefox-based, vertical tabs and workspaces",
+     "class": "weak copyleft"
+    },
+    {
      "name": "Mullvad Browser",
      "url": "https://mullvad.net/browser",
      "license": "MPL-2.0",
@@ -44,6 +58,13 @@
      "license": "BSD-3-Clause",
      "note": "if you need Chromium",
      "class": "permissive"
+    },
+    {
+     "name": "Helium",
+     "url": "https://helium.computer",
+     "license": "GPL-3.0-only",
+     "note": "Chromium-based (ungoogled-chromium), uBlock Origin built in",
+     "class": "copyleft"
     },
     {
      "name": "IronFox",
@@ -89,6 +110,13 @@
      "license": "service",
      "note": "paid, no ads",
      "class": "service"
+    },
+    {
+     "name": "DuckDuckGo",
+     "url": "https://duckduckgo.com",
+     "license": "service",
+     "note": "no search history or profiling; results largely from Bing; shows contextual (non-tracking) ads",
+     "class": "service"
     }
    ]
   },
@@ -105,14 +133,21 @@
      "name": "Proton Mail",
      "url": "https://proton.me/mail",
      "license": "GPL-3.0-only",
-     "note": "E2EE, open-source clients; clients GPL; the service itself is hosted",
+     "note": "E2EE hosted service; clients GPL",
      "class": "copyleft"
     },
     {
      "name": "Tuta",
      "url": "https://tuta.com",
      "license": "GPL-3.0-only",
-     "note": "E2EE, open-source clients; clients GPL; hosted service",
+     "note": "E2EE hosted service; clients GPL",
+     "class": "copyleft"
+    },
+    {
+     "name": "Aster Mail",
+     "url": "https://astermail.org",
+     "license": "AGPL-3.0-only",
+     "note": "E2EE hosted service; clients AGPL, IMAP/SMTP bridge; new (2026)",
      "class": "copyleft"
     },
     {
@@ -165,10 +200,24 @@
      "class": "copyleft"
     },
     {
+     "name": "Molly",
+     "url": "https://molly.im",
+     "license": "AGPL-3.0-only",
+     "note": "hardened Signal fork for Android: encrypted local database, optional no-Google (FOSS) build",
+     "class": "copyleft"
+    },
+    {
      "name": "SimpleX Chat",
      "url": "https://simplex.chat",
      "license": "AGPL-3.0-only",
      "note": "no user identifiers at all",
+     "class": "copyleft"
+    },
+    {
+     "name": "Session",
+     "url": "https://getsession.org",
+     "license": "GPL-3.0-only",
+     "note": "no phone number, messages routed over an onion network",
      "class": "copyleft"
     },
     {
@@ -179,10 +228,38 @@
      "class": "copyleft"
     },
     {
+     "name": "Fluxer",
+     "url": "https://fluxer.com",
+     "license": "AGPL-3.0-only",
+     "note": "Discord-style servers, voice and video; self-hostable",
+     "class": "copyleft"
+    },
+    {
+     "name": "Stoat",
+     "url": "https://stoat.chat",
+     "license": "AGPL-3.0-only",
+     "note": "Discord alternative (formerly Revolt); self-hostable",
+     "class": "copyleft"
+    },
+    {
      "name": "Briar",
      "url": "https://briarproject.org",
      "license": "GPL-3.0-only",
      "note": "peer-to-peer, works offline over Bluetooth/Wi-Fi",
+     "class": "copyleft"
+    },
+    {
+     "name": "Jami",
+     "url": "https://jami.net",
+     "license": "GPL-3.0-or-later",
+     "note": "GNU package, peer-to-peer (no servers), chat + audio/video calls, no phone number",
+     "class": "copyleft"
+    },
+    {
+     "name": "Delta Chat",
+     "url": "https://delta.chat",
+     "license": "GPL-3.0-only",
+     "note": "E2EE chat over email or chatmail servers, no phone number",
      "class": "copyleft"
     },
     {
@@ -327,11 +404,32 @@
      "class": "copyleft"
     },
     {
+     "name": "LibreTube",
+     "url": "https://libretube.dev",
+     "license": "GPL-3.0-only",
+     "note": "Android, plays through Piped proxies so Google never sees your IP",
+     "class": "copyleft"
+    },
+    {
      "name": "Invidious",
      "url": "https://invidious.io",
      "license": "AGPL-3.0-only",
      "note": "web front-end",
      "class": "copyleft"
+    },
+    {
+     "name": "Framatube",
+     "url": "https://framatube.org",
+     "license": "service",
+     "note": "PeerTube instance run by the non-profit Framasoft (PeerTube's developers)",
+     "class": "service"
+    },
+    {
+     "name": "Odysee",
+     "url": "https://odysee.com",
+     "license": "service",
+     "note": "hosted video platform (LBRY protocol); web client MIT-licensed",
+     "class": "service"
     },
     {
      "name": "yt-dlp",
@@ -457,6 +555,20 @@
      "license": "MPL-2.0",
      "note": "LibreOffice for Nextcloud",
      "class": "weak copyleft"
+    },
+    {
+     "name": "WordCraft",
+     "url": "https://getartcraft.com/apps/wordcraft",
+     "license": "Apache-2.0",
+     "note": "word processor in Rust; early: v0.x, started autumn 2026, nightly builds",
+     "class": "permissive"
+    },
+    {
+     "name": "GridCraft",
+     "url": "https://github.com/storytold/gridcraft",
+     "license": "Apache-2.0",
+     "note": "spreadsheet in Rust; early: v0.x, started autumn 2026, nightly builds",
+     "class": "permissive"
     }
    ]
   },
@@ -475,6 +587,13 @@
      "url": "https://joplinapp.org",
      "license": "AGPL-3.0-or-later",
      "note": "E2EE sync, Markdown",
+     "class": "copyleft"
+    },
+    {
+     "name": "Notesnook",
+     "url": "https://notesnook.com",
+     "license": "GPL-3.0-only",
+     "note": "E2EE sync, Evernote/Notion replacement, self-hostable sync server",
      "class": "copyleft"
     },
     {
@@ -497,6 +616,13 @@
      "license": "AGPL-3.0-only",
      "note": "E2EE",
      "class": "copyleft"
+    },
+    {
+     "name": "Obsidian",
+     "url": "https://obsidian.md",
+     "license": "proprietary",
+     "note": "closed source, but local-only: notes are plain Markdown files on your disk, no account needed; optional paid Sync is E2EE",
+     "class": "proprietary"
     }
    ]
   },
@@ -527,7 +653,7 @@
      "name": "Bitwarden",
      "url": "https://bitwarden.com",
      "license": "GPL-3.0-only",
-     "note": "synced; self-host with Vaultwarden; clients GPL, server AGPL; self-host with Vaultwarden",
+     "note": "synced; clients GPL, server AGPL; self-host with Vaultwarden",
      "class": "copyleft"
     },
     {
@@ -553,6 +679,13 @@
      "url": "https://getaegis.app",
      "license": "GPL-3.0-only",
      "note": "Android, encrypted local vault",
+     "class": "copyleft"
+    },
+    {
+     "name": "Stratum",
+     "url": "https://stratumauth.com",
+     "license": "GPL-3.0-only",
+     "note": "Android + Wear OS (formerly Authenticator Pro), encrypted backups, imports from other apps",
      "class": "copyleft"
     },
     {
@@ -671,6 +804,13 @@
      "url": "https://github.com/henrypp/simplewall",
      "license": "GPL-3.0-only",
      "note": "Windows Filtering Platform front-end",
+     "class": "copyleft"
+    },
+    {
+     "name": "BlockAds",
+     "url": "https://github.com/pass-with-high-score/blockads-android",
+     "license": "GPL-3.0-only",
+     "note": "Android system-wide ad/tracker blocking via local-VPN DNS, no root",
      "class": "copyleft"
     },
     {
@@ -879,6 +1019,27 @@
      "license": "GPL-2.0-or-later",
      "note": "home-theatre front-end",
      "class": "copyleft"
+    },
+    {
+     "name": "Syncplay",
+     "url": "https://syncplay.pl",
+     "license": "Apache-2.0",
+     "note": "watch together in sync over mpv/VLC/MPC, replaces Teleparty-style party features",
+     "class": "permissive"
+    },
+    {
+     "name": "Nuvio",
+     "url": "https://nuvio.tv",
+     "license": "GPL-3.0-only",
+     "note": "media hub for Android, Android TV, webOS/Tizen (desktop in alpha); content comes from add-ons you choose",
+     "class": "copyleft"
+    },
+    {
+     "name": "Stremio",
+     "url": "https://www.stremio.com",
+     "license": "mixed",
+     "note": "core MIT, apps GPL, but the bundled streaming server is closed source and sync needs an account; content comes from add-ons you choose",
+     "class": "mixed (distribution)"
     }
    ]
   },
@@ -904,6 +1065,20 @@
      "url": "https://www.strawberrymusicplayer.org",
      "license": "GPL-3.0-or-later",
      "note": "desktop library player",
+     "class": "copyleft"
+    },
+    {
+     "name": "Elisa",
+     "url": "https://apps.kde.org/elisa/",
+     "license": "LGPL-3.0-or-later",
+     "note": "KDE music player, simple local library",
+     "class": "weak copyleft"
+    },
+    {
+     "name": "fooyin",
+     "url": "https://fooyin.org",
+     "license": "GPL-3.0-only",
+     "note": "customisable desktop music player (foobar2000-style)",
      "class": "copyleft"
     },
     {
@@ -1017,6 +1192,27 @@
    ],
    "alternatives": [
     {
+     "name": "Zed",
+     "url": "https://zed.dev",
+     "license": "GPL-3.0-or-later",
+     "note": "fast native editor; turn off telemetry and AI features in settings",
+     "class": "copyleft"
+    },
+    {
+     "name": "Kate",
+     "url": "https://kate-editor.org",
+     "license": "LGPL-2.0-or-later",
+     "note": "KDE editor",
+     "class": "weak copyleft"
+    },
+    {
+     "name": "GNU Emacs",
+     "url": "https://www.gnu.org/software/emacs/",
+     "license": "GPL-3.0-or-later",
+     "note": "extensible editor, GNU project",
+     "class": "copyleft"
+    },
+    {
      "name": "VSCodium",
      "url": "https://vscodium.com",
      "license": "MIT",
@@ -1031,13 +1227,6 @@
      "class": "permissive"
     },
     {
-     "name": "Kate",
-     "url": "https://kate-editor.org",
-     "license": "LGPL-2.0-or-later",
-     "note": "KDE editor",
-     "class": "weak copyleft"
-    },
-    {
      "name": "Forgejo",
      "url": "https://forgejo.org",
      "license": "GPL-3.0-or-later",
@@ -1050,6 +1239,66 @@
      "license": "service",
      "note": "non-profit Forgejo hosting",
      "class": "service"
+    },
+    {
+     "name": "CodeFloe",
+     "url": "https://codefloe.com",
+     "license": "service",
+     "note": "community Forgejo hosting",
+     "class": "service"
+    },
+    {
+     "name": "GitLab CE",
+     "url": "https://about.gitlab.com/install/?version=ce",
+     "license": "MIT",
+     "note": "self-hosted Community Edition (not gitlab.com)",
+     "class": "permissive"
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "name": "Math & scientific computing",
+   "replaces": [
+    "MATLAB",
+    "Mathematica",
+    "SPSS"
+   ],
+   "alternatives": [
+    {
+     "name": "GNU Octave",
+     "url": "https://octave.org",
+     "license": "GPL-3.0-or-later",
+     "note": "MATLAB-compatible language, runs most .m files",
+     "class": "copyleft"
+    },
+    {
+     "name": "Scilab",
+     "url": "https://www.scilab.org",
+     "license": "GPL-2.0-only",
+     "note": "numerical computing, Simulink-like Xcos",
+     "class": "copyleft"
+    },
+    {
+     "name": "R",
+     "url": "https://www.r-project.org",
+     "license": "GPL-2.0-or-later",
+     "note": "statistics (SPSS replacement)",
+     "class": "copyleft"
+    },
+    {
+     "name": "Jupyter",
+     "url": "https://jupyter.org",
+     "license": "BSD-3-Clause",
+     "note": "notebooks for Python, Julia, R, Octave",
+     "class": "permissive"
+    },
+    {
+     "name": "Maxima",
+     "url": "https://maxima.sourceforge.io",
+     "license": "GPL-2.0-only",
+     "note": "computer algebra (Mathematica-style symbolic math)",
+     "class": "copyleft"
     }
    ]
   },
@@ -1104,6 +1353,66 @@
      "license": "GPL-2.0-or-later",
      "note": "3D, VFX",
      "class": "copyleft"
+    },
+    {
+     "name": "ArtCraft",
+     "url": "https://getartcraft.com",
+     "license": "Apache-2.0",
+     "note": "AI image/video crafting (2D + 3D staging); app is open source, but generation runs on cloud models, so prompts and images go to those providers",
+     "class": "permissive"
+    },
+    {
+     "name": "PhotoCraft",
+     "url": "https://getartcraft.com/apps/photocraft",
+     "license": "Apache-2.0",
+     "note": "Photoshop-style editor in Rust; early: v0.x, started autumn 2026",
+     "class": "permissive"
+    },
+    {
+     "name": "LightCraft",
+     "url": "https://getartcraft.com/apps/lightcraft",
+     "license": "Apache-2.0",
+     "note": "non-destructive photo editor (Lightroom-style); early: v0.x, started autumn 2026, nightly builds",
+     "class": "permissive"
+    },
+    {
+     "name": "VectorCraft",
+     "url": "https://getartcraft.com/apps/vectorcraft",
+     "license": "Apache-2.0",
+     "note": "vector art (Illustrator-style); early: v0.x, started autumn 2026, nightly builds",
+     "class": "permissive"
+    }
+   ]
+  },
+  {
+   "id": "cad",
+   "name": "CAD & 3D design",
+   "replaces": [
+    "AutoCAD",
+    "Fusion 360",
+    "SolidWorks"
+   ],
+   "alternatives": [
+    {
+     "name": "FreeCAD",
+     "url": "https://www.freecad.org",
+     "license": "LGPL-2.0-or-later",
+     "note": "parametric 3D CAD",
+     "class": "weak copyleft"
+    },
+    {
+     "name": "LibreCAD",
+     "url": "https://librecad.org",
+     "license": "GPL-2.0-only",
+     "note": "2D drafting (AutoCAD-style)",
+     "class": "copyleft"
+    },
+    {
+     "name": "CADCraft",
+     "url": "https://github.com/storytold/cadcraft",
+     "license": "Apache-2.0",
+     "note": "CAD and drafting in Rust; early: v0.x, started autumn 2026, nightly builds",
+     "class": "permissive"
     }
    ]
   },
@@ -1143,6 +1452,27 @@
      "license": "GPL-3.0-only",
      "note": "audio editing",
      "class": "copyleft"
+    },
+    {
+     "name": "Glaxnimate",
+     "url": "https://glaxnimate.org",
+     "license": "GPL-3.0-or-later",
+     "note": "KDE vector animation & motion graphics (Lottie, SVG, GIF); After Effects-style",
+     "class": "copyleft"
+    },
+    {
+     "name": "FilmCraft",
+     "url": "https://getartcraft.com/apps/filmcraft",
+     "license": "Apache-2.0",
+     "note": "non-linear video editor in Rust; early: v0.x, started autumn 2026, nightly builds",
+     "class": "permissive"
+    },
+    {
+     "name": "EffectCraft",
+     "url": "https://getartcraft.com/apps/effectcraft",
+     "license": "Apache-2.0",
+     "note": "motion graphics & compositing (After Effects-style); early: v0.x, started autumn 2026, nightly builds",
+     "class": "permissive"
     }
    ]
   },
@@ -1173,6 +1503,13 @@
      "license": "MIT",
      "note": "self-hosted PDF toolbox",
      "class": "permissive"
+    },
+    {
+     "name": "PdfCraft",
+     "url": "https://getartcraft.com/apps/pdfcraft",
+     "license": "Apache-2.0",
+     "note": "PDF reader & editor in Rust; early: v0.x, started autumn 2026, nightly builds",
+     "class": "permissive"
     }
    ]
   },
@@ -1186,13 +1523,6 @@
     "McAfee"
    ],
    "alternatives": [
-    {
-     "name": "Built-in Microsoft Defender",
-     "url": "https://support.microsoft.com/windows/stay-protected-with-the-windows-security-app-2ae0363d-0ada-c064-8b56-6a39afb6a963",
-     "license": "proprietary",
-     "note": "sufficient on Windows; third-party suites add data collection (the FTC fined Avast in 2024 for selling browsing data)",
-     "class": "proprietary"
-    },
     {
      "name": "ClamAV",
      "url": "https://www.clamav.net",
@@ -1519,6 +1849,11 @@
     "proprietary",
     "account",
     "telemetry"
+   ],
+   "suggest": [
+    "Fluxer",
+    "Stoat",
+    "Element (Matrix)"
    ]
   },
   {
@@ -1840,6 +2175,26 @@
    "categories": [
     "music",
     "cloud"
+   ],
+   "flags": [
+    "proprietary",
+    "account",
+    "telemetry"
+   ]
+  },
+  {
+   "name": "Autodesk",
+   "signer": "Autodesk",
+   "apps": [
+    "AutoCAD",
+    "Fusion 360",
+    "Autodesk",
+    "Maya",
+    "3ds Max"
+   ],
+   "categories": [
+    "cad",
+    "graphics"
    ],
    "flags": [
     "proprietary",

@@ -13,14 +13,6 @@ have to be removed by request.
 | EU / EEA / UK | GDPR Art. 17 (erasure) and Art. 21 (objection) requests. Generators: [datarequests.org](https://www.datarequests.org), [My Data Done Right](https://www.mydatadoneright.eu) |
 | Search results | Google [Results About You](https://support.google.com/websearch/answer/12719076) |
 
-### Why BADBOOL is linked and not bundled
-
-BADBOOL is licensed **CC BY-NC-SA 4.0** (non-commercial, share-alike). That
-license isn't compatible with GPL-3.0, so its contents can't be copied into
-this project. Its author also asks people not to build apps on top of the list
-without long-term efficacy and security testing. Opt-out pages change often,
-and BADBOOL is the maintained source, so use it directly.
-
 ## Stop feeding them again
 
 - `trackerdb/brokers.toml` blocks broker data-management and identity-graph

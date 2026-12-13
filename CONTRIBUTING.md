@@ -17,10 +17,9 @@ edition. Instead, sign off each commit with the
 git commit -s
 ```
 
-Don't copy material whose license is incompatible with GPL-3.0. Examples:
-CC BY-NC-SA lists such as BADBOOL (link to it instead), and the EasyList
-filter text itself (corroborate against it with `tools/verify.py`, but don't
-import it).
+Don't copy material whose license is incompatible with GPL-3.0, such as the
+EasyList filter text itself (corroborate against it with `tools/verify.py`,
+but don't import it).
 
 ## TrackerDB changes
 

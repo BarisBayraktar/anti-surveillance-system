@@ -68,7 +68,10 @@ function Show-Warning($vendor, $path) {
     foreach ($cid in $vendor.categories) {
         $c = $Catalog.categories | Where-Object id -eq $cid
         $lines += "  $($c.name):"
-        foreach ($a in $c.alternatives | Select-Object -First 3) {
+        # A vendor's "suggest" list picks the alternatives shown first.
+        $picks = @($c.alternatives | Where-Object { $vendor.suggest -contains $_.name })
+        $picks += @($c.alternatives | Where-Object { $vendor.suggest -notcontains $_.name })
+        foreach ($a in $picks | Select-Object -First 3) {
             $lines += "      $($a.name)   $($a.license) ($($a.class))"
         }
     }
