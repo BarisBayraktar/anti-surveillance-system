@@ -16,7 +16,7 @@ reach: apps, OS telemetry, smart TVs and phones.
            os/windows/kernel-anticheat.ps1   report / firewall / disable / restore ring-0 anti-cheat
            os/macos  os/android  os/ios      telemetry packs, Orbot (Tor) setup, encrypted-DNS profile
  install   install-guard/             factual privacy warning before installing from surveillance vendors
-           catalog/ALTERNATIVES.md    39 categories, 216 alternatives, license-classed
+           catalog/ALTERNATIVES.md    41 categories, 236 alternatives, license-classed
  brokers   brokers/                   getting existing data deleted (BADBOOL, DROP, GDPR)
 ```
 

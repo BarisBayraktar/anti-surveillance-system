@@ -227,7 +227,7 @@ LICENSE_CLASSES = [
     ("weak copyleft", re.compile(r"^(LGPL|MPL|EPL)")),
     ("permissive", re.compile(r"^(MIT|BSD|Apache|ISC|Unlicense|Zlib)")),
     # licenses that restrict who may use the code: not OSI/FSF free software
-    ("source available", re.compile(r"^Anti-Capitalist")),
+    ("source available", re.compile(r"^(Anti-Capitalist|MEGA Limited Code)")),
 ]
 
 

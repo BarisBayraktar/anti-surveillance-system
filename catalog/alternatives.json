@@ -79,6 +79,14 @@
      "license": "GPL-3.0-only",
      "note": "hardened Chromium (Bromite successor) for Android, Windows and GNU/Linux",
      "class": "copyleft"
+    },
+    {
+     "name": "Vanadium",
+     "url": "https://github.com/GrapheneOS/Vanadium",
+     "license": "GPL-2.0-only",
+     "pick": false,
+     "note": "GrapheneOS's hardened Chromium browser and WebView; built for and bundled with GrapheneOS only",
+     "class": "copyleft"
     }
    ]
   },
@@ -234,6 +242,14 @@
      "class": "copyleft"
     },
     {
+     "name": "Nostr Mail (Nmail)",
+     "url": "https://nostrmail.org",
+     "license": "MIT",
+     "pick": false,
+     "note": "email over Nostr: your address is a key you own, not an account a provider can take away; reaches normal email through bridges. Web, Android, GNU/Linux; early (v0.x, 2026)",
+     "class": "permissive"
+    },
+    {
      "name": "Posteo",
      "url": "https://posteo.de",
      "license": "service",
@@ -248,11 +264,20 @@
      "class": "service"
     },
     {
+     "name": "Disroot",
+     "url": "https://disroot.org",
+     "license": "service",
+     "pick": false,
+     "note": "non-profit, donation-funded collective: email plus cloud, chat and more, built on free software",
+     "class": "service"
+    },
+    {
      "name": "Thunderbird",
      "url": "https://www.thunderbird.net",
      "license": "MPL-2.0",
      "note": "desktop + Android client",
-     "class": "weak copyleft"
+     "class": "weak copyleft",
+     "pick": true
     },
     {
      "name": "FairEmail",
@@ -691,12 +716,72 @@
      "pick": false
     },
     {
+     "name": "Filen",
+     "url": "https://filen.io",
+     "license": "AGPL-3.0-only",
+     "pick": false,
+     "note": "E2EE hosted cloud storage (Germany); clients AGPL for desktop, mobile, web and CLI",
+     "class": "copyleft"
+    },
+    {
      "name": "Cryptomator",
      "url": "https://cryptomator.org",
      "license": "GPL-3.0-only",
      "note": "encrypt files before any cloud",
      "class": "copyleft",
      "pick": true
+    },
+    {
+     "name": "MEGA",
+     "url": "https://mega.io",
+     "license": "MEGA Limited Code Licence",
+     "license_url": "https://github.com/meganz/MEGAsync/blob/master/LICENCE.md",
+     "class": "source available",
+     "pick": false,
+     "note": "E2EE cloud storage, generous free tier; apps are source-available for review only (SDK is BSD-2), not free software"
+    },
+    {
+     "name": "pCloud",
+     "url": "https://www.pcloud.com",
+     "license": "proprietary",
+     "pick": false,
+     "note": "Swiss cloud storage, lifetime plans; closed source, and end-to-end encryption only for the paid \"pCloud Encryption\" folder",
+     "class": "proprietary"
+    },
+    {
+     "name": "Icedrive",
+     "url": "https://icedrive.net",
+     "license": "proprietary",
+     "pick": false,
+     "note": "UK cloud storage with lifetime plans; closed source, and client-side (zero-knowledge) encryption only in the encrypted folder of paid plans",
+     "class": "proprietary"
+    }
+   ]
+  },
+  {
+   "id": "file_sharing",
+   "name": "File sharing & phone link",
+   "replaces": [
+    "AirDrop",
+    "Quick Share / Nearby Share",
+    "Microsoft Phone Link"
+   ],
+   "alternatives": [
+    {
+     "name": "LocalSend",
+     "url": "https://localsend.org",
+     "license": "Apache-2.0",
+     "pick": false,
+     "note": "send files between any of your devices on the local network: no internet, no account; Windows, macOS, GNU/Linux, Android, iOS",
+     "class": "permissive"
+    },
+    {
+     "name": "KDE Connect",
+     "url": "https://kdeconnect.kde.org",
+     "license": "GPL-2.0-or-later",
+     "pick": false,
+     "note": "links phone and computer: files, clipboard, notifications, media and remote input; GNU/Linux, Windows, macOS, Android, iOS",
+     "class": "copyleft"
     }
    ]
   },
@@ -853,6 +938,14 @@
      "note": "E2EE, aliases",
      "class": "copyleft",
      "pick": true
+    },
+    {
+     "name": "Have I Been Pwned",
+     "url": "https://haveibeenpwned.com",
+     "license": "service",
+     "pick": false,
+     "note": "free check whether your email or passwords appeared in data breaches; its Pwned Passwords check is built into Bitwarden and KeePassXC",
+     "class": "service"
     }
    ]
   },
@@ -1206,6 +1299,32 @@
    ]
   },
   {
+   "id": "phone_utils",
+   "name": "Phone utilities",
+   "replaces": [
+    "ad-filled flashlight, compass and ruler apps",
+    "Facebook birthday reminders"
+   ],
+   "alternatives": [
+    {
+     "name": "Omni",
+     "url": "https://github.com/FoedusProgramme/Omni",
+     "license": "GPL-3.0-only",
+     "pick": false,
+     "note": "Android toolbox: compass with coordinates, spirit level, ruler, adjustable flashlight; no ads or trackers (IzzyOnDroid)",
+     "class": "copyleft"
+    },
+    {
+     "name": "Birday",
+     "url": "https://github.com/m-i-n-a-r/birday",
+     "license": "GPL-3.0-only",
+     "pick": false,
+     "note": "Android birthday and event reminders, kept on your phone instead of Facebook or Google Calendar",
+     "class": "copyleft"
+    }
+   ]
+  },
+  {
    "id": "keyboard",
    "name": "Keyboard",
    "replaces": [
@@ -1267,7 +1386,8 @@
    "replaces": [
     "Plex",
     "Windows Media Player",
-    "iTunes"
+    "iTunes",
+    "TV Time"
    ],
    "alternatives": [
     {
@@ -1325,6 +1445,14 @@
      "note": "core MIT, apps GPL, but the bundled streaming server is closed source and sync needs an account; content comes from add-ons you choose",
      "class": "mixed (distribution)",
      "pick": true
+    },
+    {
+     "name": "Showly",
+     "url": "https://github.com/trakt/showly",
+     "license": "GPL-3.0-only",
+     "pick": true,
+     "note": "Android tracker for TV shows and movies you watch; syncs through a Trakt account, so your watch history lives on Trakt's servers",
+     "class": "copyleft"
     }
    ]
   },
@@ -1369,6 +1497,46 @@
      "note": "customisable desktop music player (foobar2000-style)",
      "class": "copyleft",
      "pick": true
+    },
+    {
+     "name": "OpenTune",
+     "url": "https://github.com/justshivv/Opentune",
+     "license": "GPL-3.0-only",
+     "pick": false,
+     "note": "Android; unofficial YouTube Music client: no ads, no Google account, synced lyrics, background play. Google can break unofficial clients at any time",
+     "class": "copyleft"
+    },
+    {
+     "name": "Metrolist",
+     "url": "https://github.com/MetrolistGroup/Metrolist",
+     "license": "GPL-3.0-only",
+     "pick": false,
+     "note": "Android, iOS and desktop; unofficial YouTube Music client: no ads, no Google account. Google can break unofficial clients at any time",
+     "class": "copyleft"
+    },
+    {
+     "name": "SimpMusic",
+     "url": "https://github.com/maxrave-dev/SimpMusic",
+     "license": "GPL-3.0-only",
+     "pick": false,
+     "note": "cross-platform; unofficial YouTube Music client: no ads, no Google account, SponsorBlock, lyrics. Google can break unofficial clients at any time",
+     "class": "copyleft"
+    },
+    {
+     "name": "InnerTune",
+     "url": "https://github.com/z-huang/InnerTune",
+     "license": "GPL-3.0-only",
+     "pick": false,
+     "note": "Android; unofficial YouTube Music client: no ads, no Google account (the project OpenTune and Metrolist grew from). Google can break unofficial clients at any time",
+     "class": "copyleft"
+    },
+    {
+     "name": "Harmony Music",
+     "url": "https://github.com/anandnet/Harmony-Music",
+     "license": "GPL-3.0-only",
+     "pick": false,
+     "note": "Android, Windows, GNU/Linux; unofficial YouTube Music client: no ads, no Google account. Google can break unofficial clients at any time",
+     "class": "copyleft"
     },
     {
      "name": "Funkwhale",
@@ -1437,6 +1605,14 @@
      "note": "carefully edited public-domain e-books",
      "pick": true,
      "class": "service"
+    },
+    {
+     "name": "Aftergleam",
+     "url": "https://aftergleam.app",
+     "license": "GPL-3.0-or-later",
+     "pick": false,
+     "note": "Android reader for new research papers: ranks them with a model trained on your phone, no account, nothing leaves the device (F-Droid)",
+     "class": "copyleft"
     },
     {
      "name": "KOReader",
@@ -1853,7 +2029,9 @@
    "id": "pdf",
    "name": "PDF",
    "replaces": [
-    "Adobe Acrobat Reader"
+    "Adobe Acrobat Reader",
+    "CamScanner",
+    "Adobe Scan"
    ],
    "alternatives": [
     {
@@ -1875,6 +2053,14 @@
      "url": "https://github.com/Stirling-Tools/Stirling-PDF",
      "license": "MIT",
      "note": "self-hosted PDF toolbox",
+     "class": "permissive"
+    },
+    {
+     "name": "OSS Document Scanner",
+     "url": "https://github.com/ossappscollective/OSS-DocumentScanner",
+     "license": "MIT",
+     "pick": false,
+     "note": "Android/iOS: scan documents and receipts to PDF with automatic edge detection, bulk scanning, offline (IzzyOnDroid)",
      "class": "permissive"
     },
     {

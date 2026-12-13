@@ -12,6 +12,7 @@ have to be removed by request.
 | California | [DROP portal](http://consumer.drop.privacy.ca.gov): one free request to 500+ registered brokers (CA Delete Act) |
 | EU / EEA / UK | GDPR Art. 17 (erasure) and Art. 21 (objection) requests. Generators: [datarequests.org](https://www.datarequests.org), [My Data Done Right](https://www.mydatadoneright.eu) |
 | Search results | Google [Results About You](https://support.google.com/websearch/answer/12719076) |
+| Breaches | [Have I Been Pwned](https://haveibeenpwned.com): see which breaches exposed your email address, and get alerts for new ones. Change any password listed there |
 
 ## Stop feeding them again
 

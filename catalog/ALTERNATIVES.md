@@ -24,6 +24,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 - [YouTube & video](#video)
 - [Maps & navigation](#maps)
 - [Cloud storage & sync](#cloud)
+- [File sharing & phone link](#file_sharing)
 - [Office suite](#office)
 - [Notes & knowledge](#notes)
 - [Password manager](#passwords)
@@ -33,6 +34,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 - [GNU/Linux distributions](#os)
 - [Android](#mobile_os)
 - [App store (Android)](#appstore)
+- [Phone utilities](#phone_utils)
 - [Keyboard](#keyboard)
 - [Writing assistant](#writing)
 - [Media players & servers](#media)
@@ -70,6 +72,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [Helium](https://helium.computer) | GPL-3.0-only | copyleft | Chromium-based (ungoogled-chromium), keeps Manifest V2: full uBlock Origin built in (with CNAME uncloaking) |
 | [IronFox](https://gitlab.com/ironfox-oss/IronFox) | MPL-2.0 | weak copyleft | hardened Firefox for Android |
 | [Cromite](https://github.com/uazo/cromite) | GPL-3.0-only | copyleft | hardened Chromium (Bromite successor) for Android, Windows and GNU/Linux |
+| [Vanadium](https://github.com/GrapheneOS/Vanadium) | GPL-2.0-only | copyleft | GrapheneOS's hardened Chromium browser and WebView; built for and bundled with GrapheneOS only |
 
 <a id="browser_addons"></a>
 ## Browser add-ons
@@ -110,8 +113,10 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [Proton Mail](https://proton.me/mail) | GPL-3.0-only | copyleft | E2EE hosted service; clients GPL |
 | [Tuta](https://tuta.com) | GPL-3.0-only | copyleft | E2EE hosted service; clients GPL |
 | [Aster Mail](https://astermail.org) | AGPL-3.0-only | copyleft | E2EE hosted service; clients AGPL, IMAP/SMTP bridge; new (2026) |
+| [Nostr Mail (Nmail)](https://nostrmail.org) | MIT | permissive | email over Nostr: your address is a key you own, not an account a provider can take away; reaches normal email through bridges. Web, Android, GNU/Linux; early (v0.x, 2026) |
 | [Posteo](https://posteo.de) | service | service | cheap, anonymous payment |
 | [mailbox.org](https://mailbox.org) | service | service | full suite, PGP |
+| [Disroot](https://disroot.org) | service | service | non-profit, donation-funded collective: email plus cloud, chat and more, built on free software |
 | [Thunderbird](https://www.thunderbird.net) | MPL-2.0 | weak copyleft | desktop + Android client |
 | [FairEmail](https://email.faircode.eu) | GPL-3.0-or-later | copyleft | privacy-focused Android client |
 
@@ -214,7 +219,21 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [Syncthing](https://syncthing.net) | MPL-2.0 | weak copyleft | device-to-device, no server |
 | [Seafile](https://www.seafile.com) | AGPL-3.0-only | copyleft | fast self-hosted sync |
 | [Proton Drive](https://proton.me/drive) | GPL-3.0-only | copyleft | E2EE, open-source clients |
+| [Filen](https://filen.io) | AGPL-3.0-only | copyleft | E2EE hosted cloud storage (Germany); clients AGPL for desktop, mobile, web and CLI |
 | [Cryptomator](https://cryptomator.org) | GPL-3.0-only | copyleft | encrypt files before any cloud |
+| [MEGA](https://mega.io) | [MEGA Limited Code Licence](https://github.com/meganz/MEGAsync/blob/master/LICENCE.md) | source available | E2EE cloud storage, generous free tier; apps are source-available for review only (SDK is BSD-2), not free software |
+| [pCloud](https://www.pcloud.com) | proprietary | proprietary | Swiss cloud storage, lifetime plans; closed source, and end-to-end encryption only for the paid "pCloud Encryption" folder |
+| [Icedrive](https://icedrive.net) | proprietary | proprietary | UK cloud storage with lifetime plans; closed source, and client-side (zero-knowledge) encryption only in the encrypted folder of paid plans |
+
+<a id="file_sharing"></a>
+## File sharing & phone link
+
+**Replaces:** AirDrop, Quick Share / Nearby Share, Microsoft Phone Link
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [LocalSend](https://localsend.org) | Apache-2.0 | permissive | send files between any of your devices on the local network: no internet, no account; Windows, macOS, GNU/Linux, Android, iOS |
+| [KDE Connect](https://kdeconnect.kde.org) | GPL-2.0-or-later | copyleft | links phone and computer: files, clipboard, notifications, media and remote input; GNU/Linux, Windows, macOS, Android, iOS |
 
 <a id="office"></a>
 ## Office suite
@@ -255,6 +274,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [KeePassDX](https://www.keepassdx.com) | GPL-3.0-or-later | copyleft | Android, same database format |
 | [Bitwarden](https://bitwarden.com) | GPL-3.0-only | copyleft | synced; clients GPL, server AGPL; self-host with Vaultwarden |
 | [Proton Pass](https://proton.me/pass) | GPL-3.0-only | copyleft | E2EE, aliases |
+| [Have I Been Pwned](https://haveibeenpwned.com) | service | service | free check whether your email or passwords appeared in data breaches; its Pwned Passwords check is built into Bitwarden and KeePassXC |
 
 <a id="2fa"></a>
 ## Two-factor authentication
@@ -340,6 +360,16 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [Accrescent](https://accrescent.app) | ISC | permissive | secure store, used by GrapheneOS |
 | [Aurora Store](https://auroraoss.com) | GPL-3.0-only | copyleft | Play Store client without a Google account |
 
+<a id="phone_utils"></a>
+## Phone utilities
+
+**Replaces:** ad-filled flashlight, compass and ruler apps, Facebook birthday reminders
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [Omni](https://github.com/FoedusProgramme/Omni) | GPL-3.0-only | copyleft | Android toolbox: compass with coordinates, spirit level, ruler, adjustable flashlight; no ads or trackers (IzzyOnDroid) |
+| [Birday](https://github.com/m-i-n-a-r/birday) | GPL-3.0-only | copyleft | Android birthday and event reminders, kept on your phone instead of Facebook or Google Calendar |
+
 <a id="keyboard"></a>
 ## Keyboard
 
@@ -364,7 +394,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 <a id="media"></a>
 ## Media players & servers
 
-**Replaces:** Plex, Windows Media Player, iTunes
+**Replaces:** Plex, Windows Media Player, iTunes, TV Time
 
 | | License | Class | Notes |
 |---|---|---|---|
@@ -375,6 +405,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [Syncplay](https://syncplay.pl) | Apache-2.0 | permissive | watch together in sync over mpv/VLC/MPC, replaces Teleparty-style party features |
 | [Nuvio](https://nuvio.tv) | GPL-3.0-only | copyleft | media hub for Android, Android TV, webOS/Tizen (desktop in alpha); content comes from add-ons you choose |
 | [Stremio](https://www.stremio.com) | mixed | mixed (distribution) | core MIT, apps GPL, but the bundled streaming server is closed source and sync needs an account; content comes from add-ons you choose |
+| [Showly](https://github.com/trakt/showly) | GPL-3.0-only | copyleft | Android tracker for TV shows and movies you watch; syncs through a Trakt account, so your watch history lives on Trakt's servers |
 
 <a id="music"></a>
 ## Music
@@ -387,6 +418,11 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [Strawberry](https://www.strawberrymusicplayer.org) | GPL-3.0-or-later | copyleft | desktop library player |
 | [Elisa](https://apps.kde.org/elisa/) | LGPL-3.0-or-later | weak copyleft | KDE music player, simple local library |
 | [fooyin](https://fooyin.org) | GPL-3.0-only | copyleft | customisable desktop music player (foobar2000-style) |
+| [OpenTune](https://github.com/justshivv/Opentune) | GPL-3.0-only | copyleft | Android; unofficial YouTube Music client: no ads, no Google account, synced lyrics, background play. Google can break unofficial clients at any time |
+| [Metrolist](https://github.com/MetrolistGroup/Metrolist) | GPL-3.0-only | copyleft | Android, iOS and desktop; unofficial YouTube Music client: no ads, no Google account. Google can break unofficial clients at any time |
+| [SimpMusic](https://github.com/maxrave-dev/SimpMusic) | GPL-3.0-only | copyleft | cross-platform; unofficial YouTube Music client: no ads, no Google account, SponsorBlock, lyrics. Google can break unofficial clients at any time |
+| [InnerTune](https://github.com/z-huang/InnerTune) | GPL-3.0-only | copyleft | Android; unofficial YouTube Music client: no ads, no Google account (the project OpenTune and Metrolist grew from). Google can break unofficial clients at any time |
+| [Harmony Music](https://github.com/anandnet/Harmony-Music) | GPL-3.0-only | copyleft | Android, Windows, GNU/Linux; unofficial YouTube Music client: no ads, no Google account. Google can break unofficial clients at any time |
 | [Funkwhale](https://www.funkwhale.audio) | AGPL-3.0-only | copyleft | federated music/podcasts |
 | [Bandcamp](https://bandcamp.com) | proprietary | proprietary | buy DRM-free from artists |
 | [AntennaPod](https://antennapod.org) | GPL-3.0-or-later | copyleft | podcasts on Android |
@@ -402,6 +438,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [Internet Archive](https://archive.org) | service | service | non-profit library: Wayback Machine, Open Library lending, public-domain books, audio and video |
 | [Project Gutenberg](https://www.gutenberg.org) | service | service | 70,000+ public-domain e-books, no DRM |
 | [Standard Ebooks](https://standardebooks.org) | service | service | carefully edited public-domain e-books |
+| [Aftergleam](https://aftergleam.app) | GPL-3.0-or-later | copyleft | Android reader for new research papers: ranks them with a model trained on your phone, no account, nothing leaves the device (F-Droid) |
 | [KOReader](https://koreader.rocks) | AGPL-3.0-only | copyleft | e-reader app for e-ink devices and Android |
 | [Foliate](https://johnfactotum.github.io/foliate/) | GPL-3.0-only | copyleft | EPUB reader for GNU/Linux |
 | [Thorium Reader](https://thorium.edrlab.org) | BSD-3-Clause | permissive | EPUB/PDF reader for Windows, macOS, GNU/Linux |
@@ -507,13 +544,14 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 <a id="pdf"></a>
 ## PDF
 
-**Replaces:** Adobe Acrobat Reader
+**Replaces:** Adobe Acrobat Reader, CamScanner, Adobe Scan
 
 | | License | Class | Notes |
 |---|---|---|---|
 | [Okular](https://okular.kde.org) | GPL-2.0-or-later | copyleft | read, annotate, sign |
 | [SumatraPDF](https://www.sumatrapdfreader.org) | GPL-3.0-only | copyleft | tiny Windows reader |
 | [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | MIT | permissive | self-hosted PDF toolbox |
+| [OSS Document Scanner](https://github.com/ossappscollective/OSS-DocumentScanner) | MIT | permissive | Android/iOS: scan documents and receipts to PDF with automatic edge detection, bulk scanning, offline (IzzyOnDroid) |
 | [PdfCraft](https://getartcraft.com/apps/pdfcraft) | Apache-2.0 | permissive | PDF reader & editor in Rust; early: v0.x, started autumn 2026, nightly builds |
 
 <a id="antivirus"></a>
