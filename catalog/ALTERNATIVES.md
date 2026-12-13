@@ -83,6 +83,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 |---|---|---|---|
 | [uBlock Origin](https://ublockorigin.com) | GPL-3.0-only | copyleft | blocks ads, trackers and malware; the base layer |
 | [Privacy Badger](https://privacybadger.org) | GPL-3.0-only | copyleft | EFF; learns which third parties follow you across sites and blocks them, sends Global Privacy Control |
+| [Facebook Container](https://addons.mozilla.org/firefox/addon/facebook-container/) | MPL-2.0 | weak copyleft | Mozilla's Firefox add-on: keeps Facebook, Instagram and Messenger in their own container so Meta can't follow you to other sites |
 | [AdNauseam](https://adnauseam.io) | GPL-3.0-only | copyleft | uBlock Origin-based: blocks ads and quietly "clicks" them to fill your ad profile with noise. Replaces uBlock Origin (never run both); needs Manifest V2 on Chromium (e.g. Helium). See integrations/README.md for what the clicks really do |
 | [Consent-O-Matic](https://github.com/cavi-au/Consent-O-Matic) | MIT | permissive | answers cookie banners with "reject all" |
 | [I Still Don't Care About Cookies](https://github.com/OhMyGuus/I-Still-Dont-Care-About-Cookies) | GPL-3.0-only | copyleft | hides cookie banners; community fork of "I don't care about cookies", whose original was bought by Avast in 2022. It may accept cookies to make a banner go away, so prefer Consent-O-Matic |
@@ -178,7 +179,6 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [Friendica](https://friendi.ca) | AGPL-3.0-only | copyleft | federated Facebook-style network |
 | [BookWyrm](https://bookwyrm.social) | [Anti-Capitalist Software License v1.4](https://anticapitalist.software/) | source available | federated Goodreads replacement (ActivityPub): track, review and share books. Its license restricts commercial use, so it isn't OSI/FSF free software |
 | [LibRedirect](https://libredirect.github.io) | GPL-3.0-only | copyleft | browser add-on that redirects big platforms to private front-ends |
-| [Facebook Container](https://addons.mozilla.org/firefox/addon/facebook-container/) | MPL-2.0 | weak copyleft | Mozilla's Firefox add-on: keeps Facebook, Instagram and Messenger in their own container so Meta can't follow you to other sites |
 
 <a id="video"></a>
 ## YouTube & video
@@ -596,6 +596,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [Miniflux](https://miniflux.app) | Apache-2.0 | permissive | minimal self-hosted reader |
 | [Feeder](https://github.com/spacecowboy/Feeder) | GPL-3.0-or-later | copyleft | Android RSS |
 | [NetNewsWire](https://netnewswire.com) | MIT | permissive | macOS/iOS RSS |
+| [Aftergleam](https://aftergleam.app) | GPL-3.0-or-later | copyleft | Android reader for new research papers: ranks them with a model trained on your phone, no account, nothing leaves the device (F-Droid) |
 
 <a id="analytics"></a>
 ## Website analytics (site owners)

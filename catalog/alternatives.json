@@ -15,76 +15,86 @@
      "url": "https://librewolf.net",
      "license": "MPL-2.0",
      "note": "Firefox, hardened out of the box",
-     "class": "weak copyleft"
+     "class": "weak copyleft",
+     "pick": true
     },
     {
      "name": "Zen Browser",
      "url": "https://zen-browser.app",
      "license": "MPL-2.0",
      "note": "Firefox-based, vertical tabs and workspaces",
-     "class": "weak copyleft"
+     "class": "weak copyleft",
+     "pick": true
     },
     {
      "name": "Firefox + arkenfox user.js",
      "url": "https://github.com/arkenfox/user.js",
      "license": "MPL-2.0",
      "note": "hardened prefs; or use integrations/firefox policies",
-     "class": "weak copyleft"
+     "class": "weak copyleft",
+     "pick": false
     },
     {
      "name": "Mullvad Browser",
      "url": "https://mullvad.net/browser",
      "license": "MPL-2.0",
      "note": "Tor Browser's anti-fingerprinting without Tor",
-     "class": "weak copyleft"
+     "class": "weak copyleft",
+     "pick": false
     },
     {
      "name": "Tor Browser",
      "url": "https://www.torproject.org",
      "license": "MPL-2.0",
      "note": "strongest anonymity",
-     "class": "weak copyleft"
+     "class": "weak copyleft",
+     "pick": false
     },
     {
      "name": "GNU IceCat",
      "url": "https://www.gnu.org/software/gnuzilla/",
      "license": "MPL-2.0",
      "note": "GNU's Firefox ESR fork, ships only free software",
-     "class": "weak copyleft"
+     "class": "weak copyleft",
+     "pick": false
     },
     {
      "name": "ungoogled-chromium",
      "url": "https://github.com/ungoogled-software/ungoogled-chromium",
      "license": "BSD-3-Clause",
      "note": "if you need Chromium",
-     "class": "permissive"
+     "class": "permissive",
+     "pick": false
     },
     {
      "name": "Helium",
      "url": "https://helium.computer",
      "license": "GPL-3.0-only",
      "note": "Chromium-based (ungoogled-chromium), keeps Manifest V2: full uBlock Origin built in (with CNAME uncloaking)",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "IronFox",
      "url": "https://gitlab.com/ironfox-oss/IronFox",
      "license": "MPL-2.0",
      "note": "hardened Firefox for Android",
-     "class": "weak copyleft"
+     "class": "weak copyleft",
+     "pick": true
     },
     {
      "name": "Cromite",
      "url": "https://github.com/uazo/cromite",
      "license": "GPL-3.0-only",
      "note": "hardened Chromium (Bromite successor) for Android, Windows and GNU/Linux",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     },
     {
      "name": "Vanadium",
      "url": "https://github.com/GrapheneOS/Vanadium",
      "license": "GPL-2.0-only",
-     "pick": false,
+     "pick": true,
      "note": "GrapheneOS's hardened Chromium browser and WebView; built for and bundled with GrapheneOS only",
      "class": "copyleft"
     }
@@ -112,6 +122,14 @@
      "note": "EFF; learns which third parties follow you across sites and blocks them, sends Global Privacy Control",
      "pick": true,
      "class": "copyleft"
+    },
+    {
+     "name": "Facebook Container",
+     "url": "https://addons.mozilla.org/firefox/addon/facebook-container/",
+     "license": "MPL-2.0",
+     "pick": false,
+     "note": "Mozilla's Firefox add-on: keeps Facebook, Instagram and Messenger in their own container so Meta can't follow you to other sites",
+     "class": "weak copyleft"
     },
     {
      "name": "AdNauseam",
@@ -548,14 +566,6 @@
      "note": "browser add-on that redirects big platforms to private front-ends",
      "class": "copyleft",
      "pick": false
-    },
-    {
-     "name": "Facebook Container",
-     "url": "https://addons.mozilla.org/firefox/addon/facebook-container/",
-     "license": "MPL-2.0",
-     "pick": false,
-     "note": "Mozilla's Firefox add-on: keeps Facebook, Instagram and Messenger in their own container so Meta can't follow you to other sites",
-     "class": "weak copyleft"
     }
    ]
   },
@@ -771,7 +781,7 @@
      "name": "LocalSend",
      "url": "https://localsend.org",
      "license": "Apache-2.0",
-     "pick": false,
+     "pick": true,
      "note": "send files between any of your devices on the local network: no internet, no account; Windows, macOS, GNU/Linux, Android, iOS",
      "class": "permissive"
     },
@@ -779,7 +789,7 @@
      "name": "KDE Connect",
      "url": "https://kdeconnect.kde.org",
      "license": "GPL-2.0-or-later",
-     "pick": false,
+     "pick": true,
      "note": "links phone and computer: files, clipboard, notifications, media and remote input; GNU/Linux, Windows, macOS, Android, iOS",
      "class": "copyleft"
     }
@@ -1310,7 +1320,7 @@
      "name": "Omni",
      "url": "https://github.com/FoedusProgramme/Omni",
      "license": "GPL-3.0-only",
-     "pick": false,
+     "pick": true,
      "note": "Android toolbox: compass with coordinates, spirit level, ruler, adjustable flashlight; no ads or trackers (IzzyOnDroid)",
      "class": "copyleft"
     },
@@ -1318,7 +1328,7 @@
      "name": "Birday",
      "url": "https://github.com/m-i-n-a-r/birday",
      "license": "GPL-3.0-only",
-     "pick": false,
+     "pick": true,
      "note": "Android birthday and event reminders, kept on your phone instead of Facebook or Google Calendar",
      "class": "copyleft"
     }
@@ -1610,7 +1620,7 @@
      "name": "Aftergleam",
      "url": "https://aftergleam.app",
      "license": "GPL-3.0-or-later",
-     "pick": false,
+     "pick": true,
      "note": "Android reader for new research papers: ranks them with a model trained on your phone, no account, nothing leaves the device (F-Droid)",
      "class": "copyleft"
     },
@@ -2039,21 +2049,24 @@
      "url": "https://okular.kde.org",
      "license": "GPL-2.0-or-later",
      "note": "read, annotate, sign",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "SumatraPDF",
      "url": "https://www.sumatrapdfreader.org",
      "license": "GPL-3.0-only",
      "note": "tiny Windows reader",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     },
     {
      "name": "Stirling-PDF",
      "url": "https://github.com/Stirling-Tools/Stirling-PDF",
      "license": "MIT",
      "note": "self-hosted PDF toolbox",
-     "class": "permissive"
+     "class": "permissive",
+     "pick": false
     },
     {
      "name": "OSS Document Scanner",
@@ -2068,7 +2081,8 @@
      "url": "https://getartcraft.com/apps/pdfcraft",
      "license": "Apache-2.0",
      "note": "PDF reader & editor in Rust; early: v0.x, started autumn 2026, nightly builds",
-     "class": "permissive"
+     "class": "permissive",
+     "pick": false
     }
    ]
   },
@@ -2156,7 +2170,7 @@
      "license": "AGPL-3.0-only",
      "note": "self-hostable relay",
      "class": "copyleft",
-     "pick": true
+     "pick": false
     }
    ]
   },
@@ -2190,7 +2204,7 @@
      "license": "GPL-3.0-or-later",
      "note": "Android RSS",
      "class": "copyleft",
-     "pick": false
+     "pick": true
     },
     {
      "name": "NetNewsWire",
@@ -2199,6 +2213,14 @@
      "note": "macOS/iOS RSS",
      "class": "permissive",
      "pick": false
+    },
+    {
+     "name": "Aftergleam",
+     "url": "https://aftergleam.app",
+     "license": "GPL-3.0-or-later",
+     "pick": true,
+     "note": "Android reader for new research papers: ranks them with a model trained on your phone, no account, nothing leaves the device (F-Droid)",
+     "class": "copyleft"
     }
    ]
   },
