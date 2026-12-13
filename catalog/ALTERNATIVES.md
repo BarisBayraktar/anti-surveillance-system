@@ -54,7 +54,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 
 | | License | Class | Notes |
 |---|---|---|---|
-| [Firefox + arkenfox user.js](https://github.com/arkenfox/user.js) | MPL-2.0 | weak copyleft | see firefox-config.md |
+| [Firefox + arkenfox user.js](https://github.com/arkenfox/user.js) | MPL-2.0 | weak copyleft | hardened prefs; or use integrations/firefox policies |
 | [LibreWolf](https://librewolf.net) | MPL-2.0 | weak copyleft | Firefox, hardened out of the box |
 | [Mullvad Browser](https://mullvad.net/browser) | MPL-2.0 | weak copyleft | Tor Browser's anti-fingerprinting without Tor |
 | [Tor Browser](https://www.torproject.org) | MPL-2.0 | weak copyleft | strongest anonymity |

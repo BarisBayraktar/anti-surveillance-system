@@ -14,7 +14,7 @@
      "name": "Firefox + arkenfox user.js",
      "url": "https://github.com/arkenfox/user.js",
      "license": "MPL-2.0",
-     "note": "see firefox-config.md",
+     "note": "hardened prefs; or use integrations/firefox policies",
      "class": "weak copyleft"
     },
     {
