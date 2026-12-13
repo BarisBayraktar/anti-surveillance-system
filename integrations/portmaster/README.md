@@ -1,0 +1,32 @@
+# Portmaster (GPL-3.0) on Windows and GNU/Linux
+
+Portmaster is a per-application firewall. It sees which program opens each
+connection (through the Windows Filtering Platform, or nfqueue on GNU/Linux)
+and filters DNS for the whole system. That is the "which app contacted what"
+view this project relies on, so it isn't reimplemented here.
+
+## Load this project's lists
+
+1. Download a list in plain-domain format, e.g.
+   `dist/lists/bundle-default.domains.txt` (or `bundle-desktop`).
+2. Portmaster > **Settings** > **Filter Lists** > **Custom Filter List**:
+   enter the file's full path.
+3. Keep Portmaster's own lists on as well. They cover far more domains;
+   TrackerDB adds categorised, explained entries on top.
+
+Re-download the file after `git pull` (or a release) to update it.
+
+## Per-app rules worth setting
+
+| App | Rule |
+|---|---|
+| Browsers | default; let the extension and lists do the work |
+| Windows telemetry processes (`CompatTelRunner.exe`, `DeviceCensus.exe`) | Block all (`os/windows/harden.ps1` also firewalls these) |
+| Game launchers with kernel anti-cheat | Block or "Prompt" if you keep them installed |
+| Office / chat apps you don't trust | **Block Internet access**, then allow only the domains they need |
+
+## Upstream
+
+Portmaster accepts filter-list contributions. Endpoints that TrackerDB
+corroborates but Portmaster's lists miss are good candidates to report to
+<https://github.com/safing/portmaster>.

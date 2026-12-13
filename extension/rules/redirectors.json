@@ -1,0 +1,95 @@
+[
+ {
+  "host": "google.com",
+  "path": "/url",
+  "params": [
+   "q",
+   "url"
+  ]
+ },
+ {
+  "host": "youtube.com",
+  "path": "/redirect",
+  "params": [
+   "q"
+  ]
+ },
+ {
+  "host": "l.facebook.com",
+  "path": "/l.php",
+  "params": [
+   "u"
+  ]
+ },
+ {
+  "host": "lm.facebook.com",
+  "path": "/l.php",
+  "params": [
+   "u"
+  ]
+ },
+ {
+  "host": "l.messenger.com",
+  "path": "/l.php",
+  "params": [
+   "u"
+  ]
+ },
+ {
+  "host": "l.instagram.com",
+  "path": "/",
+  "params": [
+   "u"
+  ]
+ },
+ {
+  "host": "out.reddit.com",
+  "path": "/",
+  "params": [
+   "url"
+  ]
+ },
+ {
+  "host": "steamcommunity.com",
+  "path": "/linkfilter/",
+  "params": [
+   "url",
+   "u"
+  ]
+ },
+ {
+  "host": "linkedin.com",
+  "path": "/safety/go",
+  "params": [
+   "url"
+  ]
+ },
+ {
+  "host": "slack-redir.net",
+  "path": "/link",
+  "params": [
+   "url"
+  ]
+ },
+ {
+  "host": "vk.com",
+  "path": "/away.php",
+  "params": [
+   "to"
+  ]
+ },
+ {
+  "host": "t.umblr.com",
+  "path": "/redirect",
+  "params": [
+   "z"
+  ]
+ },
+ {
+  "host": "deviantart.com",
+  "path": "/users/outgoing",
+  "params": [
+   "url"
+  ]
+ }
+]

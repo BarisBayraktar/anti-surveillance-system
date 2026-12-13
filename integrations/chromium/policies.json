@@ -22,5 +22,6 @@
   "DnsOverHttpsMode": "secure",
   "DnsOverHttpsTemplates": "https://dns.adguard-dns.com/dns-query",
   "HttpsOnlyMode": "force_enabled",
-  "EnableMediaRouter": false
+  "EnableMediaRouter": false,
+  "WebRtcIPHandling": "disable_non_proxied_udp"
 }

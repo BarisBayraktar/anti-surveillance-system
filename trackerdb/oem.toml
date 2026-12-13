@@ -50,3 +50,122 @@ severity = "high"
 products = ["android", "smart-tv"]
 added = "2026-12-13"
 
+[[entry]]
+domain = "ubacollect-drcn.cloud.dbankcloud.cn"
+owner = "Huawei"
+purpose = "User-behaviour analytics collection"
+severity = "high"
+products = ["android"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "metrics1.data.dbankcloud.cn"
+owner = "Huawei"
+purpose = "Device metrics"
+severity = "medium"
+products = ["android"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "datacollector-dre.dt.dbankcloud.cn"
+owner = "Huawei"
+purpose = "Data collector (Europe)"
+severity = "medium"
+products = ["android"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "metrics-dra.dt.dbankcloud.com"
+owner = "Huawei"
+purpose = "Device metrics (Asia)"
+severity = "medium"
+products = ["android"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "logservice1.dbankcloud.com"
+owner = "Huawei"
+purpose = "Log upload service"
+severity = "medium"
+products = ["android"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "log-eap.coloros.com"
+owner = "Oppo"
+purpose = "ColorOS event logging"
+severity = "medium"
+products = ["android"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "eap-log-sg.allawnos.com"
+owner = "Oppo / Realme"
+purpose = "Event logging (Singapore)"
+severity = "medium"
+products = ["android"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "stat.browser.heytapmobi.com"
+owner = "Oppo (HeyTap)"
+purpose = "HeyTap browser statistics"
+severity = "medium"
+products = ["android"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "logforward.browser.heytapmobi.com"
+owner = "Oppo (HeyTap)"
+purpose = "HeyTap browser log forwarding"
+severity = "medium"
+products = ["android"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "dragate-sg.dc.heytapmobi.com"
+owner = "Oppo (HeyTap)"
+purpose = "Data collection gateway"
+severity = "medium"
+products = ["android"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "adlog.vivo.com"
+owner = "Vivo"
+purpose = "Ad logging"
+severity = "high"
+products = ["android"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "asia-adlog.vivoglobal.com"
+owner = "Vivo"
+purpose = "Ad logging (Asia)"
+severity = "high"
+products = ["android"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "in-adlog.vivoglobal.com"
+owner = "Vivo"
+purpose = "Ad logging (India)"
+severity = "high"
+products = ["android"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "adlog.vivo.com.cn"
+owner = "Vivo"
+purpose = "Ad logging (China)"
+severity = "high"
+products = ["android"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "tracking-adnet.vivo.com.cn"
+owner = "Vivo"
+purpose = "Ad network tracking"
+severity = "high"
+products = ["android"]
+added = "2026-12-13"

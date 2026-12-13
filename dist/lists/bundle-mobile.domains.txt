@@ -1,6 +1,8 @@
 # Anti-Surveillance System - bundle-mobile
-# License: GPL-3.0-or-later. Built 2026-12-13 from TrackerDB.
+# License: GPL-3.0-or-later. Built 2026-12-14 from TrackerDB.
 # Why is X blocked?  python3 tools/explain.py X
+adlog.vivo.com
+adlog.vivo.com.cn
 adnxs.com
 ads-api.twitter.com
 ads-twitter.com
@@ -12,12 +14,15 @@ analytics.tiktok.com
 analytics.twitter.com
 api-adservices.apple.com
 api.ad.xiaomi.com
+api.amplitude.com
+api.mixpanel.com
 app-measurement.com
 app.adjust.com
 applovin.com
 applvn.com
 appsflyer.com
 appsflyersdk.com
+asia-adlog.vivoglobal.com
 bat.bing.com
 books-analytics-events.apple.com
 branch.io
@@ -31,11 +36,15 @@ criteo.net
 ct.pinterest.com
 data.mistat.intl.xiaomi.com
 data.mistat.xiaomi.com
+datacollector-dre.dt.dbankcloud.cn
 demdex.net
 doubleclick.net
+dragate-sg.dc.heytapmobi.com
+eap-log-sg.allawnos.com
 firebase-settings.crashlytics.com
 firebaselogging-pa.googleapis.com
 fpnpmcdn.net
+gameanalytics.com
 google-analytics.com
 googleadservices.com
 googlesyndication.com
@@ -43,14 +52,21 @@ googletagmanager.com
 googletagservices.com
 hotjar.com
 iadsdk.apple.com
+in-adlog.vivoglobal.com
 inmobi.com
 krxd.net
+log-eap.coloros.com
+logforward.browser.heytapmobi.com
+logservice1.dbankcloud.com
+metrics-dra.dt.dbankcloud.com
 metrics.icloud.com
+metrics1.data.dbankcloud.cn
 news-events.apple.com
 notes-analytics-events.apple.com
 omtrdc.net
 openx.net
 outbrain.com
+perf-events.cloud.unity3d.com
 pubmatic.com
 px.ads.linkedin.com
 quantserve.com
@@ -60,11 +76,14 @@ samsungads.com
 sc-static.net
 scorecardresearch.com
 sdkconfig.ad.xiaomi.com
+stat.browser.heytapmobi.com
 stocks-analytics-events.apple.com
 supersonicads.com
 taboola.com
 tr.snapchat.com
+tracking-adnet.vivo.com.cn
 tracking.miui.com
+ubacollect-drcn.cloud.dbankcloud.cn
 unityads.unity3d.com
 vungle.com
 weather-analytics-events.apple.com

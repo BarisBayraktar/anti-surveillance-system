@@ -7,17 +7,25 @@
 </head>
 <body>
 <h1>Anti-Surveillance System</h1>
+
 <h2>Blocked on this tab</h2>
 <table id="exposure"></table>
+
+<h2>Since <span id="since">install</span></h2>
+<table id="totals"></table>
+<p><button id="export">Export for dashboard</button></p>
+
 <h2>Protections</h2>
 <ul id="rulesets"></ul>
+<ul id="features"></ul>
 <p class="hint">Anti-cheat and DRM lists break the games and streaming
 services that depend on them. Turn them on only if you mean that.</p>
+
 <h2>Companion extensions</h2>
 <ul class="links">
-  <li><a href="https://addons.mozilla.org/firefox/addon/chameleon-ext/" target="_blank">Chameleon</a>: fingerprint &amp; header spoofing (Firefox)</li>
-  <li><a href="https://adnauseam.io/" target="_blank">AdNauseam</a>: optional ad-click obfuscation, <em>replaces</em> uBlock Origin</li>
   <li><a href="https://ublockorigin.com/" target="_blank">uBlock Origin</a>: cosmetic filtering &amp; large community lists</li>
+  <li><a href="https://addons.mozilla.org/firefox/addon/chameleon-ext/" target="_blank">Chameleon</a>: optional; Firefox's built-in fingerprinting protection is preferred (see integrations/README.md)</li>
+  <li><a href="https://adnauseam.io/" target="_blank">AdNauseam</a>: optional ad-click obfuscation, <em>replaces</em> uBlock Origin</li>
 </ul>
 <script src="popup.js"></script>
 </body>

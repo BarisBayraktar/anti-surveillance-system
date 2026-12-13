@@ -782,14 +782,14 @@
      "name": "Portmaster",
      "url": "https://safing.io",
      "license": "GPL-3.0-only",
-     "note": "Windows + Linux, per-app rules, DNS filtering",
+     "note": "Windows + GNU/Linux, per-app rules, DNS filtering",
      "class": "copyleft"
     },
     {
      "name": "OpenSnitch",
      "url": "https://github.com/evilsocket/opensnitch",
      "license": "GPL-3.0-only",
-     "note": "Linux, interactive per-app firewall",
+     "note": "GNU/Linux, interactive per-app firewall",
      "class": "copyleft"
     },
     {
@@ -1565,7 +1565,7 @@
      "name": "Lutris",
      "url": "https://lutris.net",
      "license": "GPL-3.0-or-later",
-     "note": "Linux game manager",
+     "note": "GNU/Linux game manager",
      "class": "copyleft"
     }
    ]

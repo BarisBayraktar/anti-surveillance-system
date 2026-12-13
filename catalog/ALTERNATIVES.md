@@ -255,8 +255,8 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 
 | | License | Class | Notes |
 |---|---|---|---|
-| [Portmaster](https://safing.io) | GPL-3.0-only | copyleft | Windows + Linux, per-app rules, DNS filtering |
-| [OpenSnitch](https://github.com/evilsocket/opensnitch) | GPL-3.0-only | copyleft | Linux, interactive per-app firewall |
+| [Portmaster](https://safing.io) | GPL-3.0-only | copyleft | Windows + GNU/Linux, per-app rules, DNS filtering |
+| [OpenSnitch](https://github.com/evilsocket/opensnitch) | GPL-3.0-only | copyleft | GNU/Linux, interactive per-app firewall |
 | [LuLu](https://objective-see.org/products/lulu.html) | GPL-3.0-only | copyleft | macOS outbound firewall |
 | [simplewall](https://github.com/henrypp/simplewall) | GPL-3.0-only | copyleft | Windows Filtering Platform front-end |
 | [BlockAds](https://github.com/pass-with-high-score/blockads-android) | GPL-3.0-only | copyleft | Android system-wide ad/tracker blocking via local-VPN DNS, no root |
@@ -470,7 +470,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [GOG / GOG Galaxy](https://www.gog.com) | proprietary | proprietary | DRM-free purchases |
 | [itch.io](https://itch.io) | proprietary | proprietary | DRM-free indie games |
 | [Heroic Games Launcher](https://heroicgameslauncher.com) | GPL-3.0-only | copyleft | open launcher for GOG/Epic/Amazon libraries |
-| [Lutris](https://lutris.net) | GPL-3.0-or-later | copyleft | Linux game manager |
+| [Lutris](https://lutris.net) | GPL-3.0-or-later | copyleft | GNU/Linux game manager |
 
 <a id="remote"></a>
 ## Remote desktop

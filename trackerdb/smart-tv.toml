@@ -9,3 +9,91 @@ purpose = "Automatic content recognition: reports what is on your TV screen"
 severity = "high"
 products = ["smart-tv"]
 added = "2026-12-13"
+
+[[entry]]
+domain = "lgsmartad.com"
+owner = "LG"
+purpose = "LG smart-TV ad serving"
+severity = "high"
+products = ["smart-tv"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "lgads.tv"
+owner = "LG"
+purpose = "LG Ads (smart-TV advertising)"
+severity = "high"
+products = ["smart-tv"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "lgads.adsmeasurement.com"
+owner = "LG"
+purpose = "LG ad measurement"
+severity = "high"
+products = ["smart-tv"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "alphonso.tv"
+owner = "LG (Alphonso)"
+purpose = "Automatic content recognition on LG TVs"
+severity = "high"
+products = ["smart-tv"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "ads.rokuapi.net"
+owner = "Roku"
+purpose = "Roku ad API"
+severity = "high"
+products = ["smart-tv"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "roku.adsmeasurement.com"
+owner = "Roku"
+purpose = "Roku ad measurement"
+severity = "high"
+products = ["smart-tv"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "ravm.tv"
+owner = "Roku"
+purpose = "Roku ad verification / audience measurement"
+severity = "high"
+products = ["smart-tv"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "ads.vizio.com"
+owner = "Vizio"
+purpose = "Vizio smart-TV ads"
+severity = "high"
+products = ["smart-tv"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "control.tvinteractive.tv"
+owner = "Vizio (Inscape)"
+purpose = "Inscape ACR: reports what is on screen"
+severity = "high"
+products = ["smart-tv"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "control2.tvinteractive.tv"
+owner = "Vizio (Inscape)"
+purpose = "Inscape ACR: reports what is on screen"
+severity = "high"
+products = ["smart-tv"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "samba.tv"
+owner = "Samba TV"
+purpose = "ACR and cross-device ad targeting built into many TVs"
+severity = "high"
+products = ["smart-tv"]
+added = "2026-12-13"

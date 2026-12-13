@@ -1,0 +1,8 @@
+# Anti-Surveillance System - telemetry-games
+# License: GPL-3.0-or-later. Built 2026-12-14 from TrackerDB.
+# Why is X blocked?  python3 tools/explain.py X
+0.0.0.0 gameanalytics.com
+0.0.0.0 perf-events.cloud.unity3d.com
+0.0.0.0 telemetry.battle.net
+0.0.0.0 telemetry.gfe.nvidia.com
+0.0.0.0 telemetry.nvidia.com

@@ -66,3 +66,19 @@ purpose = "Session recording and heatmaps"
 severity = "high"
 products = ["web"]
 added = "2026-12-13"
+
+[[entry]]
+domain = "api.amplitude.com"
+owner = "Amplitude"
+purpose = "Product analytics event collection (apps, games, web)"
+severity = "medium"
+products = ["web", "android", "ios", "games"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "api.mixpanel.com"
+owner = "Mixpanel"
+purpose = "Product analytics event collection (apps, games, web)"
+severity = "medium"
+products = ["web", "android", "ios", "games"]
+added = "2026-12-13"

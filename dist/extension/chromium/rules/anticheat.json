@@ -1,0 +1,20 @@
+[
+ {
+  "id": 1,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "battleye.com",
+    "easyanticheat.net",
+    "even-balance.com",
+    "nprotect.com",
+    "punkbuster.com",
+    "riotgames.com",
+    "wellbia.com"
+   ]
+  }
+ }
+]

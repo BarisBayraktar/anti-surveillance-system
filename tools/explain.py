@@ -37,6 +37,7 @@ def main():
   References:  {', '.join(e['references']) or '-'}
   If blocked:  {e.get('note') or 'nothing known to break'}
   In lists:    {', '.join(in_lists)}
+  Reviewed:    {e.get('verified', 'not yet') + (' by ' + e['verified_by'] if e.get('verified_by') else '')}
   Defined in:  trackerdb/{e['source_file']}
   Evidence checked: {db['evidence_checked'] or 'never'}""")
 

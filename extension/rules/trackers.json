@@ -38,6 +38,8 @@
   "condition": {
    "requestDomains": [
     "analytics.twitter.com",
+    "api.amplitude.com",
+    "api.mixpanel.com",
     "clarity.ms",
     "google-analytics.com",
     "googletagmanager.com",

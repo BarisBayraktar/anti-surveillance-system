@@ -1,0 +1,83 @@
+# TrackerDB: bounce-tracking redirectors.
+# The extension rewrites a navigation to one of these into a direct navigation
+# to the destination, so the platform never logs the click.
+# host matches the host itself and its subdomains; path is a prefix;
+# param is the query parameter holding the destination URL (first one present wins).
+
+[[redirect]]
+host = "google.com"
+path = "/url"
+params = ["q", "url"]
+owner = "Google"
+
+[[redirect]]
+host = "youtube.com"
+path = "/redirect"
+params = ["q"]
+owner = "Google"
+
+[[redirect]]
+host = "l.facebook.com"
+path = "/l.php"
+params = ["u"]
+owner = "Meta"
+
+[[redirect]]
+host = "lm.facebook.com"
+path = "/l.php"
+params = ["u"]
+owner = "Meta"
+
+[[redirect]]
+host = "l.messenger.com"
+path = "/l.php"
+params = ["u"]
+owner = "Meta"
+
+[[redirect]]
+host = "l.instagram.com"
+path = "/"
+params = ["u"]
+owner = "Meta"
+
+[[redirect]]
+host = "out.reddit.com"
+path = "/"
+params = ["url"]
+owner = "Reddit"
+
+[[redirect]]
+host = "steamcommunity.com"
+path = "/linkfilter/"
+params = ["url", "u"]
+owner = "Valve"
+
+[[redirect]]
+host = "linkedin.com"
+path = "/safety/go"
+params = ["url"]
+owner = "Microsoft (LinkedIn)"
+
+[[redirect]]
+host = "slack-redir.net"
+path = "/link"
+params = ["url"]
+owner = "Slack"
+
+[[redirect]]
+host = "vk.com"
+path = "/away.php"
+params = ["to"]
+owner = "VK"
+
+[[redirect]]
+host = "t.umblr.com"
+path = "/redirect"
+params = ["z"]
+owner = "Automattic (Tumblr)"
+
+[[redirect]]
+host = "deviantart.com"
+path = "/users/outgoing"
+params = ["url"]
+owner = "Wix (DeviantArt)"

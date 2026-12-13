@@ -1,0 +1,28 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# blocky (Apache-2.0): lightweight DNS proxy with this project's lists.
+upstreams:
+  groups:
+    default:
+      - https://dns.quad9.net/dns-query
+      - tcp-tls:dns.quad9.net:853
+bootstrapDns:
+  - tcp+udp:9.9.9.9
+blocking:
+  denylists:
+    surveillance:
+      - https://codefloe.com/BarisBayraktar/anti-surveillance-system/raw/branch/main/dist/lists/bundle-default.domains.txt
+    # smart-tv:
+    #   - https://codefloe.com/BarisBayraktar/anti-surveillance-system/raw/branch/main/dist/lists/bundle-smart-tv.domains.txt
+  clientGroupsBlock:
+    default:
+      - surveillance
+  blockType: zeroIp
+  loading:
+    refreshPeriod: 24h
+ports:
+  dns: 53
+  http: 4000
+queryLog:
+  type: csv
+  target: /logs
+  logRetentionDays: 7

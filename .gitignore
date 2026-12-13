@@ -3,3 +3,5 @@ dist/.cache/
 __pycache__/
 *.pyc
 .Rhistory
+# personal traffic report from tools/dashboard.py
+dist/dashboard.html

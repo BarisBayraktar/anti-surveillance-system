@@ -1,6 +1,8 @@
 # Anti-Surveillance System - bundle-mobile
-# License: GPL-3.0-or-later. Built 2026-12-13 from TrackerDB.
+# License: GPL-3.0-or-later. Built 2026-12-14 from TrackerDB.
 # Why is X blocked?  python3 tools/explain.py X
+0.0.0.0 adlog.vivo.com
+0.0.0.0 adlog.vivo.com.cn
 0.0.0.0 adnxs.com
 0.0.0.0 ads-api.twitter.com
 0.0.0.0 ads-twitter.com
@@ -12,12 +14,15 @@
 0.0.0.0 analytics.twitter.com
 0.0.0.0 api-adservices.apple.com
 0.0.0.0 api.ad.xiaomi.com
+0.0.0.0 api.amplitude.com
+0.0.0.0 api.mixpanel.com
 0.0.0.0 app-measurement.com
 0.0.0.0 app.adjust.com
 0.0.0.0 applovin.com
 0.0.0.0 applvn.com
 0.0.0.0 appsflyer.com
 0.0.0.0 appsflyersdk.com
+0.0.0.0 asia-adlog.vivoglobal.com
 0.0.0.0 bat.bing.com
 0.0.0.0 books-analytics-events.apple.com
 0.0.0.0 branch.io
@@ -31,11 +36,15 @@
 0.0.0.0 ct.pinterest.com
 0.0.0.0 data.mistat.intl.xiaomi.com
 0.0.0.0 data.mistat.xiaomi.com
+0.0.0.0 datacollector-dre.dt.dbankcloud.cn
 0.0.0.0 demdex.net
 0.0.0.0 doubleclick.net
+0.0.0.0 dragate-sg.dc.heytapmobi.com
+0.0.0.0 eap-log-sg.allawnos.com
 0.0.0.0 firebase-settings.crashlytics.com
 0.0.0.0 firebaselogging-pa.googleapis.com
 0.0.0.0 fpnpmcdn.net
+0.0.0.0 gameanalytics.com
 0.0.0.0 google-analytics.com
 0.0.0.0 googleadservices.com
 0.0.0.0 googlesyndication.com
@@ -43,14 +52,21 @@
 0.0.0.0 googletagservices.com
 0.0.0.0 hotjar.com
 0.0.0.0 iadsdk.apple.com
+0.0.0.0 in-adlog.vivoglobal.com
 0.0.0.0 inmobi.com
 0.0.0.0 krxd.net
+0.0.0.0 log-eap.coloros.com
+0.0.0.0 logforward.browser.heytapmobi.com
+0.0.0.0 logservice1.dbankcloud.com
+0.0.0.0 metrics-dra.dt.dbankcloud.com
 0.0.0.0 metrics.icloud.com
+0.0.0.0 metrics1.data.dbankcloud.cn
 0.0.0.0 news-events.apple.com
 0.0.0.0 notes-analytics-events.apple.com
 0.0.0.0 omtrdc.net
 0.0.0.0 openx.net
 0.0.0.0 outbrain.com
+0.0.0.0 perf-events.cloud.unity3d.com
 0.0.0.0 pubmatic.com
 0.0.0.0 px.ads.linkedin.com
 0.0.0.0 quantserve.com
@@ -60,11 +76,14 @@
 0.0.0.0 sc-static.net
 0.0.0.0 scorecardresearch.com
 0.0.0.0 sdkconfig.ad.xiaomi.com
+0.0.0.0 stat.browser.heytapmobi.com
 0.0.0.0 stocks-analytics-events.apple.com
 0.0.0.0 supersonicads.com
 0.0.0.0 taboola.com
 0.0.0.0 tr.snapchat.com
+0.0.0.0 tracking-adnet.vivo.com.cn
 0.0.0.0 tracking.miui.com
+0.0.0.0 ubacollect-drcn.cloud.dbankcloud.cn
 0.0.0.0 unityads.unity3d.com
 0.0.0.0 vungle.com
 0.0.0.0 weather-analytics-events.apple.com

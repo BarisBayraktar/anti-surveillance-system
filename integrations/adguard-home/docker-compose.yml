@@ -1,0 +1,17 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# AdGuard Home: local encrypted-DNS resolver with this project's lists.
+#   docker compose up -d   then open http://localhost:3000 for first-run setup
+#   then run ./setup.sh to add the lists and encrypted upstreams
+services:
+  adguardhome:
+    image: adguard/adguardhome:latest
+    container_name: adguardhome
+    restart: unless-stopped
+    ports:
+      - "53:53/tcp"
+      - "53:53/udp"
+      - "3000:3000/tcp"   # setup + web UI
+      - "853:853/tcp"     # DNS-over-TLS for your phones (needs a certificate)
+    volumes:
+      - ./work:/opt/adguardhome/work
+      - ./conf:/opt/adguardhome/conf

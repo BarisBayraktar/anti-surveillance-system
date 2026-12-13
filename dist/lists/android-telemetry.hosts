@@ -1,6 +1,8 @@
 # Anti-Surveillance System - android-telemetry
-# License: GPL-3.0-or-later. Built 2026-12-13 from TrackerDB.
+# License: GPL-3.0-or-later. Built 2026-12-14 from TrackerDB.
 # Why is X blocked?  python3 tools/explain.py X
+0.0.0.0 adlog.vivo.com
+0.0.0.0 adlog.vivo.com.cn
 0.0.0.0 api.ad.xiaomi.com
 0.0.0.0 app-measurement.com
 0.0.0.0 app.adjust.com
@@ -8,17 +10,30 @@
 0.0.0.0 applvn.com
 0.0.0.0 appsflyer.com
 0.0.0.0 appsflyersdk.com
+0.0.0.0 asia-adlog.vivoglobal.com
 0.0.0.0 branch.io
 0.0.0.0 chartboost.com
 0.0.0.0 crashlyticsreports-pa.googleapis.com
 0.0.0.0 data.mistat.intl.xiaomi.com
 0.0.0.0 data.mistat.xiaomi.com
+0.0.0.0 datacollector-dre.dt.dbankcloud.cn
+0.0.0.0 dragate-sg.dc.heytapmobi.com
+0.0.0.0 eap-log-sg.allawnos.com
 0.0.0.0 firebase-settings.crashlytics.com
 0.0.0.0 firebaselogging-pa.googleapis.com
+0.0.0.0 in-adlog.vivoglobal.com
 0.0.0.0 inmobi.com
+0.0.0.0 log-eap.coloros.com
+0.0.0.0 logforward.browser.heytapmobi.com
+0.0.0.0 logservice1.dbankcloud.com
+0.0.0.0 metrics-dra.dt.dbankcloud.com
+0.0.0.0 metrics1.data.dbankcloud.cn
 0.0.0.0 samsungads.com
 0.0.0.0 sdkconfig.ad.xiaomi.com
+0.0.0.0 stat.browser.heytapmobi.com
 0.0.0.0 supersonicads.com
+0.0.0.0 tracking-adnet.vivo.com.cn
 0.0.0.0 tracking.miui.com
+0.0.0.0 ubacollect-drcn.cloud.dbankcloud.cn
 0.0.0.0 unityads.unity3d.com
 0.0.0.0 vungle.com

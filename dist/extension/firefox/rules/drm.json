@@ -1,0 +1,20 @@
+[
+ {
+  "id": 1,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "disneyplus.com",
+    "hbo.com",
+    "hbomax.com",
+    "netflix.com",
+    "nflxext.com",
+    "playready.com",
+    "widevine.com"
+   ]
+  }
+ }
+]

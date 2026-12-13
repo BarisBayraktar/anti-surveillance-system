@@ -499,7 +499,7 @@ EOF
 | Anti-Cheat & DRM Blocking | 30-95% reduction | **97-99%** reduction |
 
 ### Files Included:
-- `GNU/Linux-telemetry-reduction.md` (this file) - GNU/Linux telemetry reduction configuration guide
+- `gnu⁄linux-telemetry-reduction.md` (this file) - GNU/Linux telemetry reduction configuration guide
 - `android-ios-rules.md` - Mobile configuration guide
 - `firefox-config.md` - Desktop Firefox configuration guide
 - `portmaster-config.md` - GNU/GNU/Linux Portmaster system-wide filter configuration
@@ -640,7 +640,7 @@ This configuration reduces GNU/Linux system telemetry **with** optional aggressi
 | **Anti-Surveillance** | ~96-98% | ~90-95% | ~70-95% (blocked) | ~70-90% | ~99% total | <10% CPU |
 
 ### Files Created:
-- `GNU/Linux-telemetry-reduction.md` (this file) - GNU/Linux telemetry reduction configuration guide
+- `gnu⁄linux-telemetry-reduction.md` (this file) - GNU/Linux telemetry reduction configuration guide
 - `windows-telemetry-reduction.md` - Windows telemetry reduction with popup warnings
 - `mac-telemetry-reduction.md` - macOS telemetry reduction with popup warnings
 - `android-ios-rules.md` - Mobile configuration guide
@@ -656,7 +656,7 @@ Choose your distribution and follow the corresponding guides. For maximum covera
 
 #### Light Mode (~97% total, <3% CPU):
 ```bash
-# Layer 1-6: Existing telemetry reduction (from GNU/Linux-telemetry-reduction.md)
+# Layer 1-6: Existing telemetry reduction (from this file)
 sudo tee /etc/systemd/journald.conf.d/privacy.conf << 'EOF'
 [Journal]
 MaxFileSize=20M
@@ -719,7 +719,7 @@ sudo systemctl daemon-reload
 
 #### Moderate Mode (~98% total, ~5% CPU):
 ```bash
-# Layer 1-6: Existing telemetry reduction (from GNU/Linux-telemetry-reduction.md)
+# Layer 1-6: Existing telemetry reduction (from this file)
 sudo tee /etc/systemd/journald.conf.d/privacy.conf << 'EOF'
 [Journal]
 MaxFileSize=20M
@@ -782,7 +782,7 @@ sudo systemctl daemon-reload
 
 #### Anti-Surveillance Mode (~99% total, <10% CPU):
 ```bash
-# Layer 1-6: Existing telemetry reduction (from GNU/Linux-telemetry-reduction.md)
+# Layer 1-6: Existing telemetry reduction (from this file)
 sudo tee /etc/systemd/journald.conf.d/privacy.conf << 'EOF'
 [Journal]
 MaxFileSize=20M

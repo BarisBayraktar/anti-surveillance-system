@@ -67,12 +67,27 @@
       "browser.newtabpage.activity-stream.showSponsoredTopSites": {
         "Value": false,
         "Status": "locked"
+      },
+      "privacy.fingerprintingProtection": {
+        "Value": true,
+        "Status": "default"
+      },
+      "media.peerconnection.ice.default_address_only": {
+        "Value": true,
+        "Status": "default"
+      },
+      "media.peerconnection.ice.no_host": {
+        "Value": true,
+        "Status": "default"
+      },
+      "media.peerconnection.ice.proxy_only_if_behind_proxy": {
+        "Value": true,
+        "Status": "default"
       }
     },
     "Extensions": {
       "Install": [
-        "https://addons.mozilla.org/firefox/downloads/latest/adnauseam/latest.xpi",
-        "https://addons.mozilla.org/firefox/downloads/latest/chameleon-ext/latest.xpi"
+        "https://addons.mozilla.org/firefox/downloads/latest/adnauseam/latest.xpi"
       ],
       "Uninstall": [
         "uBlock0@raymondhill.net"

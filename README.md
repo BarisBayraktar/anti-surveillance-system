@@ -7,9 +7,11 @@ reach: apps, OS telemetry, smart TVs and phones.
 
 ```
  data      trackerdb/                 categorised, evidence-checked endpoints (single source of truth)
- browser   extension/                 per-category blocking, pixels, <a ping>, click IDs, per-tab counts
-           integrations/              uBlock Origin / Chameleon / AdNauseam (opt-in) + browser policies
+ browser   extension/                 trackers, pixels, <a ping>, click IDs, bounce redirects, WebRTC leaks, CNAME cloaking
+           integrations/              uBlock Origin / AdNauseam / Chameleon (opt-in) + browser policies
  network   dist/lists/                hosts, adblock, dnsmasq, unbound, Portmaster/Blokada/Pi-hole lists
+           integrations/              AdGuard Home + blocky setups; Portmaster, RethinkDNS, LuLu guides
+ report    tools/dashboard.py         data-exposure report across extension + DNS resolver
  OS        os/windows                 harden.ps1 (reversible) or WinUtil privacy presets
            os/windows/kernel-anticheat.ps1   report / firewall / disable / restore ring-0 anti-cheat
            os/macos  os/android  os/ios      telemetry packs, Orbot (Tor) setup, encrypted-DNS profile
@@ -27,6 +29,7 @@ Not sure where to start? See [RECOMMENDED-SOFTWARE.md](RECOMMENDED-SOFTWARE.md).
 python3 tools/verify.py          # corroborate TrackerDB against EasyList/EasyPrivacy/HaGeZi/Peter Lowe
 python3 tools/build.py --strict  # build everything; fails on unverified entries
 python3 tools/explain.py ads.example.com   # why is this blocked?
+python3 tools/dashboard.py --extension export.json --adguard http://localhost:3000   # data-exposure report
 ```
 
 No dependencies beyond Python 3.11+.
@@ -36,16 +39,19 @@ No dependencies beyond Python 3.11+.
 Every blocked domain is an entry with owner, category, purpose, severity,
 affected products, what breaks if it's blocked, and evidence. Entries are
 grouped as advertising, analytics, brokers, tracking pixels, fingerprinting,
-mobile SDKs, OEM, smart TV, and per-vendor OS telemetry. Anti-cheat and DRM
+mobile SDKs, OEM (Xiaomi, Samsung, Huawei, Oppo/Realme, Vivo), smart TV (LG,
+Roku, Vizio, Samba TV), and per-vendor telemetry (Microsoft, Apple, games and
+GPU drivers). Each entry is corroborated automatically and can carry a
+maintainer `verified` date. Anti-cheat and DRM
 are separate **opt-in policy** files, because blocking them isn't a tracking
 claim. Endpoints are blocked by purpose, never whole companies. Schema and
 rules: [trackerdb/README.md](trackerdb/README.md).
 
 ## Browser extension (`extension/`)
 
-Manifest V3, a single codebase for Firefox 128+ and Chromium. All blocking runs
-in the browser's `declarativeNetRequest` engine, so page scripts can't bypass
-it.
+Manifest V3, a single codebase for Firefox 128+ and Chromium. List blocking
+runs in the browser's `declarativeNetRequest` engine, so page scripts can't
+bypass it.
 
 | Ruleset | Default | What it does |
 |---|---|---|
@@ -54,15 +60,27 @@ it.
 | anticheat | off | anti-cheat vendor domains (breaks those games online) |
 | drm | off | DRM / streaming services (breaks streaming) |
 
-The popup shows what was blocked on the current tab, by category. The toolbar
-badge shows the count.
+| Feature (popup switch) | Default | What it does |
+|---|---|---|
+| WebRTC IP-leak protection | on | WebRTC may only use the proxied/default route, so sites can't read your local or real IP behind a VPN |
+| Bounce-redirect unwrapping | on | `google.com/url?q=…`, `l.facebook.com/l.php?u=…`, YouTube, Reddit, Steam, LinkedIn … go straight to the destination ([trackerdb/redirectors.toml](trackerdb/redirectors.toml)) |
+| CNAME-cloaked trackers | on (Firefox) | a "first-party" subdomain whose DNS CNAME points to a tracker (e.g. `metrics.shop.example → …omtrdc.net`) is blocked. Needs Firefox's `dns` API; Chromium has no equivalent |
 
-Load it unpacked: Firefox `about:debugging` > *Load Temporary Add-on* >
-`extension/manifest.json`. Chromium: `chrome://extensions` > Developer mode >
-*Load unpacked*. A permanent Firefox install needs AMO signing (`web-ext sign`).
+The popup shows what was blocked on the current tab and running totals since
+install. **Export for dashboard** saves those totals for `tools/dashboard.py`.
+The toolbar badge shows the per-tab count where the browser supports it.
+
+`tools/build.py` writes a package per browser, because the permissions differ:
+`dist/extension/firefox/` (adds `dns` + blocking `webRequest`) and
+`dist/extension/chromium/`. Load one unpacked: Firefox `about:debugging` >
+*Load Temporary Add-on* > `dist/extension/firefox/manifest.json`. Chromium:
+`chrome://extensions` > Developer mode > *Load unpacked* >
+`dist/extension/chromium`. A permanent Firefox install needs AMO signing
+(`web-ext sign`).
 
 It complements uBlock Origin (cosmetic filtering, community lists). For
-**Chameleon** and **AdNauseam**, see [integrations/README.md](integrations/README.md).
+fingerprinting (Firefox's built-in protection by default, **Chameleon**
+optional) and **AdNauseam**, see [integrations/README.md](integrations/README.md).
 
 ## DNS / firewall lists (`dist/lists/`)
 
@@ -78,6 +96,23 @@ Each category gets its own list. There are also bundles: `bundle-default`
 (everything not opt-in), `bundle-desktop`, `bundle-mobile`, `bundle-smart-tv`,
 and `anticheat-*` / `drm-*` in light, moderate and max levels. Pair them with
 a large community list (HaGeZi, OISD) for breadth.
+
+### System-wide resolvers and firewalls
+
+| Tool | Platform | Setup |
+|---|---|---|
+| AdGuard Home | network-wide (any device) | [integrations/adguard-home](integrations/adguard-home/README.md): `docker compose up -d` + `setup.sh` adds the lists and encrypted upstreams; blocks CNAME-cloaked trackers |
+| blocky | network-wide (Raspberry Pi, router) | [integrations/blocky](integrations/blocky/README.md): one `config.yml` |
+| Portmaster | Windows, GNU/Linux | [integrations/portmaster](integrations/portmaster/README.md): per-app firewall + custom filter list |
+| RethinkDNS | Android | [integrations/rethinkdns](integrations/rethinkdns/README.md): per-app firewall, chains to Orbot |
+| LuLu | macOS | [integrations/lulu](integrations/lulu/README.md): per-app outbound firewall |
+
+### Dashboard
+
+`tools/dashboard.py` merges the extension's exported totals with AdGuard
+Home's statistics and/or blocky's query log. It sorts every blocked request
+into a TrackerDB category and owner, then prints a summary and writes
+`dist/dashboard.html`. That file is your own traffic, so it's gitignored.
 
 ## Operating systems (`os/`)
 

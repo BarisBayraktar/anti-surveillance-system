@@ -12,6 +12,7 @@ DOMAIN_RE = re.compile(r"^(?=.{1,253}$)([a-z0-9-]{1,63}\.)+[a-z]{2,63}$")
 REQUIRED = ("domain", "owner", "purpose", "severity", "products", "added")
 SEVERITIES = ("high", "medium", "low")
 LEVELS = ("light", "moderate", "max")
+DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 
 def load():
@@ -30,6 +31,11 @@ def load():
                 raise SystemExit(f"{where}: severity must be one of {SEVERITIES}")
             if doc.get("opt_in") and e.get("level") not in LEVELS:
                 raise SystemExit(f"{where}: opt-in entries need level in {LEVELS}")
+            for k in ("added", "verified"):
+                if e.get(k) and not DATE_RE.match(e[k]):
+                    raise SystemExit(f"{where}: {k} must be YYYY-MM-DD")
+            if e.get("verified") and not e.get("verified_by"):
+                raise SystemExit(f"{where}: verified needs verified_by (maintainer handle)")
             if e["domain"] in seen:
                 raise SystemExit(f"{where}: duplicate of {seen[e['domain']]}")
             seen[e["domain"]] = where

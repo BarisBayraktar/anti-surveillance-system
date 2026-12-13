@@ -14,31 +14,31 @@ clicks.
 - [x] Kernel anti-cheat monitor: report privilege/network, optional firewall or disable, restore
 - [x] Factual install guard with vendor characteristics and license-classed alternatives
 - [x] Data-broker removal guide (links BADBOOL, DROP, GDPR tools)
+- [x] Browser: WebRTC IP-leak protection, bounce-tracking redirect unwrapping (`trackerdb/redirectors.toml`), CNAME-cloaked tracker blocking (Firefox `dns` API)
+- [x] Fingerprinting: normalize, don't randomize. Firefox fingerprinting protection by default, Chameleon opt-in
+- [x] TrackerDB: smart-TV (LG, Roku, Vizio/Inscape, Samba TV), OEMs (Huawei, Oppo/Realme, Vivo), game & GPU telemetry, maintainer `verified` dates
+- [x] Dashboard: `tools/dashboard.py` combines extension exports, AdGuard Home stats and blocky logs by TrackerDB category
+- [x] Integrations: AdGuard Home and blocky setups, Portmaster / RethinkDNS / LuLu guides
 
 ## Next
 
-- [ ] **Browser:** WebRTC IP-leak policy, bounce-tracking redirect stripping
-  (`?url=` unwrapping), CNAME-cloaked tracker detection (Firefox `dns` API)
-- [ ] **Fingerprinting:** normalize, don't randomize. Recommend Firefox
-  `privacy.fingerprintingProtection` or Mullvad Browser over per-site random
-  values, which make a browser *more* unique
-- [ ] **TrackerDB:** smart-TV (LG, Roku, Vizio), more OEMs (Huawei, Oppo,
-  Vivo), game telemetry, a per-entry `verified` date set by maintainers
-- [ ] **Dashboard:** aggregate counts across the extension and the DNS
-  resolver (AdGuard Home and Portmaster both expose query logs to read)
+- [ ] Portmaster in the dashboard (needs its local query API documented and tested)
+- [ ] Install warning on GNU/Linux (hook for Flatpak / package-manager installs)
+- [ ] Maintainer review pass: set `verified` / `verified_by` on TrackerDB entries
+- [ ] Submit corroborated endpoints that Portmaster's and AdGuard's lists miss upstream
 
 ## Larger pieces: build on existing GPL projects instead of rewriting them
 
-| Need | Build on | Why |
+| Need | Build on | Status |
 |---|---|---|
-| Per-app system firewall + "which app contacted what" | **Portmaster** (GPL-3.0; Windows + Linux) | already does per-app rules over WFP / nfqueue. Ship TrackerDB as a Portmaster filter list and contribute upstream |
-| Local encrypted DNS resolver with CNAME uncloaking | **AdGuard Home** (GPL-3.0) or **blocky** (Apache-2.0) | both support DoH/DoT upstreams, CNAME blocking and query logs |
-| Android system-wide filtering without root | **RethinkDNS** (Apache-2.0) | local-VPN firewall + DNS, can chain to Orbot |
-| macOS per-app firewall | **LuLu** (GPL-3.0) | Network Extension-based |
+| Per-app system firewall + "which app contacted what" | **Portmaster** (GPL-3.0; Windows + GNU/Linux) | list import guide: `integrations/portmaster/` |
+| Local encrypted DNS resolver with CNAME uncloaking | **AdGuard Home** (GPL-3.0) or **blocky** (Apache-2.0) | ready-to-run setups: `integrations/adguard-home/`, `integrations/blocky/` |
+| Android system-wide filtering without root | **RethinkDNS** (Apache-2.0) | setup guide incl. Orbot chaining: `integrations/rethinkdns/` |
+| macOS per-app firewall | **LuLu** (GPL-3.0) | setup guide: `integrations/lulu/` |
 
 ## Platform capabilities (don't promise more than this)
 
-| | Windows | macOS | Linux | Android | iOS |
+| | Windows | macOS | GNU/Linux | Android | iOS |
 |---|---|---|---|---|---|
 | DNS filtering | yes | yes | yes | yes (Private DNS / local VPN) | yes (DNS profile) |
 | Per-app firewall | yes (WFP) | yes (Network Extension) | yes (nftables/eBPF) | yes, no root (local VPN) | **no** |

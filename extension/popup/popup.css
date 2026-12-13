@@ -10,3 +10,5 @@ a { color: var(--accent); }
 table { width: 100%; border-collapse: collapse; color: var(--muted); }
 td { padding: 2px 0; color: var(--fg); }
 td.n { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+button { font: inherit; padding: 4px 10px; border-radius: 6px; border: 1px solid var(--muted); background: transparent; color: var(--fg); cursor: pointer; }
+ul#features { margin-top: 6px; }

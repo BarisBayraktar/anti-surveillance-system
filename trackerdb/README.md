@@ -13,7 +13,7 @@ fingerprinting.toml   fingerprinting services
 mobile-sdks.toml      in-app analytics, attribution and ad SDKs
 oem.toml              phone-maker telemetry and system ads
 smart-tv.toml         TV telemetry, ACR (screen-content recognition)
-telemetry/<vendor>    OS telemetry (microsoft, apple, ...)
+telemetry/<vendor>    OS / platform telemetry (microsoft, apple, games)
 games.toml            opt-in: anti-cheat vendors (breaks those games)
 drm.toml              opt-in: DRM / streaming services (breaks them)
 tracking-params.txt   URL parameters stripped by the extension
@@ -36,7 +36,13 @@ references = ["https://..."]              # vendor docs / research; optional if 
 note = "What breaks if blocked"           # optional
 level = "light"                           # opt-in files only: light | moderate | max
 added = "2026-12-13"                      # required
+verified = "2026-12-13"                   # optional: date a maintainer checked it by hand
+verified_by = "maintainer-handle"         # required with verified
 ```
+
+`verified` is a human review: a maintainer saw the endpoint in traffic or in
+vendor docs. It is separate from the automatic corroboration in
+`evidence.json`. Re-review entries older than a year.
 
 **Severity:** *high* means it builds a cross-site or cross-device profile or
 identity. *medium* means product telemetry or measurement. *low* means a policy

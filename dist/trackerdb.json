@@ -1,5 +1,5 @@
 {
- "built": "2026-12-13",
+ "built": "2026-12-14",
  "evidence_checked": "2026-12-13",
  "entries": [
   {
@@ -596,6 +596,58 @@
    "severity": "high",
    "products": [
     "web"
+   ],
+   "added": "2026-12-13",
+   "category": "analytics",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "Peter Lowe",
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "analytics.toml"
+  },
+  {
+   "domain": "api.amplitude.com",
+   "owner": "Amplitude",
+   "purpose": "Product analytics event collection (apps, games, web)",
+   "severity": "medium",
+   "products": [
+    "web",
+    "android",
+    "ios",
+    "games"
+   ],
+   "added": "2026-12-13",
+   "category": "analytics",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "Peter Lowe",
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "analytics.toml"
+  },
+  {
+   "domain": "api.mixpanel.com",
+   "owner": "Mixpanel",
+   "purpose": "Product analytics event collection (apps, games, web)",
+   "severity": "medium",
+   "products": [
+    "web",
+    "android",
+    "ios",
+    "games"
    ],
    "added": "2026-12-13",
    "category": "analytics",
@@ -1509,6 +1561,336 @@
    "source_file": "oem.toml"
   },
   {
+   "domain": "ubacollect-drcn.cloud.dbankcloud.cn",
+   "owner": "Huawei",
+   "purpose": "User-behaviour analytics collection",
+   "severity": "high",
+   "products": [
+    "android"
+   ],
+   "added": "2026-12-13",
+   "category": "oem",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro",
+     "HaGeZi native Huawei"
+    ],
+    "partial": []
+   },
+   "source_file": "oem.toml"
+  },
+  {
+   "domain": "metrics1.data.dbankcloud.cn",
+   "owner": "Huawei",
+   "purpose": "Device metrics",
+   "severity": "medium",
+   "products": [
+    "android"
+   ],
+   "added": "2026-12-13",
+   "category": "oem",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro",
+     "HaGeZi native Huawei"
+    ],
+    "partial": []
+   },
+   "source_file": "oem.toml"
+  },
+  {
+   "domain": "datacollector-dre.dt.dbankcloud.cn",
+   "owner": "Huawei",
+   "purpose": "Data collector (Europe)",
+   "severity": "medium",
+   "products": [
+    "android"
+   ],
+   "added": "2026-12-13",
+   "category": "oem",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro",
+     "HaGeZi native Huawei"
+    ],
+    "partial": []
+   },
+   "source_file": "oem.toml"
+  },
+  {
+   "domain": "metrics-dra.dt.dbankcloud.com",
+   "owner": "Huawei",
+   "purpose": "Device metrics (Asia)",
+   "severity": "medium",
+   "products": [
+    "android"
+   ],
+   "added": "2026-12-13",
+   "category": "oem",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro",
+     "HaGeZi native Huawei"
+    ],
+    "partial": []
+   },
+   "source_file": "oem.toml"
+  },
+  {
+   "domain": "logservice1.dbankcloud.com",
+   "owner": "Huawei",
+   "purpose": "Log upload service",
+   "severity": "medium",
+   "products": [
+    "android"
+   ],
+   "added": "2026-12-13",
+   "category": "oem",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro",
+     "HaGeZi native Huawei"
+    ],
+    "partial": []
+   },
+   "source_file": "oem.toml"
+  },
+  {
+   "domain": "log-eap.coloros.com",
+   "owner": "Oppo",
+   "purpose": "ColorOS event logging",
+   "severity": "medium",
+   "products": [
+    "android"
+   ],
+   "added": "2026-12-13",
+   "category": "oem",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro",
+     "HaGeZi native Oppo/Realme"
+    ],
+    "partial": []
+   },
+   "source_file": "oem.toml"
+  },
+  {
+   "domain": "eap-log-sg.allawnos.com",
+   "owner": "Oppo / Realme",
+   "purpose": "Event logging (Singapore)",
+   "severity": "medium",
+   "products": [
+    "android"
+   ],
+   "added": "2026-12-13",
+   "category": "oem",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro",
+     "HaGeZi native Oppo/Realme"
+    ],
+    "partial": []
+   },
+   "source_file": "oem.toml"
+  },
+  {
+   "domain": "stat.browser.heytapmobi.com",
+   "owner": "Oppo (HeyTap)",
+   "purpose": "HeyTap browser statistics",
+   "severity": "medium",
+   "products": [
+    "android"
+   ],
+   "added": "2026-12-13",
+   "category": "oem",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro",
+     "HaGeZi native Oppo/Realme"
+    ],
+    "partial": []
+   },
+   "source_file": "oem.toml"
+  },
+  {
+   "domain": "logforward.browser.heytapmobi.com",
+   "owner": "Oppo (HeyTap)",
+   "purpose": "HeyTap browser log forwarding",
+   "severity": "medium",
+   "products": [
+    "android"
+   ],
+   "added": "2026-12-13",
+   "category": "oem",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro",
+     "HaGeZi native Oppo/Realme"
+    ],
+    "partial": []
+   },
+   "source_file": "oem.toml"
+  },
+  {
+   "domain": "dragate-sg.dc.heytapmobi.com",
+   "owner": "Oppo (HeyTap)",
+   "purpose": "Data collection gateway",
+   "severity": "medium",
+   "products": [
+    "android"
+   ],
+   "added": "2026-12-13",
+   "category": "oem",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro",
+     "HaGeZi native Oppo/Realme"
+    ],
+    "partial": []
+   },
+   "source_file": "oem.toml"
+  },
+  {
+   "domain": "adlog.vivo.com",
+   "owner": "Vivo",
+   "purpose": "Ad logging",
+   "severity": "high",
+   "products": [
+    "android"
+   ],
+   "added": "2026-12-13",
+   "category": "oem",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro",
+     "HaGeZi native Vivo"
+    ],
+    "partial": []
+   },
+   "source_file": "oem.toml"
+  },
+  {
+   "domain": "asia-adlog.vivoglobal.com",
+   "owner": "Vivo",
+   "purpose": "Ad logging (Asia)",
+   "severity": "high",
+   "products": [
+    "android"
+   ],
+   "added": "2026-12-13",
+   "category": "oem",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro",
+     "HaGeZi native Vivo"
+    ],
+    "partial": []
+   },
+   "source_file": "oem.toml"
+  },
+  {
+   "domain": "in-adlog.vivoglobal.com",
+   "owner": "Vivo",
+   "purpose": "Ad logging (India)",
+   "severity": "high",
+   "products": [
+    "android"
+   ],
+   "added": "2026-12-13",
+   "category": "oem",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro",
+     "HaGeZi native Vivo"
+    ],
+    "partial": []
+   },
+   "source_file": "oem.toml"
+  },
+  {
+   "domain": "adlog.vivo.com.cn",
+   "owner": "Vivo",
+   "purpose": "Ad logging (China)",
+   "severity": "high",
+   "products": [
+    "android"
+   ],
+   "added": "2026-12-13",
+   "category": "oem",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro",
+     "HaGeZi native Vivo"
+    ],
+    "partial": []
+   },
+   "source_file": "oem.toml"
+  },
+  {
+   "domain": "tracking-adnet.vivo.com.cn",
+   "owner": "Vivo",
+   "purpose": "Ad network tracking",
+   "severity": "high",
+   "products": [
+    "android"
+   ],
+   "added": "2026-12-13",
+   "category": "oem",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro",
+     "HaGeZi native Vivo"
+    ],
+    "partial": []
+   },
+   "source_file": "oem.toml"
+  },
+  {
    "domain": "samsungacr.com",
    "owner": "Samsung",
    "purpose": "Automatic content recognition: reports what is on your TV screen",
@@ -1529,6 +1911,256 @@
      "HaGeZi native Samsung"
     ],
     "partial": []
+   },
+   "source_file": "smart-tv.toml"
+  },
+  {
+   "domain": "lgsmartad.com",
+   "owner": "LG",
+   "purpose": "LG smart-TV ad serving",
+   "severity": "high",
+   "products": [
+    "smart-tv"
+   ],
+   "added": "2026-12-13",
+   "category": "smart-tv",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyList",
+     "Peter Lowe",
+     "HaGeZi Pro",
+     "HaGeZi native LG webOS"
+    ],
+    "partial": []
+   },
+   "source_file": "smart-tv.toml"
+  },
+  {
+   "domain": "lgads.tv",
+   "owner": "LG",
+   "purpose": "LG Ads (smart-TV advertising)",
+   "severity": "high",
+   "products": [
+    "smart-tv"
+   ],
+   "added": "2026-12-13",
+   "category": "smart-tv",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro",
+     "HaGeZi native LG webOS"
+    ],
+    "partial": []
+   },
+   "source_file": "smart-tv.toml"
+  },
+  {
+   "domain": "lgads.adsmeasurement.com",
+   "owner": "LG",
+   "purpose": "LG ad measurement",
+   "severity": "high",
+   "products": [
+    "smart-tv"
+   ],
+   "added": "2026-12-13",
+   "category": "smart-tv",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "HaGeZi Pro",
+     "HaGeZi native LG webOS"
+    ],
+    "partial": []
+   },
+   "source_file": "smart-tv.toml"
+  },
+  {
+   "domain": "alphonso.tv",
+   "owner": "LG (Alphonso)",
+   "purpose": "Automatic content recognition on LG TVs",
+   "severity": "high",
+   "products": [
+    "smart-tv"
+   ],
+   "added": "2026-12-13",
+   "category": "smart-tv",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyList",
+     "Peter Lowe",
+     "HaGeZi Pro",
+     "HaGeZi native LG webOS"
+    ],
+    "partial": []
+   },
+   "source_file": "smart-tv.toml"
+  },
+  {
+   "domain": "ads.rokuapi.net",
+   "owner": "Roku",
+   "purpose": "Roku ad API",
+   "severity": "high",
+   "products": [
+    "smart-tv"
+   ],
+   "added": "2026-12-13",
+   "category": "smart-tv",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro",
+     "HaGeZi native Roku"
+    ],
+    "partial": []
+   },
+   "source_file": "smart-tv.toml"
+  },
+  {
+   "domain": "roku.adsmeasurement.com",
+   "owner": "Roku",
+   "purpose": "Roku ad measurement",
+   "severity": "high",
+   "products": [
+    "smart-tv"
+   ],
+   "added": "2026-12-13",
+   "category": "smart-tv",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "HaGeZi Pro",
+     "HaGeZi native Roku"
+    ],
+    "partial": []
+   },
+   "source_file": "smart-tv.toml"
+  },
+  {
+   "domain": "ravm.tv",
+   "owner": "Roku",
+   "purpose": "Roku ad verification / audience measurement",
+   "severity": "high",
+   "products": [
+    "smart-tv"
+   ],
+   "added": "2026-12-13",
+   "category": "smart-tv",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyList",
+     "HaGeZi Pro",
+     "HaGeZi native Roku"
+    ],
+    "partial": [
+     "EasyPrivacy"
+    ]
+   },
+   "source_file": "smart-tv.toml"
+  },
+  {
+   "domain": "ads.vizio.com",
+   "owner": "Vizio",
+   "purpose": "Vizio smart-TV ads",
+   "severity": "high",
+   "products": [
+    "smart-tv"
+   ],
+   "added": "2026-12-13",
+   "category": "smart-tv",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "smart-tv.toml"
+  },
+  {
+   "domain": "control.tvinteractive.tv",
+   "owner": "Vizio (Inscape)",
+   "purpose": "Inscape ACR: reports what is on screen",
+   "severity": "high",
+   "products": [
+    "smart-tv"
+   ],
+   "added": "2026-12-13",
+   "category": "smart-tv",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "smart-tv.toml"
+  },
+  {
+   "domain": "control2.tvinteractive.tv",
+   "owner": "Vizio (Inscape)",
+   "purpose": "Inscape ACR: reports what is on screen",
+   "severity": "high",
+   "products": [
+    "smart-tv"
+   ],
+   "added": "2026-12-13",
+   "category": "smart-tv",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "smart-tv.toml"
+  },
+  {
+   "domain": "samba.tv",
+   "owner": "Samba TV",
+   "purpose": "ACR and cross-device ad targeting built into many TVs",
+   "severity": "high",
+   "products": [
+    "smart-tv"
+   ],
+   "added": "2026-12-13",
+   "category": "smart-tv",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro"
+    ],
+    "partial": [
+     "EasyPrivacy",
+     "Peter Lowe"
+    ]
    },
    "source_file": "smart-tv.toml"
   },
@@ -1735,6 +2367,125 @@
     "partial": []
    },
    "source_file": "telemetry/apple.toml"
+  },
+  {
+   "domain": "perf-events.cloud.unity3d.com",
+   "owner": "Unity",
+   "purpose": "Unity engine performance/usage events from games",
+   "severity": "medium",
+   "products": [
+    "games",
+    "windows",
+    "macos",
+    "android",
+    "ios"
+   ],
+   "added": "2026-12-13",
+   "category": "telemetry",
+   "opt_in": false,
+   "sub": "games",
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "telemetry/games.toml"
+  },
+  {
+   "domain": "telemetry.battle.net",
+   "owner": "Blizzard",
+   "purpose": "Battle.net client and game telemetry",
+   "severity": "medium",
+   "note": "Battle.net login and downloads are not affected",
+   "products": [
+    "games",
+    "windows",
+    "macos"
+   ],
+   "added": "2026-12-13",
+   "category": "telemetry",
+   "opt_in": false,
+   "sub": "games",
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "telemetry/games.toml"
+  },
+  {
+   "domain": "gameanalytics.com",
+   "owner": "GameAnalytics",
+   "purpose": "Game analytics SDK",
+   "severity": "medium",
+   "products": [
+    "games",
+    "android",
+    "ios"
+   ],
+   "added": "2026-12-13",
+   "category": "telemetry",
+   "opt_in": false,
+   "sub": "games",
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "telemetry/games.toml"
+  },
+  {
+   "domain": "telemetry.gfe.nvidia.com",
+   "owner": "NVIDIA",
+   "purpose": "GeForce Experience / NVIDIA app telemetry",
+   "severity": "medium",
+   "products": [
+    "windows",
+    "games"
+   ],
+   "added": "2026-12-13",
+   "category": "telemetry",
+   "opt_in": false,
+   "sub": "games",
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "telemetry/games.toml"
+  },
+  {
+   "domain": "telemetry.nvidia.com",
+   "owner": "NVIDIA",
+   "purpose": "NVIDIA driver telemetry",
+   "severity": "medium",
+   "note": "Driver updates are not affected",
+   "products": [
+    "windows",
+    "games"
+   ],
+   "added": "2026-12-13",
+   "category": "telemetry",
+   "opt_in": false,
+   "sub": "games",
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "telemetry/games.toml"
   },
   {
    "domain": "v10.events.data.microsoft.com",

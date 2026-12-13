@@ -226,7 +226,7 @@ Add to uBlock Origin dashboard → Filters tab:
 
 ---
 
-## Layer 3: System-Wide DNS & Firewall (Windows/macOS/Linux)
+## Layer 3: System-Wide DNS & Firewall (Windows/macOS/GNU/Linux)
 
 ### Windows - Portmaster Integration
 
@@ -343,7 +343,7 @@ Add to uBlock Origin dashboard → Filters tab:
 
 ---
 
-### Linux - Portmaster + nftables Integration
+### GNU/Linux - Portmaster + nftables Integration
 
 **1. Install Portmaster for GNU/Linux:**
 ```bash
@@ -356,7 +356,7 @@ sudo systemctl enable --now portmaster.service
 - Open Portmaster dashboard
 - Add custom rules for BADBOOL domains (as shown in `portmaster-config.md`)
 
-**3. Linux Firewall Configuration (nftables):**
+**3. GNU/Linux Firewall Configuration (nftables):**
 ```bash
 # Create nftables rule set for anti-surveillance
 sudo tee /etc/nftables.d/anti-surveillance.nft << 'EOF'

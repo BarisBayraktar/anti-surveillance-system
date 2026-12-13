@@ -36,6 +36,9 @@ SOURCES = {
     "HaGeZi native TikTok": HZ.format("native.tiktok"),
     "HaGeZi native LG webOS": HZ.format("native.lgwebos"),
     "HaGeZi native Roku": HZ.format("native.roku"),
+    "HaGeZi native Huawei": HZ.format("native.huawei"),
+    "HaGeZi native Oppo/Realme": HZ.format("native.oppo-realme"),
+    "HaGeZi native Vivo": HZ.format("native.vivo"),
 }
 
 

@@ -606,7 +606,7 @@ This configuration reduces Windows system telemetry **with** optional aggressive
 ### Files Created:
 - `windows-telemetry-reduction.md` (this file) - Windows telemetry reduction configuration guide
 - `mac-telemetry-reduction.md` - macOS telemetry reduction with popup warnings
-- `linux-telemetry-reduction.md` - Linux telemetry reduction configuration guide
+- `gnu⁄linux-telemetry-reduction.md` - GNU/Linux telemetry reduction configuration guide
 - `android-ios-rules.md` - Mobile configuration guide
 - `firefox-config.md` - Desktop Firefox configuration guide
 - `portmaster-config.md` - System-wide DNS filtering

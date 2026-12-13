@@ -685,7 +685,7 @@ This GPLv3+ anti-surveillance system now includes **system-wide anti-cheat and D
 - `firefox-config.md` - Desktop Firefox configuration guide
 - `portmaster-config.md` - GNU/Linux Portmaster system-wide filter configuration
 - `chromium-browser-config.md` - Chromium-based browsers + Windows/macOS firewall integration
-- `linux-telemetry-reduction.md` - Linux telemetry reduction configuration guide
+- `gnu⁄linux-telemetry-reduction.md` - GNU/Linux telemetry reduction configuration guide
 - `anti-cheat-drm-block.md` (this file) - Anti-cheat & DRM blocking for all platforms
 
 ### Deployment:

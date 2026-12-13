@@ -1,0 +1,45 @@
+# TrackerDB: telemetry. Schema: trackerdb/README.md
+category = "telemetry"
+opt_in = false
+
+[[entry]]
+domain = "perf-events.cloud.unity3d.com"
+owner = "Unity"
+purpose = "Unity engine performance/usage events from games"
+severity = "medium"
+products = ["games", "windows", "macos", "android", "ios"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "telemetry.battle.net"
+owner = "Blizzard"
+purpose = "Battle.net client and game telemetry"
+severity = "medium"
+note = "Battle.net login and downloads are not affected"
+products = ["games", "windows", "macos"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "gameanalytics.com"
+owner = "GameAnalytics"
+purpose = "Game analytics SDK"
+severity = "medium"
+products = ["games", "android", "ios"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "telemetry.gfe.nvidia.com"
+owner = "NVIDIA"
+purpose = "GeForce Experience / NVIDIA app telemetry"
+severity = "medium"
+products = ["windows", "games"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "telemetry.nvidia.com"
+owner = "NVIDIA"
+purpose = "NVIDIA driver telemetry"
+severity = "medium"
+note = "Driver updates are not affected"
+products = ["windows", "games"]
+added = "2026-12-13"

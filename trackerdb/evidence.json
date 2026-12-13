@@ -12,7 +12,10 @@
   "HaGeZi native Xiaomi": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.xiaomi-onlydomains.txt",
   "HaGeZi native TikTok": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.tiktok-onlydomains.txt",
   "HaGeZi native LG webOS": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.lgwebos-onlydomains.txt",
-  "HaGeZi native Roku": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.roku-onlydomains.txt"
+  "HaGeZi native Roku": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.roku-onlydomains.txt",
+  "HaGeZi native Huawei": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.huawei-onlydomains.txt",
+  "HaGeZi native Oppo/Realme": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.oppo-realme-onlydomains.txt",
+  "HaGeZi native Vivo": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.vivo-onlydomains.txt"
  },
  "domains": {
   "doubleclick.net": {
@@ -225,6 +228,22 @@
    "partial": []
   },
   "hotjar.com": {
+   "listed": [
+    "EasyPrivacy",
+    "Peter Lowe",
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "api.amplitude.com": {
+   "listed": [
+    "EasyPrivacy",
+    "Peter Lowe",
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "api.mixpanel.com": {
    "listed": [
     "EasyPrivacy",
     "Peter Lowe",
@@ -501,6 +520,111 @@
    ],
    "partial": []
   },
+  "ubacollect-drcn.cloud.dbankcloud.cn": {
+   "listed": [
+    "HaGeZi Pro",
+    "HaGeZi native Huawei"
+   ],
+   "partial": []
+  },
+  "metrics1.data.dbankcloud.cn": {
+   "listed": [
+    "HaGeZi Pro",
+    "HaGeZi native Huawei"
+   ],
+   "partial": []
+  },
+  "datacollector-dre.dt.dbankcloud.cn": {
+   "listed": [
+    "HaGeZi Pro",
+    "HaGeZi native Huawei"
+   ],
+   "partial": []
+  },
+  "metrics-dra.dt.dbankcloud.com": {
+   "listed": [
+    "HaGeZi Pro",
+    "HaGeZi native Huawei"
+   ],
+   "partial": []
+  },
+  "logservice1.dbankcloud.com": {
+   "listed": [
+    "HaGeZi Pro",
+    "HaGeZi native Huawei"
+   ],
+   "partial": []
+  },
+  "log-eap.coloros.com": {
+   "listed": [
+    "HaGeZi Pro",
+    "HaGeZi native Oppo/Realme"
+   ],
+   "partial": []
+  },
+  "eap-log-sg.allawnos.com": {
+   "listed": [
+    "HaGeZi Pro",
+    "HaGeZi native Oppo/Realme"
+   ],
+   "partial": []
+  },
+  "stat.browser.heytapmobi.com": {
+   "listed": [
+    "HaGeZi Pro",
+    "HaGeZi native Oppo/Realme"
+   ],
+   "partial": []
+  },
+  "logforward.browser.heytapmobi.com": {
+   "listed": [
+    "HaGeZi Pro",
+    "HaGeZi native Oppo/Realme"
+   ],
+   "partial": []
+  },
+  "dragate-sg.dc.heytapmobi.com": {
+   "listed": [
+    "HaGeZi Pro",
+    "HaGeZi native Oppo/Realme"
+   ],
+   "partial": []
+  },
+  "adlog.vivo.com": {
+   "listed": [
+    "HaGeZi Pro",
+    "HaGeZi native Vivo"
+   ],
+   "partial": []
+  },
+  "asia-adlog.vivoglobal.com": {
+   "listed": [
+    "HaGeZi Pro",
+    "HaGeZi native Vivo"
+   ],
+   "partial": []
+  },
+  "in-adlog.vivoglobal.com": {
+   "listed": [
+    "HaGeZi Pro",
+    "HaGeZi native Vivo"
+   ],
+   "partial": []
+  },
+  "adlog.vivo.com.cn": {
+   "listed": [
+    "HaGeZi Pro",
+    "HaGeZi native Vivo"
+   ],
+   "partial": []
+  },
+  "tracking-adnet.vivo.com.cn": {
+   "listed": [
+    "HaGeZi Pro",
+    "HaGeZi native Vivo"
+   ],
+   "partial": []
+  },
   "samsungacr.com": {
    "listed": [
     "EasyList",
@@ -509,6 +633,91 @@
     "HaGeZi native Samsung"
    ],
    "partial": []
+  },
+  "lgsmartad.com": {
+   "listed": [
+    "EasyList",
+    "Peter Lowe",
+    "HaGeZi Pro",
+    "HaGeZi native LG webOS"
+   ],
+   "partial": []
+  },
+  "lgads.tv": {
+   "listed": [
+    "HaGeZi Pro",
+    "HaGeZi native LG webOS"
+   ],
+   "partial": []
+  },
+  "lgads.adsmeasurement.com": {
+   "listed": [
+    "EasyPrivacy",
+    "HaGeZi Pro",
+    "HaGeZi native LG webOS"
+   ],
+   "partial": []
+  },
+  "alphonso.tv": {
+   "listed": [
+    "EasyList",
+    "Peter Lowe",
+    "HaGeZi Pro",
+    "HaGeZi native LG webOS"
+   ],
+   "partial": []
+  },
+  "ads.rokuapi.net": {
+   "listed": [
+    "HaGeZi Pro",
+    "HaGeZi native Roku"
+   ],
+   "partial": []
+  },
+  "roku.adsmeasurement.com": {
+   "listed": [
+    "EasyPrivacy",
+    "HaGeZi Pro",
+    "HaGeZi native Roku"
+   ],
+   "partial": []
+  },
+  "ravm.tv": {
+   "listed": [
+    "EasyList",
+    "HaGeZi Pro",
+    "HaGeZi native Roku"
+   ],
+   "partial": [
+    "EasyPrivacy"
+   ]
+  },
+  "ads.vizio.com": {
+   "listed": [
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "control.tvinteractive.tv": {
+   "listed": [
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "control2.tvinteractive.tv": {
+   "listed": [
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "samba.tv": {
+   "listed": [
+    "HaGeZi Pro"
+   ],
+   "partial": [
+    "EasyPrivacy",
+    "Peter Lowe"
+   ]
   },
   "xp.apple.com": {
    "listed": [
@@ -571,6 +780,38 @@
    "listed": [
     "HaGeZi Pro",
     "HaGeZi native Apple"
+   ],
+   "partial": []
+  },
+  "perf-events.cloud.unity3d.com": {
+   "listed": [
+    "EasyPrivacy",
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "telemetry.battle.net": {
+   "listed": [
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "gameanalytics.com": {
+   "listed": [
+    "EasyPrivacy",
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "telemetry.gfe.nvidia.com": {
+   "listed": [
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "telemetry.nvidia.com": {
+   "listed": [
+    "HaGeZi Pro"
    ],
    "partial": []
   },
