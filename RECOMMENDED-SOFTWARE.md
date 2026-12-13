@@ -12,7 +12,7 @@ category** with its license. The same data drives the install warning and
 | 1. Browser | [LibreWolf](https://librewolf.net) or [Zen Browser](https://zen-browser.app), with [uBlock Origin](https://ublockorigin.com). Also good: [Firefox](https://www.mozilla.org/firefox/), [Mullvad Browser](https://mullvad.net/browser), [GNU IceCat](https://www.gnu.org/software/gnuzilla/). If you need Chromium: [Helium](https://helium.computer), [Cromite](https://github.com/uazo/cromite) | [IronFox](https://gitlab.com/ironfox-oss/IronFox) / [Cromite](https://github.com/uazo/cromite) (Android), Safari + content blocker (iOS) |
 | 2. Block trackers everywhere | [Portmaster](https://safing.io) (Windows, GNU/Linux), [LuLu](https://objective-see.org/products/lulu.html) (macOS) | [BlockAds](https://github.com/pass-with-high-score/blockads-android) or [RethinkDNS](https://rethinkdns.com) (Android), encrypted-DNS profile (iOS) |
 | 3. Cut OS telemetry | [WinUtil](https://github.com/ChrisTitusTech/winutil) or `os/windows/harden.ps1`; `os/macos/harden.sh` | `os/android/harden.sh`; `os/ios/README.md` |
-| 4. Messaging | [Signal](https://signal.org) | Signal / [Molly](https://molly.im) |
+| 4. Messaging | [Signal](https://signal.org), SimpleX, or Jami | Signal / [Molly](https://molly.im) |
 | 5. Passwords + 2FA | [KeePassXC](https://keepassxc.org) or [Bitwarden](https://bitwarden.com) | [KeePassDX](https://www.keepassdx.com), [Aegis](https://getaegis.app) / [Stratum](https://stratumauth.com) |
 | 6. Hide your IP | [Mullvad VPN](https://mullvad.net) or [Tor Browser](https://www.torproject.org) | [Orbot](https://orbot.app) (always-on, block without VPN) |
 
