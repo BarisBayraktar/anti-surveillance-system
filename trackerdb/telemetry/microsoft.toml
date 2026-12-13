@@ -1,0 +1,66 @@
+# TrackerDB: telemetry. Schema: trackerdb/README.md
+category = "telemetry"
+opt_in = false
+
+[[entry]]
+domain = "v10.events.data.microsoft.com"
+owner = "Microsoft"
+purpose = "Diagnostic data upload"
+severity = "medium"
+products = ["windows"]
+references = ["https://learn.microsoft.com/windows/privacy/manage-windows-11-endpoints"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "v20.events.data.microsoft.com"
+owner = "Microsoft"
+purpose = "Diagnostic data upload"
+severity = "medium"
+products = ["windows"]
+references = ["https://learn.microsoft.com/windows/privacy/manage-windows-11-endpoints"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "self.events.data.microsoft.com"
+owner = "Microsoft"
+purpose = "Diagnostic data upload"
+severity = "medium"
+products = ["windows"]
+references = ["https://learn.microsoft.com/windows/privacy/manage-windows-11-endpoints"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "umwatson.events.data.microsoft.com"
+owner = "Microsoft"
+purpose = "Windows Error Reporting"
+severity = "medium"
+products = ["windows"]
+references = ["https://learn.microsoft.com/windows/privacy/manage-windows-11-endpoints"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "watson.telemetry.microsoft.com"
+owner = "Microsoft"
+purpose = "Windows Error Reporting"
+severity = "medium"
+products = ["windows"]
+references = ["https://learn.microsoft.com/windows/privacy/manage-windows-11-endpoints"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "vortex.data.microsoft.com"
+owner = "Microsoft"
+purpose = "Legacy telemetry"
+severity = "medium"
+products = ["windows"]
+references = ["https://learn.microsoft.com/windows/privacy/manage-windows-11-endpoints"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "vortex-win.data.microsoft.com"
+owner = "Microsoft"
+purpose = "Legacy telemetry"
+severity = "medium"
+products = ["windows"]
+references = ["https://learn.microsoft.com/windows/privacy/manage-windows-11-endpoints"]
+added = "2026-12-13"

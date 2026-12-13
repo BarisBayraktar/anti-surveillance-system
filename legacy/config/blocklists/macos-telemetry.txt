@@ -1,0 +1,7 @@
+# Apple analytics/ad endpoints. Software Update, App Store and iCloud sync are
+# NOT affected by this list (apple.com itself is not listed on purpose).
+xp.apple.com
+metrics.icloud.com
+iadsdk.apple.com
+api-adservices.apple.com
+books-analytics-events.apple.com

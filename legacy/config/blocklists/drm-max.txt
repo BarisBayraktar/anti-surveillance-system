@@ -1,0 +1,10 @@
+# DRM - Anti-Surveillance (blocks these streaming services entirely)
+widevine.com
+playready.com
+vudustreaming.com
+netflix.com
+nflxext.com
+disneyplus.com
+disney-api.com
+hbomax.com
+hbo.com

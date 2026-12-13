@@ -1,0 +1,9 @@
+# Windows diagnostic-data endpoints. Windows Update, Defender and the Store are
+# NOT affected by this list (no update/store hosts are listed on purpose).
+v10.events.data.microsoft.com
+v20.events.data.microsoft.com
+self.events.data.microsoft.com
+umwatson.events.data.microsoft.com
+watson.telemetry.microsoft.com
+vortex.data.microsoft.com
+vortex-win.data.microsoft.com

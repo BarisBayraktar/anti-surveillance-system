@@ -1,0 +1,24 @@
+# URL query parameters stripped from navigations by the extension.
+utm_source
+utm_medium
+utm_campaign
+utm_term
+utm_content
+utm_id
+fbclid
+gclid
+gclsrc
+dclid
+gbraid
+wbraid
+msclkid
+twclid
+ttclid
+li_fat_id
+igshid
+mc_eid
+mc_cid
+_hsenc
+_hsmi
+yclid
+epik

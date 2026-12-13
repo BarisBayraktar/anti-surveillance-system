@@ -1,0 +1,26 @@
+[Adblock Plus 2.0]
+! Title: Anti-Surveillance System - android-telemetry
+! Anti-Surveillance System - android-telemetry
+! License: GPL-3.0-or-later. Built 2026-12-13 from TrackerDB.
+! Why is X blocked?  python3 tools/explain.py X
+||api.ad.xiaomi.com^
+||app-measurement.com^
+||app.adjust.com^
+||applovin.com^
+||applvn.com^
+||appsflyer.com^
+||appsflyersdk.com^
+||branch.io^
+||chartboost.com^
+||crashlyticsreports-pa.googleapis.com^
+||data.mistat.intl.xiaomi.com^
+||data.mistat.xiaomi.com^
+||firebase-settings.crashlytics.com^
+||firebaselogging-pa.googleapis.com^
+||inmobi.com^
+||samsungads.com^
+||sdkconfig.ad.xiaomi.com^
+||supersonicads.com^
+||tracking.miui.com^
+||unityads.unity3d.com^
+||vungle.com^

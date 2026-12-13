@@ -1,0 +1,8 @@
+# Anti-Surveillance System - macos-telemetry
+# License: GPL-3.0-or-later. Built 2026-12-13 from TrackerDB.
+# Why is X blocked?  python3 tools/explain.py X
+0.0.0.0 api-adservices.apple.com
+0.0.0.0 books-analytics-events.apple.com
+0.0.0.0 iadsdk.apple.com
+0.0.0.0 metrics.icloud.com
+0.0.0.0 xp.apple.com

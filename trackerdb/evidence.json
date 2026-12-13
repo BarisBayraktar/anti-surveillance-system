@@ -1,0 +1,699 @@
+{
+ "checked": "2026-12-13",
+ "sources": {
+  "EasyList": "https://easylist.to/easylist/easylist.txt",
+  "EasyPrivacy": "https://easylist.to/easylist/easyprivacy.txt",
+  "Peter Lowe": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=nohtml&showintro=0&mimetype=plaintext",
+  "HaGeZi Pro": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro-onlydomains.txt",
+  "HaGeZi native Windows/Office": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.winoffice-onlydomains.txt",
+  "HaGeZi native Apple": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.apple-onlydomains.txt",
+  "HaGeZi native Amazon": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.amazon-onlydomains.txt",
+  "HaGeZi native Samsung": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.samsung-onlydomains.txt",
+  "HaGeZi native Xiaomi": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.xiaomi-onlydomains.txt",
+  "HaGeZi native TikTok": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.tiktok-onlydomains.txt",
+  "HaGeZi native LG webOS": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.lgwebos-onlydomains.txt",
+  "HaGeZi native Roku": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/native.roku-onlydomains.txt"
+ },
+ "domains": {
+  "doubleclick.net": {
+   "listed": [
+    "EasyList",
+    "Peter Lowe"
+   ],
+   "partial": [
+    "EasyPrivacy",
+    "HaGeZi Pro"
+   ]
+  },
+  "googlesyndication.com": {
+   "listed": [
+    "Peter Lowe",
+    "HaGeZi Pro"
+   ],
+   "partial": [
+    "EasyList",
+    "EasyPrivacy"
+   ]
+  },
+  "googleadservices.com": {
+   "listed": [
+    "EasyPrivacy",
+    "Peter Lowe"
+   ],
+   "partial": [
+    "EasyList",
+    "HaGeZi Pro"
+   ]
+  },
+  "googletagservices.com": {
+   "listed": [
+    "EasyList",
+    "Peter Lowe"
+   ],
+   "partial": []
+  },
+  "adservice.google.com": {
+   "listed": [
+    "Peter Lowe"
+   ],
+   "partial": []
+  },
+  "an.facebook.com": {
+   "listed": [
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "ads-api.twitter.com": {
+   "listed": [
+    "EasyPrivacy",
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "amazon-adsystem.com": {
+   "listed": [
+    "EasyList",
+    "Peter Lowe"
+   ],
+   "partial": [
+    "HaGeZi Pro",
+    "HaGeZi native Amazon"
+   ]
+  },
+  "adnxs.com": {
+   "listed": [
+    "EasyList",
+    "Peter Lowe",
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "adsrvr.org": {
+   "listed": [
+    "EasyList",
+    "Peter Lowe",
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "casalemedia.com": {
+   "listed": [
+    "EasyList",
+    "Peter Lowe",
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "criteo.com": {
+   "listed": [
+    "EasyPrivacy",
+    "Peter Lowe",
+    "HaGeZi Pro"
+   ],
+   "partial": [
+    "EasyList"
+   ]
+  },
+  "criteo.net": {
+   "listed": [
+    "EasyPrivacy",
+    "Peter Lowe",
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "openx.net": {
+   "listed": [
+    "EasyList",
+    "Peter Lowe",
+    "HaGeZi Pro"
+   ],
+   "partial": [
+    "HaGeZi native Samsung"
+   ]
+  },
+  "pubmatic.com": {
+   "listed": [
+    "EasyList",
+    "HaGeZi Pro"
+   ],
+   "partial": [
+    "Peter Lowe"
+   ]
+  },
+  "rubiconproject.com": {
+   "listed": [
+    "EasyList",
+    "Peter Lowe"
+   ],
+   "partial": [
+    "HaGeZi Pro"
+   ]
+  },
+  "taboola.com": {
+   "listed": [
+    "EasyList",
+    "EasyPrivacy",
+    "Peter Lowe",
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "outbrain.com": {
+   "listed": [
+    "EasyPrivacy",
+    "Peter Lowe",
+    "HaGeZi Pro"
+   ],
+   "partial": [
+    "EasyList"
+   ]
+  },
+  "google-analytics.com": {
+   "listed": [
+    "EasyPrivacy",
+    "Peter Lowe",
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "googletagmanager.com": {
+   "listed": [
+    "EasyPrivacy",
+    "Peter Lowe"
+   ],
+   "partial": []
+  },
+  "analytics.twitter.com": {
+   "listed": [
+    "EasyPrivacy"
+   ],
+   "partial": []
+  },
+  "clarity.ms": {
+   "listed": [
+    "EasyPrivacy",
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "omtrdc.net": {
+   "listed": [
+    "EasyPrivacy",
+    "Peter Lowe"
+   ],
+   "partial": [
+    "HaGeZi Pro",
+    "HaGeZi native Samsung"
+   ]
+  },
+  "quantserve.com": {
+   "listed": [
+    "EasyPrivacy",
+    "Peter Lowe",
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "scorecardresearch.com": {
+   "listed": [
+    "EasyPrivacy",
+    "Peter Lowe",
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "hotjar.com": {
+   "listed": [
+    "EasyPrivacy",
+    "Peter Lowe",
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "demdex.net": {
+   "listed": [
+    "EasyPrivacy",
+    "Peter Lowe",
+    "HaGeZi Pro"
+   ],
+   "partial": [
+    "HaGeZi native Samsung"
+   ]
+  },
+  "krxd.net": {
+   "listed": [
+    "EasyPrivacy",
+    "Peter Lowe"
+   ],
+   "partial": [
+    "HaGeZi Pro"
+   ]
+  },
+  "rlcdn.com": {
+   "listed": [
+    "EasyList",
+    "Peter Lowe",
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "widevine.com": {
+   "listed": [],
+   "partial": []
+  },
+  "playready.com": {
+   "listed": [],
+   "partial": []
+  },
+  "vudustreaming.com": {
+   "listed": [],
+   "partial": []
+  },
+  "netflix.com": {
+   "listed": [],
+   "partial": [
+    "EasyPrivacy",
+    "Peter Lowe",
+    "HaGeZi Pro"
+   ]
+  },
+  "nflxext.com": {
+   "listed": [],
+   "partial": []
+  },
+  "disneyplus.com": {
+   "listed": [],
+   "partial": [
+    "EasyPrivacy",
+    "Peter Lowe"
+   ]
+  },
+  "disney-api.com": {
+   "listed": [],
+   "partial": []
+  },
+  "hbomax.com": {
+   "listed": [],
+   "partial": [
+    "HaGeZi Pro"
+   ]
+  },
+  "hbo.com": {
+   "listed": [],
+   "partial": [
+    "EasyPrivacy"
+   ]
+  },
+  "fpnpmcdn.net": {
+   "listed": [
+    "EasyList",
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "battleye.com": {
+   "listed": [],
+   "partial": []
+  },
+  "easyanticheat.net": {
+   "listed": [],
+   "partial": []
+  },
+  "even-balance.com": {
+   "listed": [],
+   "partial": []
+  },
+  "punkbuster.com": {
+   "listed": [],
+   "partial": []
+  },
+  "wellbia.com": {
+   "listed": [],
+   "partial": []
+  },
+  "nprotect.com": {
+   "listed": [],
+   "partial": []
+  },
+  "riotgames.com": {
+   "listed": [],
+   "partial": [
+    "EasyPrivacy",
+    "HaGeZi Pro"
+   ]
+  },
+  "app-measurement.com": {
+   "listed": [
+    "Peter Lowe",
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "firebaselogging-pa.googleapis.com": {
+   "listed": [
+    "EasyPrivacy",
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "crashlyticsreports-pa.googleapis.com": {
+   "listed": [
+    "EasyPrivacy",
+    "Peter Lowe",
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "firebase-settings.crashlytics.com": {
+   "listed": [
+    "EasyPrivacy",
+    "Peter Lowe",
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "app.adjust.com": {
+   "listed": [
+    "EasyList",
+    "EasyPrivacy",
+    "Peter Lowe"
+   ],
+   "partial": []
+  },
+  "appsflyer.com": {
+   "listed": [
+    "Peter Lowe"
+   ],
+   "partial": [
+    "EasyPrivacy",
+    "HaGeZi Pro"
+   ]
+  },
+  "appsflyersdk.com": {
+   "listed": [
+    "HaGeZi Pro"
+   ],
+   "partial": [
+    "EasyPrivacy"
+   ]
+  },
+  "branch.io": {
+   "listed": [
+    "EasyPrivacy",
+    "HaGeZi Pro"
+   ],
+   "partial": [
+    "Peter Lowe"
+   ]
+  },
+  "unityads.unity3d.com": {
+   "listed": [
+    "HaGeZi Pro"
+   ],
+   "partial": [
+    "Peter Lowe"
+   ]
+  },
+  "applovin.com": {
+   "listed": [
+    "Peter Lowe",
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "applvn.com": {
+   "listed": [
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "supersonicads.com": {
+   "listed": [
+    "Peter Lowe",
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "inmobi.com": {
+   "listed": [
+    "Peter Lowe"
+   ],
+   "partial": [
+    "EasyPrivacy",
+    "HaGeZi Pro"
+   ]
+  },
+  "vungle.com": {
+   "listed": [
+    "Peter Lowe",
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "chartboost.com": {
+   "listed": [
+    "Peter Lowe",
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "tracking.miui.com": {
+   "listed": [
+    "EasyPrivacy",
+    "Peter Lowe",
+    "HaGeZi Pro",
+    "HaGeZi native Xiaomi"
+   ],
+   "partial": []
+  },
+  "data.mistat.xiaomi.com": {
+   "listed": [
+    "HaGeZi Pro",
+    "HaGeZi native Xiaomi"
+   ],
+   "partial": []
+  },
+  "data.mistat.intl.xiaomi.com": {
+   "listed": [
+    "HaGeZi Pro",
+    "HaGeZi native Xiaomi"
+   ],
+   "partial": []
+  },
+  "api.ad.xiaomi.com": {
+   "listed": [
+    "EasyList",
+    "Peter Lowe",
+    "HaGeZi Pro",
+    "HaGeZi native Xiaomi"
+   ],
+   "partial": []
+  },
+  "sdkconfig.ad.xiaomi.com": {
+   "listed": [
+    "EasyList",
+    "Peter Lowe",
+    "HaGeZi Pro",
+    "HaGeZi native Xiaomi"
+   ],
+   "partial": []
+  },
+  "samsungads.com": {
+   "listed": [
+    "EasyList",
+    "Peter Lowe",
+    "HaGeZi Pro",
+    "HaGeZi native Samsung"
+   ],
+   "partial": []
+  },
+  "samsungadhub.com": {
+   "listed": [],
+   "partial": []
+  },
+  "samsungacr.com": {
+   "listed": [
+    "EasyList",
+    "Peter Lowe",
+    "HaGeZi Pro",
+    "HaGeZi native Samsung"
+   ],
+   "partial": []
+  },
+  "xp.apple.com": {
+   "listed": [
+    "HaGeZi native Apple"
+   ],
+   "partial": []
+  },
+  "metrics.icloud.com": {
+   "listed": [
+    "EasyPrivacy",
+    "Peter Lowe",
+    "HaGeZi Pro",
+    "HaGeZi native Apple"
+   ],
+   "partial": []
+  },
+  "iadsdk.apple.com": {
+   "listed": [
+    "HaGeZi Pro",
+    "HaGeZi native Apple"
+   ],
+   "partial": []
+  },
+  "api-adservices.apple.com": {
+   "listed": [
+    "HaGeZi Pro",
+    "HaGeZi native Apple"
+   ],
+   "partial": []
+  },
+  "books-analytics-events.apple.com": {
+   "listed": [
+    "HaGeZi Pro",
+    "HaGeZi native Apple"
+   ],
+   "partial": []
+  },
+  "weather-analytics-events.apple.com": {
+   "listed": [
+    "HaGeZi Pro",
+    "HaGeZi native Apple"
+   ],
+   "partial": []
+  },
+  "stocks-analytics-events.apple.com": {
+   "listed": [
+    "HaGeZi Pro",
+    "HaGeZi native Apple"
+   ],
+   "partial": []
+  },
+  "notes-analytics-events.apple.com": {
+   "listed": [
+    "HaGeZi Pro",
+    "HaGeZi native Apple"
+   ],
+   "partial": []
+  },
+  "news-events.apple.com": {
+   "listed": [
+    "HaGeZi Pro",
+    "HaGeZi native Apple"
+   ],
+   "partial": []
+  },
+  "v10.events.data.microsoft.com": {
+   "listed": [
+    "HaGeZi native Windows/Office"
+   ],
+   "partial": []
+  },
+  "v20.events.data.microsoft.com": {
+   "listed": [
+    "HaGeZi native Windows/Office"
+   ],
+   "partial": []
+  },
+  "self.events.data.microsoft.com": {
+   "listed": [
+    "HaGeZi native Windows/Office"
+   ],
+   "partial": []
+  },
+  "umwatson.events.data.microsoft.com": {
+   "listed": [
+    "HaGeZi Pro",
+    "HaGeZi native Windows/Office"
+   ],
+   "partial": []
+  },
+  "watson.telemetry.microsoft.com": {
+   "listed": [
+    "HaGeZi Pro",
+    "HaGeZi native Windows/Office"
+   ],
+   "partial": []
+  },
+  "vortex.data.microsoft.com": {
+   "listed": [
+    "EasyPrivacy",
+    "HaGeZi Pro",
+    "HaGeZi native Windows/Office"
+   ],
+   "partial": []
+  },
+  "vortex-win.data.microsoft.com": {
+   "listed": [
+    "HaGeZi Pro",
+    "HaGeZi native Windows/Office"
+   ],
+   "partial": []
+  },
+  "connect.facebook.net": {
+   "listed": [
+    "EasyPrivacy"
+   ],
+   "partial": []
+  },
+  "ads-twitter.com": {
+   "listed": [
+    "Peter Lowe",
+    "HaGeZi Pro"
+   ],
+   "partial": [
+    "EasyList"
+   ]
+  },
+  "bat.bing.com": {
+   "listed": [
+    "EasyPrivacy",
+    "Peter Lowe",
+    "HaGeZi Pro",
+    "HaGeZi native Windows/Office"
+   ],
+   "partial": []
+  },
+  "px.ads.linkedin.com": {
+   "listed": [
+    "EasyList",
+    "Peter Lowe",
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "analytics.tiktok.com": {
+   "listed": [
+    "EasyPrivacy",
+    "Peter Lowe",
+    "HaGeZi Pro",
+    "HaGeZi native TikTok"
+   ],
+   "partial": []
+  },
+  "ct.pinterest.com": {
+   "listed": [
+    "EasyPrivacy",
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "tr.snapchat.com": {
+   "listed": [
+    "EasyPrivacy",
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  },
+  "sc-static.net": {
+   "listed": [
+    "EasyPrivacy",
+    "HaGeZi Pro"
+   ],
+   "partial": []
+  }
+ }
+}

@@ -1,0 +1,28 @@
+# Android / mobile-SDK telemetry & ad endpoints. Play Store, Play Services
+# login, push (FCM: mtalk.google.com) and updates are NOT listed on purpose.
+firebaselogging-pa.googleapis.com
+crashlyticsreports-pa.googleapis.com
+firebase-settings.crashlytics.com
+app-measurement.com
+# Xiaomi / MIUI analytics & ads
+tracking.miui.com
+data.mistat.xiaomi.com
+data.mistat.intl.xiaomi.com
+api.ad.xiaomi.com
+sdkconfig.ad.xiaomi.com
+# Samsung ads
+samsungads.com
+samsungadhub.com
+# Mobile attribution / ad SDKs
+app.adjust.com
+appsflyer.com
+appsflyersdk.com
+branch.io
+app-measurement.com
+unityads.unity3d.com
+applovin.com
+applvn.com
+supersonicads.com
+inmobi.com
+vungle.com
+chartboost.com

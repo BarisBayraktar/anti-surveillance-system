@@ -1,0 +1,66 @@
+# TrackerDB: games. Schema: trackerdb/README.md
+category = "games"
+opt_in = true
+
+[[entry]]
+domain = "battleye.com"
+owner = "BattlEye"
+purpose = "Kernel anti-cheat vendor endpoint"
+severity = "medium"
+level = "light"
+products = ["games"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "easyanticheat.net"
+owner = "Epic (Easy Anti-Cheat)"
+purpose = "Kernel anti-cheat vendor endpoint"
+severity = "medium"
+level = "light"
+products = ["games"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "even-balance.com"
+owner = "Even Balance (PunkBuster)"
+purpose = "Kernel anti-cheat vendor endpoint"
+severity = "medium"
+level = "moderate"
+products = ["games"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "punkbuster.com"
+owner = "Even Balance (PunkBuster)"
+purpose = "Kernel anti-cheat vendor endpoint"
+severity = "medium"
+level = "moderate"
+products = ["games"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "wellbia.com"
+owner = "Wellbia (XIGNCODE3)"
+purpose = "Kernel anti-cheat vendor endpoint"
+severity = "medium"
+level = "moderate"
+products = ["games"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "nprotect.com"
+owner = "INCA (nProtect GameGuard)"
+purpose = "Kernel anti-cheat vendor endpoint"
+severity = "medium"
+level = "moderate"
+products = ["games"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "riotgames.com"
+owner = "Riot Games"
+purpose = "Entire Riot platform (Vanguard)"
+severity = "medium"
+level = "max"
+products = ["games"]
+added = "2026-12-13"

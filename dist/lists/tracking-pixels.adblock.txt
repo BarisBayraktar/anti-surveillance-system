@@ -1,0 +1,13 @@
+[Adblock Plus 2.0]
+! Title: Anti-Surveillance System - tracking-pixels
+! Anti-Surveillance System - tracking-pixels
+! License: GPL-3.0-or-later. Built 2026-12-13 from TrackerDB.
+! Why is X blocked?  python3 tools/explain.py X
+||ads-twitter.com^
+||analytics.tiktok.com^
+||bat.bing.com^
+||connect.facebook.net^
+||ct.pinterest.com^
+||px.ads.linkedin.com^
+||sc-static.net^
+||tr.snapchat.com^

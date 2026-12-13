@@ -1,0 +1,147 @@
+# TrackerDB: advertising. Schema: trackerdb/README.md
+category = "advertising"
+opt_in = false
+
+[[entry]]
+domain = "doubleclick.net"
+owner = "Google"
+purpose = "Ad serving, cross-site conversion tracking"
+severity = "high"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "googlesyndication.com"
+owner = "Google"
+purpose = "AdSense ad delivery"
+severity = "high"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "googleadservices.com"
+owner = "Google"
+purpose = "Google Ads conversion tracking"
+severity = "high"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "googletagservices.com"
+owner = "Google"
+purpose = "Google Publisher Tag ad loader"
+severity = "high"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "adservice.google.com"
+owner = "Google"
+purpose = "Ad personalisation / cookie matching"
+severity = "high"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "an.facebook.com"
+owner = "Meta"
+purpose = "Meta Audience Network ads in third-party apps"
+severity = "high"
+products = ["web", "android", "ios"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "ads-api.twitter.com"
+owner = "X Corp"
+purpose = "X Ads API"
+severity = "medium"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "amazon-adsystem.com"
+owner = "Amazon"
+purpose = "Amazon ad serving and cross-site targeting"
+severity = "high"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "adnxs.com"
+owner = "Microsoft (Xandr)"
+purpose = "Programmatic ad exchange / real-time bidding (shares your profile with bidders)"
+severity = "high"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "adsrvr.org"
+owner = "The Trade Desk"
+purpose = "Programmatic ad exchange / real-time bidding (shares your profile with bidders)"
+severity = "high"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "casalemedia.com"
+owner = "Index Exchange"
+purpose = "Programmatic ad exchange / real-time bidding (shares your profile with bidders)"
+severity = "high"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "criteo.com"
+owner = "Criteo"
+purpose = "Programmatic ad exchange / real-time bidding (shares your profile with bidders)"
+severity = "high"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "criteo.net"
+owner = "Criteo"
+purpose = "Programmatic ad exchange / real-time bidding (shares your profile with bidders)"
+severity = "high"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "openx.net"
+owner = "OpenX"
+purpose = "Programmatic ad exchange / real-time bidding (shares your profile with bidders)"
+severity = "high"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "pubmatic.com"
+owner = "PubMatic"
+purpose = "Programmatic ad exchange / real-time bidding (shares your profile with bidders)"
+severity = "high"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "rubiconproject.com"
+owner = "Magnite"
+purpose = "Programmatic ad exchange / real-time bidding (shares your profile with bidders)"
+severity = "high"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "taboola.com"
+owner = "Taboola"
+purpose = "Programmatic ad exchange / real-time bidding (shares your profile with bidders)"
+severity = "high"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "outbrain.com"
+owner = "Outbrain"
+purpose = "Programmatic ad exchange / real-time bidding (shares your profile with bidders)"
+severity = "high"
+products = ["web"]
+added = "2026-12-13"

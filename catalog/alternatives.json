@@ -1,0 +1,1866 @@
+{
+ "categories": [
+  {
+   "id": "browser",
+   "name": "Web browser",
+   "replaces": [
+    "Google Chrome",
+    "Microsoft Edge",
+    "Opera",
+    "Yandex Browser"
+   ],
+   "alternatives": [
+    {
+     "name": "Firefox + arkenfox user.js",
+     "url": "https://github.com/arkenfox/user.js",
+     "license": "MPL-2.0",
+     "note": "see firefox-config.md",
+     "class": "weak copyleft"
+    },
+    {
+     "name": "LibreWolf",
+     "url": "https://librewolf.net",
+     "license": "MPL-2.0",
+     "note": "Firefox, hardened out of the box",
+     "class": "weak copyleft"
+    },
+    {
+     "name": "Mullvad Browser",
+     "url": "https://mullvad.net/browser",
+     "license": "MPL-2.0",
+     "note": "Tor Browser's anti-fingerprinting without Tor",
+     "class": "weak copyleft"
+    },
+    {
+     "name": "Tor Browser",
+     "url": "https://www.torproject.org",
+     "license": "MPL-2.0",
+     "note": "strongest anonymity",
+     "class": "weak copyleft"
+    },
+    {
+     "name": "ungoogled-chromium",
+     "url": "https://github.com/ungoogled-software/ungoogled-chromium",
+     "license": "BSD-3-Clause",
+     "note": "if you need Chromium",
+     "class": "permissive"
+    },
+    {
+     "name": "IronFox",
+     "url": "https://gitlab.com/ironfox-oss/IronFox",
+     "license": "MPL-2.0",
+     "note": "hardened Firefox for Android",
+     "class": "weak copyleft"
+    },
+    {
+     "name": "Cromite",
+     "url": "https://github.com/uazo/cromite",
+     "license": "GPL-3.0-only",
+     "note": "hardened Chromium for Android",
+     "class": "copyleft"
+    }
+   ]
+  },
+  {
+   "id": "search",
+   "name": "Search engine",
+   "replaces": [
+    "Google Search",
+    "Bing"
+   ],
+   "alternatives": [
+    {
+     "name": "SearXNG",
+     "url": "https://docs.searxng.org",
+     "license": "AGPL-3.0-or-later",
+     "note": "self-hostable metasearch; public instances at searx.space",
+     "class": "copyleft"
+    },
+    {
+     "name": "Mojeek",
+     "url": "https://www.mojeek.com",
+     "license": "proprietary",
+     "note": "independent index, no tracking",
+     "class": "proprietary"
+    },
+    {
+     "name": "Kagi",
+     "url": "https://kagi.com",
+     "license": "service",
+     "note": "paid, no ads",
+     "class": "service"
+    }
+   ]
+  },
+  {
+   "id": "email",
+   "name": "Email",
+   "replaces": [
+    "Gmail",
+    "Outlook.com",
+    "Yahoo Mail"
+   ],
+   "alternatives": [
+    {
+     "name": "Proton Mail",
+     "url": "https://proton.me/mail",
+     "license": "GPL-3.0-only",
+     "note": "E2EE, open-source clients; clients GPL; the service itself is hosted",
+     "class": "copyleft"
+    },
+    {
+     "name": "Tuta",
+     "url": "https://tuta.com",
+     "license": "GPL-3.0-only",
+     "note": "E2EE, open-source clients; clients GPL; hosted service",
+     "class": "copyleft"
+    },
+    {
+     "name": "Posteo",
+     "url": "https://posteo.de",
+     "license": "service",
+     "note": "cheap, anonymous payment",
+     "class": "service"
+    },
+    {
+     "name": "mailbox.org",
+     "url": "https://mailbox.org",
+     "license": "service",
+     "note": "full suite, PGP",
+     "class": "service"
+    },
+    {
+     "name": "Thunderbird",
+     "url": "https://www.thunderbird.net",
+     "license": "MPL-2.0",
+     "note": "desktop + Android client",
+     "class": "weak copyleft"
+    },
+    {
+     "name": "FairEmail",
+     "url": "https://email.faircode.eu",
+     "license": "GPL-3.0-or-later",
+     "note": "privacy-focused Android client",
+     "class": "copyleft"
+    }
+   ]
+  },
+  {
+   "id": "messaging",
+   "name": "Messaging",
+   "replaces": [
+    "WhatsApp",
+    "Messenger",
+    "Telegram",
+    "WeChat",
+    "Discord",
+    "Slack"
+   ],
+   "alternatives": [
+    {
+     "name": "Signal",
+     "url": "https://signal.org",
+     "license": "AGPL-3.0-only",
+     "note": "E2EE by default, minimal metadata",
+     "class": "copyleft"
+    },
+    {
+     "name": "SimpleX Chat",
+     "url": "https://simplex.chat",
+     "license": "AGPL-3.0-only",
+     "note": "no user identifiers at all",
+     "class": "copyleft"
+    },
+    {
+     "name": "Element (Matrix)",
+     "url": "https://element.io",
+     "license": "AGPL-3.0-only",
+     "note": "federated, Discord/Slack replacement",
+     "class": "copyleft"
+    },
+    {
+     "name": "Briar",
+     "url": "https://briarproject.org",
+     "license": "GPL-3.0-only",
+     "note": "peer-to-peer, works offline over Bluetooth/Wi-Fi",
+     "class": "copyleft"
+    },
+    {
+     "name": "Conversations / Gajim (XMPP)",
+     "url": "https://conversations.im",
+     "license": "GPL-3.0-only",
+     "note": "federated",
+     "class": "copyleft"
+    },
+    {
+     "name": "Zulip",
+     "url": "https://zulip.com",
+     "license": "Apache-2.0",
+     "note": "team chat, self-hostable",
+     "class": "permissive"
+    },
+    {
+     "name": "Mattermost",
+     "url": "https://mattermost.com",
+     "license": "AGPL-3.0-only",
+     "note": "Slack replacement, self-hostable",
+     "class": "copyleft"
+    }
+   ]
+  },
+  {
+   "id": "video_calls",
+   "name": "Video calls",
+   "replaces": [
+    "Zoom",
+    "Google Meet",
+    "Microsoft Teams",
+    "Skype"
+   ],
+   "alternatives": [
+    {
+     "name": "Jitsi Meet",
+     "url": "https://meet.jit.si",
+     "license": "Apache-2.0",
+     "note": "no account, self-hostable",
+     "class": "permissive"
+    },
+    {
+     "name": "BigBlueButton",
+     "url": "https://bigbluebutton.org",
+     "license": "LGPL-3.0-only",
+     "note": "classes and webinars",
+     "class": "weak copyleft"
+    },
+    {
+     "name": "Signal",
+     "url": "https://signal.org",
+     "license": "AGPL-3.0-only",
+     "note": "E2EE group calls",
+     "class": "copyleft"
+    }
+   ]
+  },
+  {
+   "id": "social",
+   "name": "Social networks",
+   "replaces": [
+    "Facebook",
+    "Instagram",
+    "X / Twitter",
+    "TikTok",
+    "Reddit",
+    "Threads"
+   ],
+   "alternatives": [
+    {
+     "name": "Mastodon",
+     "url": "https://joinmastodon.org",
+     "license": "AGPL-3.0-only",
+     "note": "federated microblogging",
+     "class": "copyleft"
+    },
+    {
+     "name": "Pixelfed",
+     "url": "https://pixelfed.org",
+     "license": "AGPL-3.0-only",
+     "note": "federated photo sharing",
+     "class": "copyleft"
+    },
+    {
+     "name": "Lemmy",
+     "url": "https://join-lemmy.org",
+     "license": "AGPL-3.0-only",
+     "note": "federated link aggregator",
+     "class": "copyleft"
+    },
+    {
+     "name": "PeerTube",
+     "url": "https://joinpeertube.org",
+     "license": "AGPL-3.0-only",
+     "note": "federated video",
+     "class": "copyleft"
+    },
+    {
+     "name": "Friendica",
+     "url": "https://friendi.ca",
+     "license": "AGPL-3.0-only",
+     "note": "federated Facebook-style network",
+     "class": "copyleft"
+    },
+    {
+     "name": "LibRedirect",
+     "url": "https://libredirect.github.io",
+     "license": "GPL-3.0-only",
+     "note": "browser add-on that redirects big platforms to private front-ends",
+     "class": "copyleft"
+    }
+   ]
+  },
+  {
+   "id": "video",
+   "name": "YouTube & video",
+   "replaces": [
+    "YouTube app",
+    "YouTube in Chrome"
+   ],
+   "alternatives": [
+    {
+     "name": "FreeTube",
+     "url": "https://freetubeapp.io",
+     "license": "AGPL-3.0-only",
+     "note": "desktop, local subscriptions",
+     "class": "copyleft"
+    },
+    {
+     "name": "NewPipe",
+     "url": "https://newpipe.net",
+     "license": "GPL-3.0-or-later",
+     "note": "Android, no Google account",
+     "class": "copyleft"
+    },
+    {
+     "name": "Tubular",
+     "url": "https://github.com/polymorphicshade/Tubular",
+     "license": "GPL-3.0-or-later",
+     "note": "NewPipe fork with SponsorBlock",
+     "class": "copyleft"
+    },
+    {
+     "name": "Invidious",
+     "url": "https://invidious.io",
+     "license": "AGPL-3.0-only",
+     "note": "web front-end",
+     "class": "copyleft"
+    },
+    {
+     "name": "yt-dlp",
+     "url": "https://github.com/yt-dlp/yt-dlp",
+     "license": "Unlicense",
+     "note": "download for offline viewing",
+     "class": "permissive"
+    }
+   ]
+  },
+  {
+   "id": "maps",
+   "name": "Maps & navigation",
+   "replaces": [
+    "Google Maps",
+    "Apple Maps",
+    "Waze"
+   ],
+   "alternatives": [
+    {
+     "name": "Organic Maps",
+     "url": "https://organicmaps.app",
+     "license": "Apache-2.0",
+     "note": "offline, OpenStreetMap",
+     "class": "permissive"
+    },
+    {
+     "name": "CoMaps",
+     "url": "https://www.comaps.app",
+     "license": "Apache-2.0",
+     "note": "community fork of Organic Maps",
+     "class": "permissive"
+    },
+    {
+     "name": "OsmAnd",
+     "url": "https://osmand.net",
+     "license": "GPL-3.0-only",
+     "note": "offline, power-user features",
+     "class": "copyleft"
+    }
+   ]
+  },
+  {
+   "id": "cloud",
+   "name": "Cloud storage & sync",
+   "replaces": [
+    "Google Drive",
+    "OneDrive",
+    "Dropbox",
+    "iCloud Drive"
+   ],
+   "alternatives": [
+    {
+     "name": "Nextcloud",
+     "url": "https://nextcloud.com",
+     "license": "AGPL-3.0-or-later",
+     "note": "self-hosted or a hosted provider",
+     "class": "copyleft"
+    },
+    {
+     "name": "Syncthing",
+     "url": "https://syncthing.net",
+     "license": "MPL-2.0",
+     "note": "device-to-device, no server",
+     "class": "weak copyleft"
+    },
+    {
+     "name": "Seafile",
+     "url": "https://www.seafile.com",
+     "license": "AGPL-3.0-only",
+     "note": "fast self-hosted sync",
+     "class": "copyleft"
+    },
+    {
+     "name": "Proton Drive",
+     "url": "https://proton.me/drive",
+     "license": "GPL-3.0-only",
+     "note": "E2EE, open-source clients",
+     "class": "copyleft"
+    },
+    {
+     "name": "Cryptomator",
+     "url": "https://cryptomator.org",
+     "license": "GPL-3.0-only",
+     "note": "encrypt files before any cloud",
+     "class": "copyleft"
+    }
+   ]
+  },
+  {
+   "id": "office",
+   "name": "Office suite",
+   "replaces": [
+    "Microsoft Office / 365",
+    "Google Docs",
+    "Notion"
+   ],
+   "alternatives": [
+    {
+     "name": "LibreOffice",
+     "url": "https://www.libreoffice.org",
+     "license": "MPL-2.0",
+     "note": "full desktop suite",
+     "class": "weak copyleft"
+    },
+    {
+     "name": "OnlyOffice",
+     "url": "https://www.onlyoffice.com",
+     "license": "AGPL-3.0-only",
+     "note": "best .docx/.xlsx fidelity",
+     "class": "copyleft"
+    },
+    {
+     "name": "CryptPad",
+     "url": "https://cryptpad.org",
+     "license": "AGPL-3.0-or-later",
+     "note": "E2EE collaborative docs in the browser",
+     "class": "copyleft"
+    },
+    {
+     "name": "Collabora Online",
+     "url": "https://www.collaboraoffice.com",
+     "license": "MPL-2.0",
+     "note": "LibreOffice for Nextcloud",
+     "class": "weak copyleft"
+    }
+   ]
+  },
+  {
+   "id": "notes",
+   "name": "Notes & knowledge",
+   "replaces": [
+    "Evernote",
+    "OneNote",
+    "Google Keep",
+    "Notion"
+   ],
+   "alternatives": [
+    {
+     "name": "Joplin",
+     "url": "https://joplinapp.org",
+     "license": "AGPL-3.0-or-later",
+     "note": "E2EE sync, Markdown",
+     "class": "copyleft"
+    },
+    {
+     "name": "Logseq",
+     "url": "https://logseq.com",
+     "license": "AGPL-3.0-only",
+     "note": "outliner, local files",
+     "class": "copyleft"
+    },
+    {
+     "name": "Trilium Notes",
+     "url": "https://github.com/TriliumNext/Notes",
+     "license": "AGPL-3.0-only",
+     "note": "hierarchical knowledge base",
+     "class": "copyleft"
+    },
+    {
+     "name": "Standard Notes",
+     "url": "https://standardnotes.com",
+     "license": "AGPL-3.0-only",
+     "note": "E2EE",
+     "class": "copyleft"
+    }
+   ]
+  },
+  {
+   "id": "passwords",
+   "name": "Password manager",
+   "replaces": [
+    "LastPass",
+    "1Password",
+    "Chrome password manager"
+   ],
+   "alternatives": [
+    {
+     "name": "KeePassXC",
+     "url": "https://keepassxc.org",
+     "license": "GPL-3.0-only",
+     "note": "offline, desktop",
+     "class": "copyleft"
+    },
+    {
+     "name": "KeePassDX",
+     "url": "https://www.keepassdx.com",
+     "license": "GPL-3.0-or-later",
+     "note": "Android, same database format",
+     "class": "copyleft"
+    },
+    {
+     "name": "Bitwarden",
+     "url": "https://bitwarden.com",
+     "license": "GPL-3.0-only",
+     "note": "synced; self-host with Vaultwarden; clients GPL, server AGPL; self-host with Vaultwarden",
+     "class": "copyleft"
+    },
+    {
+     "name": "Proton Pass",
+     "url": "https://proton.me/pass",
+     "license": "GPL-3.0-only",
+     "note": "E2EE, aliases",
+     "class": "copyleft"
+    }
+   ]
+  },
+  {
+   "id": "2fa",
+   "name": "Two-factor authentication",
+   "replaces": [
+    "Google Authenticator",
+    "Authy",
+    "Microsoft Authenticator"
+   ],
+   "alternatives": [
+    {
+     "name": "Aegis",
+     "url": "https://getaegis.app",
+     "license": "GPL-3.0-only",
+     "note": "Android, encrypted local vault",
+     "class": "copyleft"
+    },
+    {
+     "name": "Ente Auth",
+     "url": "https://ente.io/auth",
+     "license": "AGPL-3.0-only",
+     "note": "cross-platform, E2EE backup",
+     "class": "copyleft"
+    },
+    {
+     "name": "2FAS",
+     "url": "https://2fas.com",
+     "license": "GPL-3.0-only",
+     "note": "iOS + Android",
+     "class": "copyleft"
+    }
+   ]
+  },
+  {
+   "id": "vpn_dns",
+   "name": "VPN & DNS",
+   "replaces": [
+    "Free VPN apps",
+    "ISP DNS",
+    "Google DNS 8.8.8.8"
+   ],
+   "alternatives": [
+    {
+     "name": "Orbot",
+     "url": "https://orbot.app",
+     "license": "BSD-3-Clause",
+     "note": "Android/iOS: routes apps through Tor; use with Always-on VPN + block connections without VPN",
+     "class": "permissive"
+    },
+    {
+     "name": "Tor (daemon) / Tor Browser",
+     "url": "https://www.torproject.org",
+     "license": "BSD-3-Clause",
+     "note": "desktop equivalent of Orbot",
+     "class": "permissive"
+    },
+    {
+     "name": "Mullvad VPN",
+     "url": "https://mullvad.net",
+     "license": "GPL-3.0-only",
+     "note": "no account, cash accepted",
+     "class": "copyleft"
+    },
+    {
+     "name": "IVPN",
+     "url": "https://www.ivpn.net",
+     "license": "GPL-3.0-only",
+     "note": "no email needed",
+     "class": "copyleft"
+    },
+    {
+     "name": "Proton VPN",
+     "url": "https://protonvpn.com",
+     "license": "GPL-3.0-only",
+     "note": "free tier without ads",
+     "class": "copyleft"
+    },
+    {
+     "name": "AdGuard Home",
+     "url": "https://adguard.com/adguard-home/overview.html",
+     "license": "GPL-3.0-only",
+     "note": "network-wide DNS filtering",
+     "class": "copyleft"
+    },
+    {
+     "name": "Pi-hole",
+     "url": "https://pi-hole.net",
+     "license": "EUPL-1.2",
+     "note": "network-wide DNS filtering",
+     "class": "copyleft"
+    },
+    {
+     "name": "Quad9",
+     "url": "https://quad9.net",
+     "license": "service",
+     "note": "non-profit, no logs, malware filtering",
+     "class": "service"
+    }
+   ]
+  },
+  {
+   "id": "firewall",
+   "name": "Firewall / network monitor",
+   "replaces": [
+    "(none: OS default allows everything outbound)"
+   ],
+   "alternatives": [
+    {
+     "name": "Portmaster",
+     "url": "https://safing.io",
+     "license": "GPL-3.0-only",
+     "note": "Windows + Linux, per-app rules, DNS filtering",
+     "class": "copyleft"
+    },
+    {
+     "name": "OpenSnitch",
+     "url": "https://github.com/evilsocket/opensnitch",
+     "license": "GPL-3.0-only",
+     "note": "Linux, interactive per-app firewall",
+     "class": "copyleft"
+    },
+    {
+     "name": "LuLu",
+     "url": "https://objective-see.org/products/lulu.html",
+     "license": "GPL-3.0-only",
+     "note": "macOS outbound firewall",
+     "class": "copyleft"
+    },
+    {
+     "name": "simplewall",
+     "url": "https://github.com/henrypp/simplewall",
+     "license": "GPL-3.0-only",
+     "note": "Windows Filtering Platform front-end",
+     "class": "copyleft"
+    },
+    {
+     "name": "RethinkDNS",
+     "url": "https://rethinkdns.com",
+     "license": "Apache-2.0",
+     "note": "Android firewall + DNS, no root",
+     "class": "permissive"
+    },
+    {
+     "name": "NetGuard",
+     "url": "https://netguard.me",
+     "license": "GPL-3.0-or-later",
+     "note": "Android per-app firewall, no root",
+     "class": "copyleft"
+    }
+   ]
+  },
+  {
+   "id": "os",
+   "name": "Operating system",
+   "replaces": [
+    "Windows",
+    "macOS",
+    "stock Android",
+    "ChromeOS"
+   ],
+   "alternatives": [
+    {
+     "name": "Linux Mint",
+     "url": "https://linuxmint.com",
+     "license": "mixed",
+     "note": "easiest move from Windows",
+     "class": "mixed (distribution)"
+    },
+    {
+     "name": "Fedora",
+     "url": "https://fedoraproject.org",
+     "license": "mixed",
+     "note": "current, well-maintained",
+     "class": "mixed (distribution)"
+    },
+    {
+     "name": "Debian",
+     "url": "https://www.debian.org",
+     "license": "mixed",
+     "note": "stable, community-run",
+     "class": "mixed (distribution)"
+    },
+    {
+     "name": "GrapheneOS",
+     "url": "https://grapheneos.org",
+     "license": "MIT",
+     "note": "hardened Android for Pixel phones",
+     "class": "permissive"
+    },
+    {
+     "name": "CalyxOS",
+     "url": "https://calyxos.org",
+     "license": "Apache-2.0",
+     "note": "privacy Android with microG",
+     "class": "permissive"
+    },
+    {
+     "name": "LineageOS",
+     "url": "https://lineageos.org",
+     "license": "Apache-2.0",
+     "note": "widest device support",
+     "class": "permissive"
+    },
+    {
+     "name": "/e/OS",
+     "url": "https://e.foundation",
+     "license": "mixed",
+     "note": "de-Googled Android, phones sold preinstalled",
+     "class": "mixed (distribution)"
+    }
+   ]
+  },
+  {
+   "id": "appstore",
+   "name": "App store (Android)",
+   "replaces": [
+    "Google Play Store"
+   ],
+   "alternatives": [
+    {
+     "name": "F-Droid",
+     "url": "https://f-droid.org",
+     "license": "GPL-3.0-or-later",
+     "note": "FOSS-only, built from source",
+     "class": "copyleft"
+    },
+    {
+     "name": "Obtainium",
+     "url": "https://github.com/ImranR98/Obtainium",
+     "license": "GPL-3.0-only",
+     "note": "install updates straight from developers",
+     "class": "copyleft"
+    },
+    {
+     "name": "Accrescent",
+     "url": "https://accrescent.app",
+     "license": "ISC",
+     "note": "secure store, used by GrapheneOS",
+     "class": "permissive"
+    },
+    {
+     "name": "Aurora Store",
+     "url": "https://auroraoss.com",
+     "license": "GPL-3.0-only",
+     "note": "Play Store client without a Google account",
+     "class": "copyleft"
+    }
+   ]
+  },
+  {
+   "id": "keyboard",
+   "name": "Keyboard",
+   "replaces": [
+    "Gboard",
+    "SwiftKey",
+    "Grammarly Keyboard"
+   ],
+   "alternatives": [
+    {
+     "name": "HeliBoard",
+     "url": "https://github.com/Helium314/HeliBoard",
+     "license": "GPL-3.0-only",
+     "note": "offline, no network permission",
+     "class": "copyleft"
+    },
+    {
+     "name": "FlorisBoard",
+     "url": "https://florisboard.org",
+     "license": "Apache-2.0",
+     "note": "modern, offline",
+     "class": "permissive"
+    },
+    {
+     "name": "FUTO Keyboard",
+     "url": "https://keyboard.futo.org",
+     "license": "source-available",
+     "note": "offline swipe + voice",
+     "class": "source available"
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "name": "Writing assistant",
+   "replaces": [
+    "Grammarly",
+    "Microsoft Editor"
+   ],
+   "alternatives": [
+    {
+     "name": "LanguageTool",
+     "url": "https://languagetool.org",
+     "license": "LGPL-2.1-or-later",
+     "note": "self-hostable grammar checker",
+     "class": "weak copyleft"
+    },
+    {
+     "name": "Harper",
+     "url": "https://writewithharper.com",
+     "license": "Apache-2.0",
+     "note": "fully offline grammar checker",
+     "class": "permissive"
+    }
+   ]
+  },
+  {
+   "id": "media",
+   "name": "Media players & servers",
+   "replaces": [
+    "Plex",
+    "Windows Media Player",
+    "iTunes"
+   ],
+   "alternatives": [
+    {
+     "name": "VLC",
+     "url": "https://www.videolan.org",
+     "license": "GPL-2.0-or-later",
+     "note": "plays everything",
+     "class": "copyleft"
+    },
+    {
+     "name": "mpv",
+     "url": "https://mpv.io",
+     "license": "GPL-2.0-or-later",
+     "note": "minimal, scriptable",
+     "class": "copyleft"
+    },
+    {
+     "name": "Jellyfin",
+     "url": "https://jellyfin.org",
+     "license": "GPL-2.0-only",
+     "note": "Plex replacement, no account",
+     "class": "copyleft"
+    },
+    {
+     "name": "Kodi",
+     "url": "https://kodi.tv",
+     "license": "GPL-2.0-or-later",
+     "note": "home-theatre front-end",
+     "class": "copyleft"
+    }
+   ]
+  },
+  {
+   "id": "music",
+   "name": "Music",
+   "replaces": [
+    "Spotify",
+    "Apple Music",
+    "Amazon Music",
+    "YouTube Music"
+   ],
+   "alternatives": [
+    {
+     "name": "Navidrome",
+     "url": "https://www.navidrome.org",
+     "license": "GPL-3.0-only",
+     "note": "self-hosted music streaming",
+     "class": "copyleft"
+    },
+    {
+     "name": "Strawberry",
+     "url": "https://www.strawberrymusicplayer.org",
+     "license": "GPL-3.0-or-later",
+     "note": "desktop library player",
+     "class": "copyleft"
+    },
+    {
+     "name": "Funkwhale",
+     "url": "https://www.funkwhale.audio",
+     "license": "AGPL-3.0-only",
+     "note": "federated music/podcasts",
+     "class": "copyleft"
+    },
+    {
+     "name": "Bandcamp",
+     "url": "https://bandcamp.com",
+     "license": "proprietary",
+     "note": "buy DRM-free from artists",
+     "class": "proprietary"
+    },
+    {
+     "name": "AntennaPod",
+     "url": "https://antennapod.org",
+     "license": "GPL-3.0-or-later",
+     "note": "podcasts on Android",
+     "class": "copyleft"
+    }
+   ]
+  },
+  {
+   "id": "photos",
+   "name": "Photos",
+   "replaces": [
+    "Google Photos",
+    "iCloud Photos",
+    "Amazon Photos"
+   ],
+   "alternatives": [
+    {
+     "name": "Immich",
+     "url": "https://immich.app",
+     "license": "AGPL-3.0-only",
+     "note": "self-hosted Google Photos replacement",
+     "class": "copyleft"
+    },
+    {
+     "name": "Ente Photos",
+     "url": "https://ente.io",
+     "license": "AGPL-3.0-only",
+     "note": "E2EE hosted photos",
+     "class": "copyleft"
+    },
+    {
+     "name": "PhotoPrism",
+     "url": "https://www.photoprism.app",
+     "license": "AGPL-3.0-only",
+     "note": "self-hosted, AI tagging locally",
+     "class": "copyleft"
+    },
+    {
+     "name": "Fossify Gallery",
+     "url": "https://github.com/FossifyOrg/Gallery",
+     "license": "GPL-3.0-only",
+     "note": "offline Android gallery",
+     "class": "copyleft"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "name": "AI assistants",
+   "replaces": [
+    "ChatGPT",
+    "Gemini",
+    "Copilot",
+    "Meta AI"
+   ],
+   "alternatives": [
+    {
+     "name": "Ollama",
+     "url": "https://ollama.com",
+     "license": "MIT",
+     "note": "run open-weight models locally",
+     "class": "permissive"
+    },
+    {
+     "name": "llama.cpp",
+     "url": "https://github.com/ggml-org/llama.cpp",
+     "license": "MIT",
+     "note": "local inference engine",
+     "class": "permissive"
+    },
+    {
+     "name": "Jan",
+     "url": "https://jan.ai",
+     "license": "Apache-2.0",
+     "note": "offline desktop chat app",
+     "class": "permissive"
+    },
+    {
+     "name": "Open WebUI",
+     "url": "https://openwebui.com",
+     "license": "source-available",
+     "note": "self-hosted chat front-end; BSD-3 with a branding clause since 2025, so not OSI-approved",
+     "class": "source available"
+    }
+   ]
+  },
+  {
+   "id": "code",
+   "name": "Code editor & hosting",
+   "replaces": [
+    "Visual Studio Code",
+    "GitHub"
+   ],
+   "alternatives": [
+    {
+     "name": "VSCodium",
+     "url": "https://vscodium.com",
+     "license": "MIT",
+     "note": "VS Code without Microsoft telemetry",
+     "class": "permissive"
+    },
+    {
+     "name": "Neovim",
+     "url": "https://neovim.io",
+     "license": "Apache-2.0",
+     "note": "terminal editor",
+     "class": "permissive"
+    },
+    {
+     "name": "Kate",
+     "url": "https://kate-editor.org",
+     "license": "LGPL-2.0-or-later",
+     "note": "KDE editor",
+     "class": "weak copyleft"
+    },
+    {
+     "name": "Forgejo",
+     "url": "https://forgejo.org",
+     "license": "GPL-3.0-or-later",
+     "note": "self-hosted Git forge",
+     "class": "copyleft"
+    },
+    {
+     "name": "Codeberg",
+     "url": "https://codeberg.org",
+     "license": "service",
+     "note": "non-profit Forgejo hosting",
+     "class": "service"
+    }
+   ]
+  },
+  {
+   "id": "graphics",
+   "name": "Graphics & design",
+   "replaces": [
+    "Adobe Photoshop",
+    "Adobe Illustrator",
+    "Figma",
+    "Canva"
+   ],
+   "alternatives": [
+    {
+     "name": "GIMP",
+     "url": "https://www.gimp.org",
+     "license": "GPL-3.0-or-later",
+     "note": "raster editing",
+     "class": "copyleft"
+    },
+    {
+     "name": "Krita",
+     "url": "https://krita.org",
+     "license": "GPL-3.0-or-later",
+     "note": "digital painting",
+     "class": "copyleft"
+    },
+    {
+     "name": "Inkscape",
+     "url": "https://inkscape.org",
+     "license": "GPL-2.0-or-later",
+     "note": "vector graphics",
+     "class": "copyleft"
+    },
+    {
+     "name": "darktable",
+     "url": "https://www.darktable.org",
+     "license": "GPL-3.0-or-later",
+     "note": "RAW photo (Lightroom replacement)",
+     "class": "copyleft"
+    },
+    {
+     "name": "Penpot",
+     "url": "https://penpot.app",
+     "license": "MPL-2.0",
+     "note": "Figma replacement, self-hostable",
+     "class": "weak copyleft"
+    },
+    {
+     "name": "Blender",
+     "url": "https://www.blender.org",
+     "license": "GPL-2.0-or-later",
+     "note": "3D, VFX",
+     "class": "copyleft"
+    }
+   ]
+  },
+  {
+   "id": "video_edit",
+   "name": "Video & streaming",
+   "replaces": [
+    "Adobe Premiere",
+    "CapCut",
+    "Camtasia"
+   ],
+   "alternatives": [
+    {
+     "name": "Kdenlive",
+     "url": "https://kdenlive.org",
+     "license": "GPL-3.0-or-later",
+     "note": "full non-linear editor",
+     "class": "copyleft"
+    },
+    {
+     "name": "Shotcut",
+     "url": "https://shotcut.org",
+     "license": "GPL-3.0-or-later",
+     "note": "simple editor",
+     "class": "copyleft"
+    },
+    {
+     "name": "OBS Studio",
+     "url": "https://obsproject.com",
+     "license": "GPL-2.0-or-later",
+     "note": "recording and streaming",
+     "class": "copyleft"
+    },
+    {
+     "name": "Audacity",
+     "url": "https://www.audacityteam.org",
+     "license": "GPL-3.0-only",
+     "note": "audio editing",
+     "class": "copyleft"
+    }
+   ]
+  },
+  {
+   "id": "pdf",
+   "name": "PDF",
+   "replaces": [
+    "Adobe Acrobat Reader"
+   ],
+   "alternatives": [
+    {
+     "name": "Okular",
+     "url": "https://okular.kde.org",
+     "license": "GPL-2.0-or-later",
+     "note": "read, annotate, sign",
+     "class": "copyleft"
+    },
+    {
+     "name": "SumatraPDF",
+     "url": "https://www.sumatrapdfreader.org",
+     "license": "GPL-3.0-only",
+     "note": "tiny Windows reader",
+     "class": "copyleft"
+    },
+    {
+     "name": "Stirling-PDF",
+     "url": "https://github.com/Stirling-Tools/Stirling-PDF",
+     "license": "MIT",
+     "note": "self-hosted PDF toolbox",
+     "class": "permissive"
+    }
+   ]
+  },
+  {
+   "id": "antivirus",
+   "name": "Antivirus / 'security suites'",
+   "replaces": [
+    "Avast",
+    "AVG",
+    "Norton",
+    "McAfee"
+   ],
+   "alternatives": [
+    {
+     "name": "Built-in Microsoft Defender",
+     "url": "https://support.microsoft.com/windows/stay-protected-with-the-windows-security-app-2ae0363d-0ada-c064-8b56-6a39afb6a963",
+     "license": "proprietary",
+     "note": "sufficient on Windows; third-party suites add data collection (the FTC fined Avast in 2024 for selling browsing data)",
+     "class": "proprietary"
+    },
+    {
+     "name": "ClamAV",
+     "url": "https://www.clamav.net",
+     "license": "GPL-2.0-only",
+     "note": "on-demand scanning",
+     "class": "copyleft"
+    }
+   ]
+  },
+  {
+   "id": "gaming",
+   "name": "Games",
+   "replaces": [
+    "Riot Vanguard games",
+    "launchers with kernel anti-cheat"
+   ],
+   "alternatives": [
+    {
+     "name": "GOG / GOG Galaxy",
+     "url": "https://www.gog.com",
+     "license": "proprietary",
+     "note": "DRM-free purchases",
+     "class": "proprietary"
+    },
+    {
+     "name": "itch.io",
+     "url": "https://itch.io",
+     "license": "proprietary",
+     "note": "DRM-free indie games",
+     "class": "proprietary"
+    },
+    {
+     "name": "Heroic Games Launcher",
+     "url": "https://heroicgameslauncher.com",
+     "license": "GPL-3.0-only",
+     "note": "open launcher for GOG/Epic/Amazon libraries",
+     "class": "copyleft"
+    },
+    {
+     "name": "Lutris",
+     "url": "https://lutris.net",
+     "license": "GPL-3.0-or-later",
+     "note": "Linux game manager",
+     "class": "copyleft"
+    }
+   ]
+  },
+  {
+   "id": "remote",
+   "name": "Remote desktop",
+   "replaces": [
+    "TeamViewer",
+    "AnyDesk",
+    "Chrome Remote Desktop"
+   ],
+   "alternatives": [
+    {
+     "name": "RustDesk",
+     "url": "https://rustdesk.com",
+     "license": "AGPL-3.0-only",
+     "note": "self-hostable relay",
+     "class": "copyleft"
+    }
+   ]
+  },
+  {
+   "id": "feeds",
+   "name": "News & feeds",
+   "replaces": [
+    "Google News",
+    "Facebook feed"
+   ],
+   "alternatives": [
+    {
+     "name": "FreshRSS",
+     "url": "https://freshrss.org",
+     "license": "AGPL-3.0-only",
+     "note": "self-hosted reader",
+     "class": "copyleft"
+    },
+    {
+     "name": "Miniflux",
+     "url": "https://miniflux.app",
+     "license": "Apache-2.0",
+     "note": "minimal self-hosted reader",
+     "class": "permissive"
+    },
+    {
+     "name": "Feeder",
+     "url": "https://github.com/spacecowboy/Feeder",
+     "license": "GPL-3.0-or-later",
+     "note": "Android RSS",
+     "class": "copyleft"
+    },
+    {
+     "name": "NetNewsWire",
+     "url": "https://netnewswire.com",
+     "license": "MIT",
+     "note": "macOS/iOS RSS",
+     "class": "permissive"
+    }
+   ]
+  },
+  {
+   "id": "analytics",
+   "name": "Website analytics (site owners)",
+   "replaces": [
+    "Google Analytics",
+    "Meta Pixel",
+    "Hotjar"
+   ],
+   "alternatives": [
+    {
+     "name": "Plausible",
+     "url": "https://plausible.io",
+     "license": "AGPL-3.0-only",
+     "note": "cookieless",
+     "class": "copyleft"
+    },
+    {
+     "name": "Umami",
+     "url": "https://umami.is",
+     "license": "MIT",
+     "note": "cookieless, self-hosted",
+     "class": "permissive"
+    },
+    {
+     "name": "GoatCounter",
+     "url": "https://www.goatcounter.com",
+     "license": "EUPL-1.2",
+     "note": "tiny, cookieless",
+     "class": "copyleft"
+    },
+    {
+     "name": "Matomo",
+     "url": "https://matomo.org",
+     "license": "GPL-3.0-or-later",
+     "note": "full GA replacement",
+     "class": "copyleft"
+    }
+   ]
+  },
+  {
+   "id": "smart_home",
+   "name": "Smart home & assistants",
+   "replaces": [
+    "Alexa",
+    "Google Home",
+    "Ring"
+   ],
+   "alternatives": [
+    {
+     "name": "Home Assistant",
+     "url": "https://www.home-assistant.io",
+     "license": "Apache-2.0",
+     "note": "local control, works offline",
+     "class": "permissive"
+    },
+    {
+     "name": "Frigate",
+     "url": "https://frigate.video",
+     "license": "MIT",
+     "note": "local camera NVR instead of cloud doorbells",
+     "class": "permissive"
+    }
+   ]
+  }
+ ],
+ "vendors": [
+  {
+   "name": "Google",
+   "signer": "Google LLC",
+   "apps": [
+    "Chrome",
+    "Google Drive",
+    "Google Earth",
+    "Google Meet"
+   ],
+   "categories": [
+    "browser",
+    "cloud",
+    "video_calls",
+    "email"
+   ],
+   "flags": [
+    "proprietary",
+    "ads",
+    "tracking",
+    "telemetry"
+   ]
+  },
+  {
+   "name": "Meta",
+   "signer": "Meta Platforms|Facebook, Inc.|WhatsApp",
+   "apps": [
+    "WhatsApp",
+    "Messenger",
+    "Instagram",
+    "Facebook",
+    "Oculus",
+    "Meta Quest"
+   ],
+   "categories": [
+    "messaging",
+    "social"
+   ],
+   "flags": [
+    "proprietary",
+    "ads",
+    "tracking",
+    "account",
+    "telemetry",
+    "data_sale"
+   ]
+  },
+  {
+   "name": "Amazon",
+   "signer": "Amazon.com|Amazon Web Services|Amazon Services",
+   "apps": [
+    "Amazon Music",
+    "Kindle",
+    "Prime Video",
+    "Amazon Photos"
+   ],
+   "categories": [
+    "music",
+    "photos",
+    "media"
+   ],
+   "flags": [
+    "proprietary",
+    "ads",
+    "tracking",
+    "account",
+    "telemetry"
+   ]
+  },
+  {
+   "name": "X Corp",
+   "signer": "X Corp|Twitter, Inc.",
+   "apps": [
+    "Twitter"
+   ],
+   "categories": [
+    "social"
+   ],
+   "flags": [
+    "proprietary",
+    "ads",
+    "tracking",
+    "account",
+    "telemetry"
+   ]
+  },
+  {
+   "name": "Microsoft",
+   "signer": "Microsoft Corporation",
+   "apps": [
+    "Teams",
+    "OneDrive",
+    "Microsoft Edge",
+    "Office",
+    "Skype",
+    "Copilot",
+    "Visual Studio Code"
+   ],
+   "categories": [
+    "office",
+    "cloud",
+    "browser",
+    "video_calls",
+    "code",
+    "ai"
+   ],
+   "flags": [
+    "proprietary",
+    "ads",
+    "telemetry"
+   ]
+  },
+  {
+   "name": "ByteDance",
+   "signer": "Bytedance|TikTok|Lemon Inc",
+   "apps": [
+    "TikTok",
+    "CapCut",
+    "Lark"
+   ],
+   "categories": [
+    "social",
+    "video_edit"
+   ],
+   "flags": [
+    "proprietary",
+    "ads",
+    "tracking",
+    "telemetry"
+   ]
+  },
+  {
+   "name": "Zoom",
+   "signer": "Zoom Video Communications|Zoom Communications",
+   "apps": [
+    "Zoom"
+   ],
+   "categories": [
+    "video_calls"
+   ],
+   "flags": [
+    "proprietary",
+    "telemetry"
+   ]
+  },
+  {
+   "name": "Discord",
+   "signer": "Discord Inc",
+   "apps": [
+    "Discord"
+   ],
+   "categories": [
+    "messaging"
+   ],
+   "flags": [
+    "proprietary",
+    "account",
+    "telemetry"
+   ]
+  },
+  {
+   "name": "Slack",
+   "signer": "Slack Technologies",
+   "apps": [
+    "Slack"
+   ],
+   "categories": [
+    "messaging"
+   ],
+   "flags": [
+    "proprietary",
+    "account",
+    "telemetry"
+   ]
+  },
+  {
+   "name": "Adobe",
+   "signer": "Adobe Inc|Adobe Systems",
+   "apps": [
+    "Adobe",
+    "Acrobat",
+    "Photoshop",
+    "Premiere",
+    "Creative Cloud"
+   ],
+   "categories": [
+    "graphics",
+    "pdf",
+    "video_edit"
+   ],
+   "flags": [
+    "proprietary",
+    "account",
+    "telemetry"
+   ]
+  },
+  {
+   "name": "Spotify",
+   "signer": "Spotify AB",
+   "apps": [
+    "Spotify"
+   ],
+   "categories": [
+    "music"
+   ],
+   "flags": [
+    "proprietary",
+    "ads",
+    "account",
+    "telemetry"
+   ]
+  },
+  {
+   "name": "Dropbox",
+   "signer": "Dropbox, Inc",
+   "apps": [
+    "Dropbox"
+   ],
+   "categories": [
+    "cloud"
+   ],
+   "flags": [
+    "proprietary",
+    "account",
+    "telemetry"
+   ]
+  },
+  {
+   "name": "Tencent",
+   "signer": "Tencent",
+   "apps": [
+    "WeChat"
+   ],
+   "categories": [
+    "messaging",
+    "gaming"
+   ],
+   "flags": [
+    "proprietary",
+    "ads",
+    "account",
+    "telemetry",
+    "kernel"
+   ]
+  },
+  {
+   "name": "Riot Games",
+   "signer": "Riot Games",
+   "apps": [
+    "Riot Client",
+    "Valorant",
+    "League of Legends"
+   ],
+   "categories": [
+    "gaming"
+   ],
+   "flags": [
+    "proprietary",
+    "account",
+    "telemetry",
+    "kernel"
+   ]
+  },
+  {
+   "name": "Epic Games",
+   "signer": "Epic Games",
+   "apps": [
+    "Epic Games Launcher",
+    "Fortnite"
+   ],
+   "categories": [
+    "gaming"
+   ],
+   "flags": [
+    "proprietary",
+    "account",
+    "telemetry",
+    "kernel"
+   ]
+  },
+  {
+   "name": "Electronic Arts",
+   "signer": "Electronic Arts",
+   "apps": [
+    "EA app",
+    "Origin"
+   ],
+   "categories": [
+    "gaming"
+   ],
+   "flags": [
+    "proprietary",
+    "account",
+    "telemetry",
+    "kernel"
+   ]
+  },
+  {
+   "name": "Gen Digital (Avast/AVG/Norton)",
+   "signer": "Avast|AVG Technologies|Gen Digital|NortonLifeLock|Symantec",
+   "apps": [
+    "Avast",
+    "AVG",
+    "Norton"
+   ],
+   "categories": [
+    "antivirus"
+   ],
+   "flags": [
+    "proprietary",
+    "telemetry",
+    "kernel",
+    "data_sale"
+   ]
+  },
+  {
+   "name": "McAfee",
+   "signer": "McAfee",
+   "apps": [
+    "McAfee"
+   ],
+   "categories": [
+    "antivirus"
+   ],
+   "flags": [
+    "proprietary",
+    "telemetry",
+    "kernel"
+   ]
+  },
+  {
+   "name": "Opera",
+   "signer": "Opera Norway|Opera Software",
+   "apps": [
+    "Opera",
+    "Opera GX"
+   ],
+   "categories": [
+    "browser"
+   ],
+   "flags": [
+    "proprietary",
+    "ads",
+    "telemetry"
+   ]
+  },
+  {
+   "name": "Yandex",
+   "signer": "Yandex",
+   "apps": [
+    "Yandex Browser"
+   ],
+   "categories": [
+    "browser"
+   ],
+   "flags": [
+    "proprietary",
+    "ads",
+    "tracking",
+    "telemetry"
+   ]
+  },
+  {
+   "name": "Grammarly",
+   "signer": "Grammarly",
+   "apps": [
+    "Grammarly"
+   ],
+   "categories": [
+    "writing",
+    "keyboard"
+   ],
+   "flags": [
+    "proprietary",
+    "account",
+    "telemetry"
+   ]
+  },
+  {
+   "name": "Notion",
+   "signer": "Notion Labs",
+   "apps": [
+    "Notion"
+   ],
+   "categories": [
+    "notes",
+    "office"
+   ],
+   "flags": [
+    "proprietary",
+    "account",
+    "telemetry"
+   ]
+  },
+  {
+   "name": "TeamViewer",
+   "signer": "TeamViewer",
+   "apps": [
+    "TeamViewer"
+   ],
+   "categories": [
+    "remote"
+   ],
+   "flags": [
+    "proprietary",
+    "telemetry"
+   ]
+  },
+  {
+   "name": "AnyDesk",
+   "signer": "AnyDesk Software|philandro",
+   "apps": [
+    "AnyDesk"
+   ],
+   "categories": [
+    "remote"
+   ],
+   "flags": [
+    "proprietary",
+    "telemetry"
+   ]
+  },
+  {
+   "name": "Evernote",
+   "signer": "Evernote|Bending Spoons",
+   "apps": [
+    "Evernote"
+   ],
+   "categories": [
+    "notes"
+   ],
+   "flags": [
+    "proprietary",
+    "account",
+    "telemetry"
+   ]
+  },
+  {
+   "name": "LastPass",
+   "signer": "LastPass|LogMeIn|GoTo Technologies",
+   "apps": [
+    "LastPass"
+   ],
+   "categories": [
+    "passwords"
+   ],
+   "flags": [
+    "proprietary",
+    "account",
+    "telemetry"
+   ]
+  },
+  {
+   "name": "Plex",
+   "signer": "Plex, Inc",
+   "apps": [
+    "Plex"
+   ],
+   "categories": [
+    "media"
+   ],
+   "flags": [
+    "proprietary",
+    "ads",
+    "account",
+    "telemetry"
+   ]
+  },
+  {
+   "name": "Apple (on Windows)",
+   "signer": "Apple Inc",
+   "apps": [
+    "iTunes",
+    "iCloud",
+    "Apple Music"
+   ],
+   "categories": [
+    "music",
+    "cloud"
+   ],
+   "flags": [
+    "proprietary",
+    "account",
+    "telemetry"
+   ]
+  }
+ ],
+ "guard": {
+  "style": "forceful",
+  "title": "Privacy warning",
+  "factual_message": "This application has characteristics that conflict with your privacy policy.",
+  "forceful_message": "The software you are about to install is not respecting you, it just works for oligarchs who control it! Are you sure?",
+  "flags": {
+   "proprietary": "Proprietary software",
+   "ads": "Advertising business",
+   "tracking": "Known third-party tracking",
+   "account": "Requires an online account",
+   "telemetry": "Sends telemetry by default",
+   "kernel": "Kernel-level component",
+   "data_sale": "Regulator action over user data"
+  }
+ }
+}

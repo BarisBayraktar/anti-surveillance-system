@@ -1,0 +1,11 @@
+# TrackerDB: smart-tv. Schema: trackerdb/README.md
+category = "smart-tv"
+opt_in = false
+
+[[entry]]
+domain = "samsungacr.com"
+owner = "Samsung"
+purpose = "Automatic content recognition: reports what is on your TV screen"
+severity = "high"
+products = ["smart-tv"]
+added = "2026-12-13"

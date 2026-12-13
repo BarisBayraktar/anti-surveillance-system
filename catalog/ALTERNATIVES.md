@@ -1,0 +1,487 @@
+# Software alternatives
+
+Generated from `catalog/alternatives.json` by `tools/build.py`; the install guard shows the same data.
+
+| Class | Licenses |
+|---|---|
+| copyleft | GPL, AGPL, EUPL: improvements must stay free |
+| weak copyleft | LGPL, MPL: file/library-level copyleft |
+| permissive | MIT, BSD, Apache, ISC: can be made proprietary by others |
+| source available | code is readable but not under a free license |
+| service | hosted service; clients may be open source |
+| proprietary | closed |
+
+## Contents
+
+- [Web browser](#browser)
+- [Search engine](#search)
+- [Email](#email)
+- [Messaging](#messaging)
+- [Video calls](#video_calls)
+- [Social networks](#social)
+- [YouTube & video](#video)
+- [Maps & navigation](#maps)
+- [Cloud storage & sync](#cloud)
+- [Office suite](#office)
+- [Notes & knowledge](#notes)
+- [Password manager](#passwords)
+- [Two-factor authentication](#2fa)
+- [VPN & DNS](#vpn_dns)
+- [Firewall / network monitor](#firewall)
+- [Operating system](#os)
+- [App store (Android)](#appstore)
+- [Keyboard](#keyboard)
+- [Writing assistant](#writing)
+- [Media players & servers](#media)
+- [Music](#music)
+- [Photos](#photos)
+- [AI assistants](#ai)
+- [Code editor & hosting](#code)
+- [Graphics & design](#graphics)
+- [Video & streaming](#video_edit)
+- [PDF](#pdf)
+- [Antivirus / 'security suites'](#antivirus)
+- [Games](#gaming)
+- [Remote desktop](#remote)
+- [News & feeds](#feeds)
+- [Website analytics (site owners)](#analytics)
+- [Smart home & assistants](#smart_home)
+
+<a id="browser"></a>
+## Web browser
+
+**Replaces:** Google Chrome, Microsoft Edge, Opera, Yandex Browser
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [Firefox + arkenfox user.js](https://github.com/arkenfox/user.js) | MPL-2.0 | weak copyleft | see firefox-config.md |
+| [LibreWolf](https://librewolf.net) | MPL-2.0 | weak copyleft | Firefox, hardened out of the box |
+| [Mullvad Browser](https://mullvad.net/browser) | MPL-2.0 | weak copyleft | Tor Browser's anti-fingerprinting without Tor |
+| [Tor Browser](https://www.torproject.org) | MPL-2.0 | weak copyleft | strongest anonymity |
+| [ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) | BSD-3-Clause | permissive | if you need Chromium |
+| [IronFox](https://gitlab.com/ironfox-oss/IronFox) | MPL-2.0 | weak copyleft | hardened Firefox for Android |
+| [Cromite](https://github.com/uazo/cromite) | GPL-3.0-only | copyleft | hardened Chromium for Android |
+
+<a id="search"></a>
+## Search engine
+
+**Replaces:** Google Search, Bing
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [SearXNG](https://docs.searxng.org) | AGPL-3.0-or-later | copyleft | self-hostable metasearch; public instances at searx.space |
+| [Mojeek](https://www.mojeek.com) | proprietary | proprietary | independent index, no tracking |
+| [Kagi](https://kagi.com) | service | service | paid, no ads |
+
+<a id="email"></a>
+## Email
+
+**Replaces:** Gmail, Outlook.com, Yahoo Mail
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [Proton Mail](https://proton.me/mail) | GPL-3.0-only | copyleft | E2EE, open-source clients; clients GPL; the service itself is hosted |
+| [Tuta](https://tuta.com) | GPL-3.0-only | copyleft | E2EE, open-source clients; clients GPL; hosted service |
+| [Posteo](https://posteo.de) | service | service | cheap, anonymous payment |
+| [mailbox.org](https://mailbox.org) | service | service | full suite, PGP |
+| [Thunderbird](https://www.thunderbird.net) | MPL-2.0 | weak copyleft | desktop + Android client |
+| [FairEmail](https://email.faircode.eu) | GPL-3.0-or-later | copyleft | privacy-focused Android client |
+
+<a id="messaging"></a>
+## Messaging
+
+**Replaces:** WhatsApp, Messenger, Telegram, WeChat, Discord, Slack
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [Signal](https://signal.org) | AGPL-3.0-only | copyleft | E2EE by default, minimal metadata |
+| [SimpleX Chat](https://simplex.chat) | AGPL-3.0-only | copyleft | no user identifiers at all |
+| [Element (Matrix)](https://element.io) | AGPL-3.0-only | copyleft | federated, Discord/Slack replacement |
+| [Briar](https://briarproject.org) | GPL-3.0-only | copyleft | peer-to-peer, works offline over Bluetooth/Wi-Fi |
+| [Conversations / Gajim (XMPP)](https://conversations.im) | GPL-3.0-only | copyleft | federated |
+| [Zulip](https://zulip.com) | Apache-2.0 | permissive | team chat, self-hostable |
+| [Mattermost](https://mattermost.com) | AGPL-3.0-only | copyleft | Slack replacement, self-hostable |
+
+<a id="video_calls"></a>
+## Video calls
+
+**Replaces:** Zoom, Google Meet, Microsoft Teams, Skype
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [Jitsi Meet](https://meet.jit.si) | Apache-2.0 | permissive | no account, self-hostable |
+| [BigBlueButton](https://bigbluebutton.org) | LGPL-3.0-only | weak copyleft | classes and webinars |
+| [Signal](https://signal.org) | AGPL-3.0-only | copyleft | E2EE group calls |
+
+<a id="social"></a>
+## Social networks
+
+**Replaces:** Facebook, Instagram, X / Twitter, TikTok, Reddit, Threads
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [Mastodon](https://joinmastodon.org) | AGPL-3.0-only | copyleft | federated microblogging |
+| [Pixelfed](https://pixelfed.org) | AGPL-3.0-only | copyleft | federated photo sharing |
+| [Lemmy](https://join-lemmy.org) | AGPL-3.0-only | copyleft | federated link aggregator |
+| [PeerTube](https://joinpeertube.org) | AGPL-3.0-only | copyleft | federated video |
+| [Friendica](https://friendi.ca) | AGPL-3.0-only | copyleft | federated Facebook-style network |
+| [LibRedirect](https://libredirect.github.io) | GPL-3.0-only | copyleft | browser add-on that redirects big platforms to private front-ends |
+
+<a id="video"></a>
+## YouTube & video
+
+**Replaces:** YouTube app, YouTube in Chrome
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [FreeTube](https://freetubeapp.io) | AGPL-3.0-only | copyleft | desktop, local subscriptions |
+| [NewPipe](https://newpipe.net) | GPL-3.0-or-later | copyleft | Android, no Google account |
+| [Tubular](https://github.com/polymorphicshade/Tubular) | GPL-3.0-or-later | copyleft | NewPipe fork with SponsorBlock |
+| [Invidious](https://invidious.io) | AGPL-3.0-only | copyleft | web front-end |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Unlicense | permissive | download for offline viewing |
+
+<a id="maps"></a>
+## Maps & navigation
+
+**Replaces:** Google Maps, Apple Maps, Waze
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [Organic Maps](https://organicmaps.app) | Apache-2.0 | permissive | offline, OpenStreetMap |
+| [CoMaps](https://www.comaps.app) | Apache-2.0 | permissive | community fork of Organic Maps |
+| [OsmAnd](https://osmand.net) | GPL-3.0-only | copyleft | offline, power-user features |
+
+<a id="cloud"></a>
+## Cloud storage & sync
+
+**Replaces:** Google Drive, OneDrive, Dropbox, iCloud Drive
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [Nextcloud](https://nextcloud.com) | AGPL-3.0-or-later | copyleft | self-hosted or a hosted provider |
+| [Syncthing](https://syncthing.net) | MPL-2.0 | weak copyleft | device-to-device, no server |
+| [Seafile](https://www.seafile.com) | AGPL-3.0-only | copyleft | fast self-hosted sync |
+| [Proton Drive](https://proton.me/drive) | GPL-3.0-only | copyleft | E2EE, open-source clients |
+| [Cryptomator](https://cryptomator.org) | GPL-3.0-only | copyleft | encrypt files before any cloud |
+
+<a id="office"></a>
+## Office suite
+
+**Replaces:** Microsoft Office / 365, Google Docs, Notion
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [LibreOffice](https://www.libreoffice.org) | MPL-2.0 | weak copyleft | full desktop suite |
+| [OnlyOffice](https://www.onlyoffice.com) | AGPL-3.0-only | copyleft | best .docx/.xlsx fidelity |
+| [CryptPad](https://cryptpad.org) | AGPL-3.0-or-later | copyleft | E2EE collaborative docs in the browser |
+| [Collabora Online](https://www.collaboraoffice.com) | MPL-2.0 | weak copyleft | LibreOffice for Nextcloud |
+
+<a id="notes"></a>
+## Notes & knowledge
+
+**Replaces:** Evernote, OneNote, Google Keep, Notion
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [Joplin](https://joplinapp.org) | AGPL-3.0-or-later | copyleft | E2EE sync, Markdown |
+| [Logseq](https://logseq.com) | AGPL-3.0-only | copyleft | outliner, local files |
+| [Trilium Notes](https://github.com/TriliumNext/Notes) | AGPL-3.0-only | copyleft | hierarchical knowledge base |
+| [Standard Notes](https://standardnotes.com) | AGPL-3.0-only | copyleft | E2EE |
+
+<a id="passwords"></a>
+## Password manager
+
+**Replaces:** LastPass, 1Password, Chrome password manager
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [KeePassXC](https://keepassxc.org) | GPL-3.0-only | copyleft | offline, desktop |
+| [KeePassDX](https://www.keepassdx.com) | GPL-3.0-or-later | copyleft | Android, same database format |
+| [Bitwarden](https://bitwarden.com) | GPL-3.0-only | copyleft | synced; self-host with Vaultwarden; clients GPL, server AGPL; self-host with Vaultwarden |
+| [Proton Pass](https://proton.me/pass) | GPL-3.0-only | copyleft | E2EE, aliases |
+
+<a id="2fa"></a>
+## Two-factor authentication
+
+**Replaces:** Google Authenticator, Authy, Microsoft Authenticator
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [Aegis](https://getaegis.app) | GPL-3.0-only | copyleft | Android, encrypted local vault |
+| [Ente Auth](https://ente.io/auth) | AGPL-3.0-only | copyleft | cross-platform, E2EE backup |
+| [2FAS](https://2fas.com) | GPL-3.0-only | copyleft | iOS + Android |
+
+<a id="vpn_dns"></a>
+## VPN & DNS
+
+**Replaces:** Free VPN apps, ISP DNS, Google DNS 8.8.8.8
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [Orbot](https://orbot.app) | BSD-3-Clause | permissive | Android/iOS: routes apps through Tor; use with Always-on VPN + block connections without VPN |
+| [Tor (daemon) / Tor Browser](https://www.torproject.org) | BSD-3-Clause | permissive | desktop equivalent of Orbot |
+| [Mullvad VPN](https://mullvad.net) | GPL-3.0-only | copyleft | no account, cash accepted |
+| [IVPN](https://www.ivpn.net) | GPL-3.0-only | copyleft | no email needed |
+| [Proton VPN](https://protonvpn.com) | GPL-3.0-only | copyleft | free tier without ads |
+| [AdGuard Home](https://adguard.com/adguard-home/overview.html) | GPL-3.0-only | copyleft | network-wide DNS filtering |
+| [Pi-hole](https://pi-hole.net) | EUPL-1.2 | copyleft | network-wide DNS filtering |
+| [Quad9](https://quad9.net) | service | service | non-profit, no logs, malware filtering |
+
+<a id="firewall"></a>
+## Firewall / network monitor
+
+**Replaces:** (none: OS default allows everything outbound)
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [Portmaster](https://safing.io) | GPL-3.0-only | copyleft | Windows + Linux, per-app rules, DNS filtering |
+| [OpenSnitch](https://github.com/evilsocket/opensnitch) | GPL-3.0-only | copyleft | Linux, interactive per-app firewall |
+| [LuLu](https://objective-see.org/products/lulu.html) | GPL-3.0-only | copyleft | macOS outbound firewall |
+| [simplewall](https://github.com/henrypp/simplewall) | GPL-3.0-only | copyleft | Windows Filtering Platform front-end |
+| [RethinkDNS](https://rethinkdns.com) | Apache-2.0 | permissive | Android firewall + DNS, no root |
+| [NetGuard](https://netguard.me) | GPL-3.0-or-later | copyleft | Android per-app firewall, no root |
+
+<a id="os"></a>
+## Operating system
+
+**Replaces:** Windows, macOS, stock Android, ChromeOS
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [Linux Mint](https://linuxmint.com) | mixed | mixed (distribution) | easiest move from Windows |
+| [Fedora](https://fedoraproject.org) | mixed | mixed (distribution) | current, well-maintained |
+| [Debian](https://www.debian.org) | mixed | mixed (distribution) | stable, community-run |
+| [GrapheneOS](https://grapheneos.org) | MIT | permissive | hardened Android for Pixel phones |
+| [CalyxOS](https://calyxos.org) | Apache-2.0 | permissive | privacy Android with microG |
+| [LineageOS](https://lineageos.org) | Apache-2.0 | permissive | widest device support |
+| [/e/OS](https://e.foundation) | mixed | mixed (distribution) | de-Googled Android, phones sold preinstalled |
+
+<a id="appstore"></a>
+## App store (Android)
+
+**Replaces:** Google Play Store
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [F-Droid](https://f-droid.org) | GPL-3.0-or-later | copyleft | FOSS-only, built from source |
+| [Obtainium](https://github.com/ImranR98/Obtainium) | GPL-3.0-only | copyleft | install updates straight from developers |
+| [Accrescent](https://accrescent.app) | ISC | permissive | secure store, used by GrapheneOS |
+| [Aurora Store](https://auroraoss.com) | GPL-3.0-only | copyleft | Play Store client without a Google account |
+
+<a id="keyboard"></a>
+## Keyboard
+
+**Replaces:** Gboard, SwiftKey, Grammarly Keyboard
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [HeliBoard](https://github.com/Helium314/HeliBoard) | GPL-3.0-only | copyleft | offline, no network permission |
+| [FlorisBoard](https://florisboard.org) | Apache-2.0 | permissive | modern, offline |
+| [FUTO Keyboard](https://keyboard.futo.org) | source-available | source available | offline swipe + voice |
+
+<a id="writing"></a>
+## Writing assistant
+
+**Replaces:** Grammarly, Microsoft Editor
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [LanguageTool](https://languagetool.org) | LGPL-2.1-or-later | weak copyleft | self-hostable grammar checker |
+| [Harper](https://writewithharper.com) | Apache-2.0 | permissive | fully offline grammar checker |
+
+<a id="media"></a>
+## Media players & servers
+
+**Replaces:** Plex, Windows Media Player, iTunes
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [VLC](https://www.videolan.org) | GPL-2.0-or-later | copyleft | plays everything |
+| [mpv](https://mpv.io) | GPL-2.0-or-later | copyleft | minimal, scriptable |
+| [Jellyfin](https://jellyfin.org) | GPL-2.0-only | copyleft | Plex replacement, no account |
+| [Kodi](https://kodi.tv) | GPL-2.0-or-later | copyleft | home-theatre front-end |
+
+<a id="music"></a>
+## Music
+
+**Replaces:** Spotify, Apple Music, Amazon Music, YouTube Music
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [Navidrome](https://www.navidrome.org) | GPL-3.0-only | copyleft | self-hosted music streaming |
+| [Strawberry](https://www.strawberrymusicplayer.org) | GPL-3.0-or-later | copyleft | desktop library player |
+| [Funkwhale](https://www.funkwhale.audio) | AGPL-3.0-only | copyleft | federated music/podcasts |
+| [Bandcamp](https://bandcamp.com) | proprietary | proprietary | buy DRM-free from artists |
+| [AntennaPod](https://antennapod.org) | GPL-3.0-or-later | copyleft | podcasts on Android |
+
+<a id="photos"></a>
+## Photos
+
+**Replaces:** Google Photos, iCloud Photos, Amazon Photos
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [Immich](https://immich.app) | AGPL-3.0-only | copyleft | self-hosted Google Photos replacement |
+| [Ente Photos](https://ente.io) | AGPL-3.0-only | copyleft | E2EE hosted photos |
+| [PhotoPrism](https://www.photoprism.app) | AGPL-3.0-only | copyleft | self-hosted, AI tagging locally |
+| [Fossify Gallery](https://github.com/FossifyOrg/Gallery) | GPL-3.0-only | copyleft | offline Android gallery |
+
+<a id="ai"></a>
+## AI assistants
+
+**Replaces:** ChatGPT, Gemini, Copilot, Meta AI
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [Ollama](https://ollama.com) | MIT | permissive | run open-weight models locally |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) | MIT | permissive | local inference engine |
+| [Jan](https://jan.ai) | Apache-2.0 | permissive | offline desktop chat app |
+| [Open WebUI](https://openwebui.com) | source-available | source available | self-hosted chat front-end; BSD-3 with a branding clause since 2025, so not OSI-approved |
+
+<a id="code"></a>
+## Code editor & hosting
+
+**Replaces:** Visual Studio Code, GitHub
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [VSCodium](https://vscodium.com) | MIT | permissive | VS Code without Microsoft telemetry |
+| [Neovim](https://neovim.io) | Apache-2.0 | permissive | terminal editor |
+| [Kate](https://kate-editor.org) | LGPL-2.0-or-later | weak copyleft | KDE editor |
+| [Forgejo](https://forgejo.org) | GPL-3.0-or-later | copyleft | self-hosted Git forge |
+| [Codeberg](https://codeberg.org) | service | service | non-profit Forgejo hosting |
+
+<a id="graphics"></a>
+## Graphics & design
+
+**Replaces:** Adobe Photoshop, Adobe Illustrator, Figma, Canva
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [GIMP](https://www.gimp.org) | GPL-3.0-or-later | copyleft | raster editing |
+| [Krita](https://krita.org) | GPL-3.0-or-later | copyleft | digital painting |
+| [Inkscape](https://inkscape.org) | GPL-2.0-or-later | copyleft | vector graphics |
+| [darktable](https://www.darktable.org) | GPL-3.0-or-later | copyleft | RAW photo (Lightroom replacement) |
+| [Penpot](https://penpot.app) | MPL-2.0 | weak copyleft | Figma replacement, self-hostable |
+| [Blender](https://www.blender.org) | GPL-2.0-or-later | copyleft | 3D, VFX |
+
+<a id="video_edit"></a>
+## Video & streaming
+
+**Replaces:** Adobe Premiere, CapCut, Camtasia
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [Kdenlive](https://kdenlive.org) | GPL-3.0-or-later | copyleft | full non-linear editor |
+| [Shotcut](https://shotcut.org) | GPL-3.0-or-later | copyleft | simple editor |
+| [OBS Studio](https://obsproject.com) | GPL-2.0-or-later | copyleft | recording and streaming |
+| [Audacity](https://www.audacityteam.org) | GPL-3.0-only | copyleft | audio editing |
+
+<a id="pdf"></a>
+## PDF
+
+**Replaces:** Adobe Acrobat Reader
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [Okular](https://okular.kde.org) | GPL-2.0-or-later | copyleft | read, annotate, sign |
+| [SumatraPDF](https://www.sumatrapdfreader.org) | GPL-3.0-only | copyleft | tiny Windows reader |
+| [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | MIT | permissive | self-hosted PDF toolbox |
+
+<a id="antivirus"></a>
+## Antivirus / 'security suites'
+
+**Replaces:** Avast, AVG, Norton, McAfee
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [Built-in Microsoft Defender](https://support.microsoft.com/windows/stay-protected-with-the-windows-security-app-2ae0363d-0ada-c064-8b56-6a39afb6a963) | proprietary | proprietary | sufficient on Windows; third-party suites add data collection (the FTC fined Avast in 2024 for selling browsing data) |
+| [ClamAV](https://www.clamav.net) | GPL-2.0-only | copyleft | on-demand scanning |
+
+<a id="gaming"></a>
+## Games
+
+**Replaces:** Riot Vanguard games, launchers with kernel anti-cheat
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [GOG / GOG Galaxy](https://www.gog.com) | proprietary | proprietary | DRM-free purchases |
+| [itch.io](https://itch.io) | proprietary | proprietary | DRM-free indie games |
+| [Heroic Games Launcher](https://heroicgameslauncher.com) | GPL-3.0-only | copyleft | open launcher for GOG/Epic/Amazon libraries |
+| [Lutris](https://lutris.net) | GPL-3.0-or-later | copyleft | Linux game manager |
+
+<a id="remote"></a>
+## Remote desktop
+
+**Replaces:** TeamViewer, AnyDesk, Chrome Remote Desktop
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [RustDesk](https://rustdesk.com) | AGPL-3.0-only | copyleft | self-hostable relay |
+
+<a id="feeds"></a>
+## News & feeds
+
+**Replaces:** Google News, Facebook feed
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [FreshRSS](https://freshrss.org) | AGPL-3.0-only | copyleft | self-hosted reader |
+| [Miniflux](https://miniflux.app) | Apache-2.0 | permissive | minimal self-hosted reader |
+| [Feeder](https://github.com/spacecowboy/Feeder) | GPL-3.0-or-later | copyleft | Android RSS |
+| [NetNewsWire](https://netnewswire.com) | MIT | permissive | macOS/iOS RSS |
+
+<a id="analytics"></a>
+## Website analytics (site owners)
+
+**Replaces:** Google Analytics, Meta Pixel, Hotjar
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [Plausible](https://plausible.io) | AGPL-3.0-only | copyleft | cookieless |
+| [Umami](https://umami.is) | MIT | permissive | cookieless, self-hosted |
+| [GoatCounter](https://www.goatcounter.com) | EUPL-1.2 | copyleft | tiny, cookieless |
+| [Matomo](https://matomo.org) | GPL-3.0-or-later | copyleft | full GA replacement |
+
+<a id="smart_home"></a>
+## Smart home & assistants
+
+**Replaces:** Alexa, Google Home, Ring
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [Home Assistant](https://www.home-assistant.io) | Apache-2.0 | permissive | local control, works offline |
+| [Frigate](https://frigate.video) | MIT | permissive | local camera NVR instead of cloud doorbells |
+
+## Vendors the install guard warns about
+
+| Vendor | Example apps | Characteristics | See |
+|---|---|---|---|
+| Google | Chrome, Google Drive, Google Earth, Google Meet | Proprietary software, Advertising business, Known third-party tracking, Sends telemetry by default | [browser](#browser), [cloud](#cloud), [video_calls](#video_calls), [email](#email) |
+| Meta | WhatsApp, Messenger, Instagram, Facebook, Oculus, Meta Quest | Proprietary software, Advertising business, Known third-party tracking, Requires an online account, Sends telemetry by default, Regulator action over user data | [messaging](#messaging), [social](#social) |
+| Amazon | Amazon Music, Kindle, Prime Video, Amazon Photos | Proprietary software, Advertising business, Known third-party tracking, Requires an online account, Sends telemetry by default | [music](#music), [photos](#photos), [media](#media) |
+| X Corp | Twitter | Proprietary software, Advertising business, Known third-party tracking, Requires an online account, Sends telemetry by default | [social](#social) |
+| Microsoft | Teams, OneDrive, Microsoft Edge, Office, Skype, Copilot, Visual Studio Code | Proprietary software, Advertising business, Sends telemetry by default | [office](#office), [cloud](#cloud), [browser](#browser), [video_calls](#video_calls), [code](#code), [ai](#ai) |
+| ByteDance | TikTok, CapCut, Lark | Proprietary software, Advertising business, Known third-party tracking, Sends telemetry by default | [social](#social), [video_edit](#video_edit) |
+| Zoom | Zoom | Proprietary software, Sends telemetry by default | [video_calls](#video_calls) |
+| Discord | Discord | Proprietary software, Requires an online account, Sends telemetry by default | [messaging](#messaging) |
+| Slack | Slack | Proprietary software, Requires an online account, Sends telemetry by default | [messaging](#messaging) |
+| Adobe | Adobe, Acrobat, Photoshop, Premiere, Creative Cloud | Proprietary software, Requires an online account, Sends telemetry by default | [graphics](#graphics), [pdf](#pdf), [video_edit](#video_edit) |
+| Spotify | Spotify | Proprietary software, Advertising business, Requires an online account, Sends telemetry by default | [music](#music) |
+| Dropbox | Dropbox | Proprietary software, Requires an online account, Sends telemetry by default | [cloud](#cloud) |
+| Tencent | WeChat | Proprietary software, Advertising business, Requires an online account, Sends telemetry by default, Kernel-level component | [messaging](#messaging), [gaming](#gaming) |
+| Riot Games | Riot Client, Valorant, League of Legends | Proprietary software, Requires an online account, Sends telemetry by default, Kernel-level component | [gaming](#gaming) |
+| Epic Games | Epic Games Launcher, Fortnite | Proprietary software, Requires an online account, Sends telemetry by default, Kernel-level component | [gaming](#gaming) |
+| Electronic Arts | EA app, Origin | Proprietary software, Requires an online account, Sends telemetry by default, Kernel-level component | [gaming](#gaming) |
+| Gen Digital (Avast/AVG/Norton) | Avast, AVG, Norton | Proprietary software, Sends telemetry by default, Kernel-level component, Regulator action over user data | [antivirus](#antivirus) |
+| McAfee | McAfee | Proprietary software, Sends telemetry by default, Kernel-level component | [antivirus](#antivirus) |
+| Opera | Opera, Opera GX | Proprietary software, Advertising business, Sends telemetry by default | [browser](#browser) |
+| Yandex | Yandex Browser | Proprietary software, Advertising business, Known third-party tracking, Sends telemetry by default | [browser](#browser) |
+| Grammarly | Grammarly | Proprietary software, Requires an online account, Sends telemetry by default | [writing](#writing), [keyboard](#keyboard) |
+| Notion | Notion | Proprietary software, Requires an online account, Sends telemetry by default | [notes](#notes), [office](#office) |
+| TeamViewer | TeamViewer | Proprietary software, Sends telemetry by default | [remote](#remote) |
+| AnyDesk | AnyDesk | Proprietary software, Sends telemetry by default | [remote](#remote) |
+| Evernote | Evernote | Proprietary software, Requires an online account, Sends telemetry by default | [notes](#notes) |
+| LastPass | LastPass | Proprietary software, Requires an online account, Sends telemetry by default | [passwords](#passwords) |
+| Plex | Plex | Proprietary software, Advertising business, Requires an online account, Sends telemetry by default | [media](#media) |
+| Apple (on Windows) | iTunes, iCloud, Apple Music | Proprietary software, Requires an online account, Sends telemetry by default | [music](#music), [cloud](#cloud) |

@@ -1,0 +1,127 @@
+# TrackerDB: mobile-sdks. Schema: trackerdb/README.md
+category = "mobile-sdks"
+opt_in = false
+
+[[entry]]
+domain = "app-measurement.com"
+owner = "Google"
+purpose = "Firebase/Google Analytics for apps"
+severity = "medium"
+products = ["android", "ios"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "firebaselogging-pa.googleapis.com"
+owner = "Google"
+purpose = "Firebase logging"
+severity = "medium"
+products = ["android", "ios"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "crashlyticsreports-pa.googleapis.com"
+owner = "Google"
+purpose = "Crashlytics crash/usage reports"
+severity = "medium"
+products = ["android", "ios"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "firebase-settings.crashlytics.com"
+owner = "Google"
+purpose = "Crashlytics config"
+severity = "medium"
+products = ["android", "ios"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "app.adjust.com"
+owner = "Adjust"
+purpose = "Install attribution"
+severity = "high"
+note = "Some apps refuse to open when their attribution SDK is blocked"
+products = ["android", "ios"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "appsflyer.com"
+owner = "AppsFlyer"
+purpose = "Install attribution"
+severity = "high"
+note = "Some apps refuse to open when their attribution SDK is blocked"
+products = ["android", "ios"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "appsflyersdk.com"
+owner = "AppsFlyer"
+purpose = "Install attribution SDK"
+severity = "high"
+note = "Some apps refuse to open when their attribution SDK is blocked"
+products = ["android", "ios"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "branch.io"
+owner = "Branch"
+purpose = "Deep-link attribution"
+severity = "high"
+note = "Some apps refuse to open when their attribution SDK is blocked"
+products = ["android", "ios"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "unityads.unity3d.com"
+owner = "Unity"
+purpose = "Unity Ads SDK"
+severity = "high"
+products = ["android", "ios"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "applovin.com"
+owner = "AppLovin"
+purpose = "Ad SDK / mediation"
+severity = "high"
+products = ["android", "ios"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "applvn.com"
+owner = "AppLovin"
+purpose = "Ad SDK"
+severity = "high"
+products = ["android", "ios"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "supersonicads.com"
+owner = "Unity (ironSource)"
+purpose = "Ad SDK"
+severity = "high"
+products = ["android", "ios"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "inmobi.com"
+owner = "InMobi"
+purpose = "Ad SDK"
+severity = "high"
+products = ["android", "ios"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "vungle.com"
+owner = "Liftoff (Vungle)"
+purpose = "Ad SDK"
+severity = "high"
+products = ["android", "ios"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "chartboost.com"
+owner = "Chartboost"
+purpose = "Ad SDK"
+severity = "high"
+products = ["android", "ios"]
+added = "2026-12-13"

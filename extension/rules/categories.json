@@ -1,0 +1,21 @@
+{
+ "privacy": {
+  "1": "link-audit pings",
+  "2": "tracking parameters stripped",
+  "3": "Google X-Client-Data removed"
+ },
+ "anticheat": {
+  "1": "anticheat requests"
+ },
+ "drm": {
+  "1": "drm requests"
+ },
+ "trackers": {
+  "1": "advertising",
+  "2": "analytics",
+  "3": "brokers",
+  "4": "tracking-pixels",
+  "5": "fingerprinting",
+  "6": "mobile-sdks"
+ }
+}

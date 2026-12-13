@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>DNSSettings</key>
+			<dict>
+				<key>DNSProtocol</key>
+				<string>HTTPS</string>
+				<key>ServerURL</key>
+				<string>https://dns.adguard-dns.com/dns-query</string>
+			</dict>
+			<key>PayloadDisplayName</key>
+			<string>AdGuard DNS (DoH)</string>
+			<key>PayloadIdentifier</key>
+			<string>org.antisurveillance.dns.doh</string>
+			<key>PayloadType</key>
+			<string>com.apple.dnsSettings.managed</string>
+			<key>PayloadUUID</key>
+			<string>657A2104-1574-4F0D-9459-01C8135054CE</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string>Routes all DNS over HTTPS to AdGuard DNS, which blocks ads and trackers system-wide, in every app. Remove it in Settings &gt; General &gt; VPN &amp; Device Management.</string>
+	<key>PayloadDisplayName</key>
+	<string>Anti-Surveillance encrypted DNS (AdGuard DNS)</string>
+	<key>PayloadIdentifier</key>
+	<string>org.antisurveillance.dns</string>
+	<key>PayloadRemovalDisallowed</key>
+	<false/>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>19237375-3B77-4366-A59F-C287849A0867</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>

@@ -1,0 +1,7 @@
+# Anti-cheat - Moderate. Games that require these will not go online.
+battleye.com
+easyanticheat.net
+even-balance.com
+punkbuster.com
+wellbia.com
+nprotect.com

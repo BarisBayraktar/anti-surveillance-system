@@ -1,0 +1,81 @@
+[
+ {
+  "id": 1,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "resourceTypes": [
+    "ping"
+   ]
+  }
+ },
+ {
+  "id": 2,
+  "priority": 1,
+  "action": {
+   "type": "redirect",
+   "redirect": {
+    "transform": {
+     "queryTransform": {
+      "removeParams": [
+       "utm_source",
+       "utm_medium",
+       "utm_campaign",
+       "utm_term",
+       "utm_content",
+       "utm_id",
+       "fbclid",
+       "gclid",
+       "gclsrc",
+       "dclid",
+       "gbraid",
+       "wbraid",
+       "msclkid",
+       "twclid",
+       "ttclid",
+       "li_fat_id",
+       "igshid",
+       "mc_eid",
+       "mc_cid",
+       "_hsenc",
+       "_hsmi",
+       "yclid",
+       "epik"
+      ]
+     }
+    }
+   }
+  },
+  "condition": {
+   "regexFilter": "^[^#]*[?&](utm_source|utm_medium|utm_campaign|utm_term|utm_content|utm_id|fbclid|gclid|gclsrc|dclid|gbraid|wbraid|msclkid|twclid|ttclid|li_fat_id|igshid|mc_eid|mc_cid|_hsenc|_hsmi|yclid|epik)=",
+   "resourceTypes": [
+    "main_frame"
+   ]
+  }
+ },
+ {
+  "id": 3,
+  "priority": 1,
+  "action": {
+   "type": "modifyHeaders",
+   "requestHeaders": [
+    {
+     "header": "x-client-data",
+     "operation": "remove"
+    }
+   ]
+  },
+  "condition": {
+   "requestDomains": [
+    "google.com",
+    "googleapis.com",
+    "gstatic.com",
+    "youtube.com",
+    "doubleclick.net",
+    "googlevideo.com"
+   ]
+  }
+ }
+]

@@ -1,0 +1,52 @@
+# TrackerDB: oem. Schema: trackerdb/README.md
+category = "oem"
+opt_in = false
+
+[[entry]]
+domain = "tracking.miui.com"
+owner = "Xiaomi"
+purpose = "MIUI tracking"
+severity = "high"
+products = ["android"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "data.mistat.xiaomi.com"
+owner = "Xiaomi"
+purpose = "MIUI usage statistics"
+severity = "high"
+products = ["android"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "data.mistat.intl.xiaomi.com"
+owner = "Xiaomi"
+purpose = "MIUI usage statistics (global)"
+severity = "high"
+products = ["android"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "api.ad.xiaomi.com"
+owner = "Xiaomi"
+purpose = "Xiaomi system ads"
+severity = "high"
+products = ["android"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "sdkconfig.ad.xiaomi.com"
+owner = "Xiaomi"
+purpose = "Xiaomi ad SDK config"
+severity = "high"
+products = ["android"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "samsungads.com"
+owner = "Samsung"
+purpose = "Samsung Ads"
+severity = "high"
+products = ["android", "smart-tv"]
+added = "2026-12-13"
+

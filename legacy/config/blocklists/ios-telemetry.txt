@@ -1,0 +1,11 @@
+# iOS / iPadOS analytics & ad endpoints. App Store, iCloud, push (APNs) and
+# software updates are NOT listed on purpose.
+xp.apple.com
+iadsdk.apple.com
+api-adservices.apple.com
+metrics.icloud.com
+books-analytics-events.apple.com
+weather-analytics-events.apple.com
+stocks-analytics-events.apple.com
+notes-analytics-events.apple.com
+news-events.apple.com

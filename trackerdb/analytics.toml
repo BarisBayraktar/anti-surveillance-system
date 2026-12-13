@@ -1,0 +1,68 @@
+# TrackerDB: analytics. Schema: trackerdb/README.md
+category = "analytics"
+opt_in = false
+
+[[entry]]
+domain = "google-analytics.com"
+owner = "Google"
+purpose = "Google Analytics cross-site measurement"
+severity = "high"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "googletagmanager.com"
+owner = "Google"
+purpose = "Tag Manager: loads analytics and ad tags"
+severity = "medium"
+note = "Some sites load functional scripts through GTM; blocked third-party only"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "analytics.twitter.com"
+owner = "X Corp"
+purpose = "X conversion analytics"
+severity = "medium"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "clarity.ms"
+owner = "Microsoft"
+purpose = "Microsoft Clarity session recording (mouse, scroll, clicks)"
+severity = "high"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "omtrdc.net"
+owner = "Adobe"
+purpose = "Adobe Analytics collection"
+severity = "medium"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "quantserve.com"
+owner = "Quantcast"
+purpose = "Audience measurement and ad targeting"
+severity = "high"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "scorecardresearch.com"
+owner = "Comscore"
+purpose = "Cross-site audience measurement"
+severity = "medium"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "hotjar.com"
+owner = "Hotjar"
+purpose = "Session recording and heatmaps"
+severity = "high"
+products = ["web"]
+added = "2026-12-13"

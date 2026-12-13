@@ -1,0 +1,11 @@
+# Anti-Surveillance System - analytics
+# License: GPL-3.0-or-later. Built 2026-12-13 from TrackerDB.
+# Why is X blocked?  python3 tools/explain.py X
+0.0.0.0 analytics.twitter.com
+0.0.0.0 clarity.ms
+0.0.0.0 google-analytics.com
+0.0.0.0 googletagmanager.com
+0.0.0.0 hotjar.com
+0.0.0.0 omtrdc.net
+0.0.0.0 quantserve.com
+0.0.0.0 scorecardresearch.com

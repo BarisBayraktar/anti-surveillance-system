@@ -1,0 +1,27 @@
+# TrackerDB: brokers. Schema: trackerdb/README.md
+category = "brokers"
+opt_in = false
+
+[[entry]]
+domain = "demdex.net"
+owner = "Adobe"
+purpose = "Adobe Audience Manager: data-management platform / ID sync"
+severity = "high"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "krxd.net"
+owner = "Salesforce"
+purpose = "Krux/Salesforce DMP: audience segments"
+severity = "high"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "rlcdn.com"
+owner = "LiveRamp"
+purpose = "Identity graph: links your browser to offline identity"
+severity = "high"
+products = ["web"]
+added = "2026-12-13"

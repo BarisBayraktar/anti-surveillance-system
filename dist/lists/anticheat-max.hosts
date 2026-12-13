@@ -1,0 +1,10 @@
+# Anti-Surveillance System - anticheat-max
+# License: GPL-3.0-or-later. Built 2026-12-13 from TrackerDB.
+# Why is X blocked?  python3 tools/explain.py X
+0.0.0.0 battleye.com
+0.0.0.0 easyanticheat.net
+0.0.0.0 even-balance.com
+0.0.0.0 nprotect.com
+0.0.0.0 punkbuster.com
+0.0.0.0 riotgames.com
+0.0.0.0 wellbia.com

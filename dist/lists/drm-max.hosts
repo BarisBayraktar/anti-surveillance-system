@@ -1,0 +1,10 @@
+# Anti-Surveillance System - drm-max
+# License: GPL-3.0-or-later. Built 2026-12-13 from TrackerDB.
+# Why is X blocked?  python3 tools/explain.py X
+0.0.0.0 disneyplus.com
+0.0.0.0 hbo.com
+0.0.0.0 hbomax.com
+0.0.0.0 netflix.com
+0.0.0.0 nflxext.com
+0.0.0.0 playready.com
+0.0.0.0 widevine.com

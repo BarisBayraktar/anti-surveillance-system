@@ -1,0 +1,11 @@
+[Adblock Plus 2.0]
+! Title: Anti-Surveillance System - oem
+! Anti-Surveillance System - oem
+! License: GPL-3.0-or-later. Built 2026-12-13 from TrackerDB.
+! Why is X blocked?  python3 tools/explain.py X
+||api.ad.xiaomi.com^
+||data.mistat.intl.xiaomi.com^
+||data.mistat.xiaomi.com^
+||samsungads.com^
+||sdkconfig.ad.xiaomi.com^
+||tracking.miui.com^

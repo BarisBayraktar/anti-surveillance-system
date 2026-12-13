@@ -1,0 +1,23 @@
+[
+  "WPFTweaksRestorePoint",
+  "WPFTweaksTelemetry",
+  "WPFTweaksActivity",
+  "WPFTweaksConsumerFeatures",
+  "WPFTweaksLocation",
+  "WPFTweaksDisableStoreSearch",
+  "WPFTweaksDeliveryOptimization",
+  "WPFTweaksWPBT",
+  "WPFTweaksPreventDeviceMetadataFromNetwork",
+  "WPFTweaksRazerBlock",
+  "WPFTweaksLogiBlock",
+  "WPFTweaksEdgeDebloat",
+  "WPFTweaksWindowsAI",
+  "WPFTweaksRemoveOneDrive",
+  "WPFTweaksBlockAdobeNet",
+  "WPFAppxMicrosoft_Copilot",
+  "WPFAppxMicrosoft_BingSearch",
+  "WPFAppxMicrosoft_BingNews",
+  "WPFAppxMicrosoft_BingWeather",
+  "WPFAppxMicrosoft_StartExperiencesApp",
+  "WPFAppxMicrosoft_WindowsFeedbackHub"
+]

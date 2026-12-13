@@ -1,0 +1,4 @@
+# Anti-Surveillance System - smart-tv
+# License: GPL-3.0-or-later. Built 2026-12-13 from TrackerDB.
+# Why is X blocked?  python3 tools/explain.py X
+samsungacr.com

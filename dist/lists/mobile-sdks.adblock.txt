@@ -1,0 +1,20 @@
+[Adblock Plus 2.0]
+! Title: Anti-Surveillance System - mobile-sdks
+! Anti-Surveillance System - mobile-sdks
+! License: GPL-3.0-or-later. Built 2026-12-13 from TrackerDB.
+! Why is X blocked?  python3 tools/explain.py X
+||app-measurement.com^
+||app.adjust.com^
+||applovin.com^
+||applvn.com^
+||appsflyer.com^
+||appsflyersdk.com^
+||branch.io^
+||chartboost.com^
+||crashlyticsreports-pa.googleapis.com^
+||firebase-settings.crashlytics.com^
+||firebaselogging-pa.googleapis.com^
+||inmobi.com^
+||supersonicads.com^
+||unityads.unity3d.com^
+||vungle.com^

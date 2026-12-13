@@ -1,0 +1,10 @@
+[Adblock Plus 2.0]
+! Title: Anti-Surveillance System - macos-telemetry
+! Anti-Surveillance System - macos-telemetry
+! License: GPL-3.0-or-later. Built 2026-12-13 from TrackerDB.
+! Why is X blocked?  python3 tools/explain.py X
+||api-adservices.apple.com^
+||books-analytics-events.apple.com^
+||iadsdk.apple.com^
+||metrics.icloud.com^
+||xp.apple.com^

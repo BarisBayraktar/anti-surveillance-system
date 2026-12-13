@@ -1,0 +1,12 @@
+# TrackerDB: fingerprinting. Schema: trackerdb/README.md
+category = "fingerprinting"
+opt_in = false
+
+[[entry]]
+domain = "fpnpmcdn.net"
+owner = "Fingerprint"
+purpose = "FingerprintJS Pro agent CDN"
+severity = "medium"
+note = "Also used for fraud checks; some logins may fail"
+products = ["web"]
+added = "2026-12-13"

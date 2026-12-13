@@ -1,0 +1,11 @@
+# Anti-Surveillance System - tracking-pixels
+# License: GPL-3.0-or-later. Built 2026-12-13 from TrackerDB.
+# Why is X blocked?  python3 tools/explain.py X
+0.0.0.0 ads-twitter.com
+0.0.0.0 analytics.tiktok.com
+0.0.0.0 bat.bing.com
+0.0.0.0 connect.facebook.net
+0.0.0.0 ct.pinterest.com
+0.0.0.0 px.ads.linkedin.com
+0.0.0.0 sc-static.net
+0.0.0.0 tr.snapchat.com

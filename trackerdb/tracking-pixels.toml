@@ -1,0 +1,67 @@
+# TrackerDB: tracking-pixels. Schema: trackerdb/README.md
+category = "tracking-pixels"
+opt_in = false
+
+[[entry]]
+domain = "connect.facebook.net"
+owner = "Meta"
+purpose = "Meta Pixel / Facebook SDK script host"
+severity = "high"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "ads-twitter.com"
+owner = "X Corp"
+purpose = "X (Twitter) pixel script host"
+severity = "high"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "bat.bing.com"
+owner = "Microsoft"
+purpose = "Microsoft Ads UET conversion pixel"
+severity = "high"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "px.ads.linkedin.com"
+owner = "LinkedIn"
+purpose = "LinkedIn Insight Tag pixel"
+severity = "high"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "analytics.tiktok.com"
+owner = "ByteDance"
+purpose = "TikTok Pixel"
+severity = "high"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "ct.pinterest.com"
+owner = "Pinterest"
+purpose = "Pinterest Tag conversion pixel"
+severity = "high"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "tr.snapchat.com"
+owner = "Snap"
+purpose = "Snap Pixel collection"
+severity = "high"
+products = ["web"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "sc-static.net"
+owner = "Snap"
+purpose = "Snap Pixel script host"
+severity = "medium"
+products = ["web"]
+added = "2026-12-13"

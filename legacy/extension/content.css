@@ -1,0 +1,43 @@
+/* === CONTENT CSS (Minimal Payload) === */
+/* Location: /workspace/extension/content.css */
+/* Purpose: Minimal styles for anti-surveillance extension */
+
+/* === HIDE PIXEL FIRER INDICATORS === */
+[data-ass-pixel-firer] {
+    position: fixed;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 2147483647; /* Above everything */
+}
+
+/* === DEBUG MODE (Optional) === */
+[data-ass-debug="true"] {
+    background-color: rgba(0, 255, 0, 0.1);
+}
+
+[data-ass-pixel-firer]::after {
+    content: '[ASS PIXEL FIRER]';
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    background: rgba(0, 255, 0, 0.9);
+    color: black;
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 3px;
+    pointer-events: none;
+}
+
+/* === MINIMAL FONT SIZING (Anti-Fingerprinting) === */
+body {
+    /* Keep default font sizing to avoid fingerprinting */
+    -webkit-font-smoothing: auto;
+    -moz-osx-font-smoothing: auto;
+}
+
+/* === PRESERVE USER STYLES === */
+[data-ass-pixel-firer] + * {
+    /* Don't override user styles unnecessarily */
+}

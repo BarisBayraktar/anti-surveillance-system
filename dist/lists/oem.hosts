@@ -1,0 +1,9 @@
+# Anti-Surveillance System - oem
+# License: GPL-3.0-or-later. Built 2026-12-13 from TrackerDB.
+# Why is X blocked?  python3 tools/explain.py X
+0.0.0.0 api.ad.xiaomi.com
+0.0.0.0 data.mistat.intl.xiaomi.com
+0.0.0.0 data.mistat.xiaomi.com
+0.0.0.0 samsungads.com
+0.0.0.0 sdkconfig.ad.xiaomi.com
+0.0.0.0 tracking.miui.com

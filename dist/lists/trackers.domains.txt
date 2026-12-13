@@ -1,0 +1,41 @@
+# Anti-Surveillance System - trackers
+# License: GPL-3.0-or-later. Built 2026-12-13 from TrackerDB.
+# Why is X blocked?  python3 tools/explain.py X
+adnxs.com
+ads-api.twitter.com
+ads-twitter.com
+adservice.google.com
+adsrvr.org
+amazon-adsystem.com
+an.facebook.com
+analytics.tiktok.com
+analytics.twitter.com
+bat.bing.com
+casalemedia.com
+clarity.ms
+connect.facebook.net
+criteo.com
+criteo.net
+ct.pinterest.com
+demdex.net
+doubleclick.net
+fpnpmcdn.net
+google-analytics.com
+googleadservices.com
+googlesyndication.com
+googletagmanager.com
+googletagservices.com
+hotjar.com
+krxd.net
+omtrdc.net
+openx.net
+outbrain.com
+pubmatic.com
+px.ads.linkedin.com
+quantserve.com
+rlcdn.com
+rubiconproject.com
+sc-static.net
+scorecardresearch.com
+taboola.com
+tr.snapchat.com

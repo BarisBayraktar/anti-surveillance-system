@@ -1,0 +1,127 @@
+[
+ {
+  "id": 1,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "adnxs.com",
+    "ads-api.twitter.com",
+    "adservice.google.com",
+    "adsrvr.org",
+    "amazon-adsystem.com",
+    "an.facebook.com",
+    "casalemedia.com",
+    "criteo.com",
+    "criteo.net",
+    "doubleclick.net",
+    "googleadservices.com",
+    "googlesyndication.com",
+    "googletagservices.com",
+    "openx.net",
+    "outbrain.com",
+    "pubmatic.com",
+    "rubiconproject.com",
+    "taboola.com"
+   ],
+   "domainType": "thirdParty"
+  }
+ },
+ {
+  "id": 2,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "analytics.twitter.com",
+    "clarity.ms",
+    "google-analytics.com",
+    "googletagmanager.com",
+    "hotjar.com",
+    "omtrdc.net",
+    "quantserve.com",
+    "scorecardresearch.com"
+   ],
+   "domainType": "thirdParty"
+  }
+ },
+ {
+  "id": 3,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "demdex.net",
+    "krxd.net",
+    "rlcdn.com"
+   ],
+   "domainType": "thirdParty"
+  }
+ },
+ {
+  "id": 4,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "ads-twitter.com",
+    "analytics.tiktok.com",
+    "bat.bing.com",
+    "connect.facebook.net",
+    "ct.pinterest.com",
+    "px.ads.linkedin.com",
+    "sc-static.net",
+    "tr.snapchat.com"
+   ],
+   "domainType": "thirdParty"
+  }
+ },
+ {
+  "id": 5,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "fpnpmcdn.net"
+   ],
+   "domainType": "thirdParty"
+  }
+ },
+ {
+  "id": 6,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "app-measurement.com",
+    "app.adjust.com",
+    "applovin.com",
+    "applvn.com",
+    "appsflyer.com",
+    "appsflyersdk.com",
+    "branch.io",
+    "chartboost.com",
+    "crashlyticsreports-pa.googleapis.com",
+    "firebase-settings.crashlytics.com",
+    "firebaselogging-pa.googleapis.com",
+    "inmobi.com",
+    "supersonicads.com",
+    "unityads.unity3d.com",
+    "vungle.com"
+   ],
+   "domainType": "thirdParty"
+  }
+ }
+]

@@ -1,0 +1,75 @@
+# TrackerDB: telemetry. Schema: trackerdb/README.md
+category = "telemetry"
+opt_in = false
+
+[[entry]]
+domain = "xp.apple.com"
+owner = "Apple"
+purpose = "Usage analytics"
+severity = "medium"
+products = ["macos", "ios"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "metrics.icloud.com"
+owner = "Apple"
+purpose = "iCloud metrics"
+severity = "medium"
+products = ["macos", "ios"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "iadsdk.apple.com"
+owner = "Apple"
+purpose = "Apple Search Ads attribution"
+severity = "medium"
+products = ["macos", "ios"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "api-adservices.apple.com"
+owner = "Apple"
+purpose = "Apple Ads attribution"
+severity = "medium"
+products = ["macos", "ios"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "books-analytics-events.apple.com"
+owner = "Apple"
+purpose = "Books analytics"
+severity = "medium"
+products = ["macos", "ios"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "weather-analytics-events.apple.com"
+owner = "Apple"
+purpose = "Weather analytics"
+severity = "medium"
+products = ["ios"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "stocks-analytics-events.apple.com"
+owner = "Apple"
+purpose = "Stocks analytics"
+severity = "medium"
+products = ["ios"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "notes-analytics-events.apple.com"
+owner = "Apple"
+purpose = "Notes analytics"
+severity = "medium"
+products = ["ios"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "news-events.apple.com"
+owner = "Apple"
+purpose = "News analytics"
+severity = "medium"
+products = ["ios"]
+added = "2026-12-13"

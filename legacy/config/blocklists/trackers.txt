@@ -1,0 +1,60 @@
+# Anti-Surveillance System - core ad/tracker domains
+# Format: one domain per line. Works as-is in Portmaster (Custom Filter List),
+# AdGuard Home, Pi-hole, RethinkDNS and NextDNS denylists. Subdomains are blocked
+# by those tools. For /etc/hosts see config/dns-layer.md (hosts has no wildcards).
+#
+# Only tracking/advertising endpoints are listed. Whole platforms and CDNs
+# (googleapis.com, cloudflare.com, akamai.com, apple.com, microsoft.com, ...)
+# are intentionally NOT listed: blocking them breaks large parts of the web.
+
+# Google ads & analytics
+doubleclick.net
+googlesyndication.com
+googleadservices.com
+google-analytics.com
+googletagmanager.com
+googletagservices.com
+adservice.google.com
+app-measurement.com
+
+# Meta
+an.facebook.com
+connect.facebook.net
+
+# X / Twitter
+ads-twitter.com
+ads-api.twitter.com
+analytics.twitter.com
+
+# Amazon ads
+amazon-adsystem.com
+
+# Microsoft ads & analytics
+bat.bing.com
+clarity.ms
+
+# LinkedIn / TikTok / Pinterest / Snap
+px.ads.linkedin.com
+analytics.tiktok.com
+ct.pinterest.com
+tr.snapchat.com
+sc-static.net
+
+# Ad exchanges, measurement, identity graphs
+adnxs.com
+adsrvr.org
+casalemedia.com
+criteo.com
+criteo.net
+demdex.net
+omtrdc.net
+krxd.net
+openx.net
+pubmatic.com
+quantserve.com
+rlcdn.com
+rubiconproject.com
+scorecardresearch.com
+taboola.com
+outbrain.com
+hotjar.com

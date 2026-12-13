@@ -1,0 +1,66 @@
+# TrackerDB: drm. Schema: trackerdb/README.md
+category = "drm"
+opt_in = true
+
+[[entry]]
+domain = "widevine.com"
+owner = "Google"
+purpose = "Widevine vendor domain; licence servers are per-service, so this alone rarely stops DRM"
+severity = "low"
+level = "light"
+products = ["web", "tv"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "playready.com"
+owner = "Microsoft"
+purpose = "PlayReady vendor domain; licence servers are per-service"
+severity = "low"
+level = "light"
+products = ["web", "tv"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "netflix.com"
+owner = "Netflix"
+purpose = "Entire streaming service"
+severity = "low"
+level = "max"
+products = ["web", "tv"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "nflxext.com"
+owner = "Netflix"
+purpose = "Netflix assets"
+severity = "low"
+level = "max"
+products = ["web", "tv"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "disneyplus.com"
+owner = "Disney"
+purpose = "Entire streaming service"
+severity = "low"
+level = "max"
+products = ["web", "tv"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "hbomax.com"
+owner = "Warner Bros. Discovery"
+purpose = "Entire streaming service"
+severity = "low"
+level = "max"
+products = ["web", "tv"]
+added = "2026-12-13"
+
+[[entry]]
+domain = "hbo.com"
+owner = "Warner Bros. Discovery"
+purpose = "Entire streaming service"
+severity = "low"
+level = "max"
+products = ["web", "tv"]
+added = "2026-12-13"

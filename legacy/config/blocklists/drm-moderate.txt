@@ -1,0 +1,4 @@
+# DRM - Moderate
+widevine.com
+playready.com
+vudustreaming.com

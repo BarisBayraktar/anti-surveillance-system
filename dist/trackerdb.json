@@ -1,0 +1,2088 @@
+{
+ "built": "2026-12-13",
+ "evidence_checked": "2026-12-13",
+ "entries": [
+  {
+   "domain": "doubleclick.net",
+   "owner": "Google",
+   "purpose": "Ad serving, cross-site conversion tracking",
+   "severity": "high",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "advertising",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyList",
+     "Peter Lowe"
+    ],
+    "partial": [
+     "EasyPrivacy",
+     "HaGeZi Pro"
+    ]
+   },
+   "source_file": "advertising.toml"
+  },
+  {
+   "domain": "googlesyndication.com",
+   "owner": "Google",
+   "purpose": "AdSense ad delivery",
+   "severity": "high",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "advertising",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "Peter Lowe",
+     "HaGeZi Pro"
+    ],
+    "partial": [
+     "EasyList",
+     "EasyPrivacy"
+    ]
+   },
+   "source_file": "advertising.toml"
+  },
+  {
+   "domain": "googleadservices.com",
+   "owner": "Google",
+   "purpose": "Google Ads conversion tracking",
+   "severity": "high",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "advertising",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "Peter Lowe"
+    ],
+    "partial": [
+     "EasyList",
+     "HaGeZi Pro"
+    ]
+   },
+   "source_file": "advertising.toml"
+  },
+  {
+   "domain": "googletagservices.com",
+   "owner": "Google",
+   "purpose": "Google Publisher Tag ad loader",
+   "severity": "high",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "advertising",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyList",
+     "Peter Lowe"
+    ],
+    "partial": []
+   },
+   "source_file": "advertising.toml"
+  },
+  {
+   "domain": "adservice.google.com",
+   "owner": "Google",
+   "purpose": "Ad personalisation / cookie matching",
+   "severity": "high",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "advertising",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "Peter Lowe"
+    ],
+    "partial": []
+   },
+   "source_file": "advertising.toml"
+  },
+  {
+   "domain": "an.facebook.com",
+   "owner": "Meta",
+   "purpose": "Meta Audience Network ads in third-party apps",
+   "severity": "high",
+   "products": [
+    "web",
+    "android",
+    "ios"
+   ],
+   "added": "2026-12-13",
+   "category": "advertising",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "advertising.toml"
+  },
+  {
+   "domain": "ads-api.twitter.com",
+   "owner": "X Corp",
+   "purpose": "X Ads API",
+   "severity": "medium",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "advertising",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "advertising.toml"
+  },
+  {
+   "domain": "amazon-adsystem.com",
+   "owner": "Amazon",
+   "purpose": "Amazon ad serving and cross-site targeting",
+   "severity": "high",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "advertising",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyList",
+     "Peter Lowe"
+    ],
+    "partial": [
+     "HaGeZi Pro",
+     "HaGeZi native Amazon"
+    ]
+   },
+   "source_file": "advertising.toml"
+  },
+  {
+   "domain": "adnxs.com",
+   "owner": "Microsoft (Xandr)",
+   "purpose": "Programmatic ad exchange / real-time bidding (shares your profile with bidders)",
+   "severity": "high",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "advertising",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyList",
+     "Peter Lowe",
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "advertising.toml"
+  },
+  {
+   "domain": "adsrvr.org",
+   "owner": "The Trade Desk",
+   "purpose": "Programmatic ad exchange / real-time bidding (shares your profile with bidders)",
+   "severity": "high",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "advertising",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyList",
+     "Peter Lowe",
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "advertising.toml"
+  },
+  {
+   "domain": "casalemedia.com",
+   "owner": "Index Exchange",
+   "purpose": "Programmatic ad exchange / real-time bidding (shares your profile with bidders)",
+   "severity": "high",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "advertising",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyList",
+     "Peter Lowe",
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "advertising.toml"
+  },
+  {
+   "domain": "criteo.com",
+   "owner": "Criteo",
+   "purpose": "Programmatic ad exchange / real-time bidding (shares your profile with bidders)",
+   "severity": "high",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "advertising",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "Peter Lowe",
+     "HaGeZi Pro"
+    ],
+    "partial": [
+     "EasyList"
+    ]
+   },
+   "source_file": "advertising.toml"
+  },
+  {
+   "domain": "criteo.net",
+   "owner": "Criteo",
+   "purpose": "Programmatic ad exchange / real-time bidding (shares your profile with bidders)",
+   "severity": "high",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "advertising",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "Peter Lowe",
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "advertising.toml"
+  },
+  {
+   "domain": "openx.net",
+   "owner": "OpenX",
+   "purpose": "Programmatic ad exchange / real-time bidding (shares your profile with bidders)",
+   "severity": "high",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "advertising",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyList",
+     "Peter Lowe",
+     "HaGeZi Pro"
+    ],
+    "partial": [
+     "HaGeZi native Samsung"
+    ]
+   },
+   "source_file": "advertising.toml"
+  },
+  {
+   "domain": "pubmatic.com",
+   "owner": "PubMatic",
+   "purpose": "Programmatic ad exchange / real-time bidding (shares your profile with bidders)",
+   "severity": "high",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "advertising",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyList",
+     "HaGeZi Pro"
+    ],
+    "partial": [
+     "Peter Lowe"
+    ]
+   },
+   "source_file": "advertising.toml"
+  },
+  {
+   "domain": "rubiconproject.com",
+   "owner": "Magnite",
+   "purpose": "Programmatic ad exchange / real-time bidding (shares your profile with bidders)",
+   "severity": "high",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "advertising",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyList",
+     "Peter Lowe"
+    ],
+    "partial": [
+     "HaGeZi Pro"
+    ]
+   },
+   "source_file": "advertising.toml"
+  },
+  {
+   "domain": "taboola.com",
+   "owner": "Taboola",
+   "purpose": "Programmatic ad exchange / real-time bidding (shares your profile with bidders)",
+   "severity": "high",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "advertising",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyList",
+     "EasyPrivacy",
+     "Peter Lowe",
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "advertising.toml"
+  },
+  {
+   "domain": "outbrain.com",
+   "owner": "Outbrain",
+   "purpose": "Programmatic ad exchange / real-time bidding (shares your profile with bidders)",
+   "severity": "high",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "advertising",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "Peter Lowe",
+     "HaGeZi Pro"
+    ],
+    "partial": [
+     "EasyList"
+    ]
+   },
+   "source_file": "advertising.toml"
+  },
+  {
+   "domain": "google-analytics.com",
+   "owner": "Google",
+   "purpose": "Google Analytics cross-site measurement",
+   "severity": "high",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "analytics",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "Peter Lowe",
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "analytics.toml"
+  },
+  {
+   "domain": "googletagmanager.com",
+   "owner": "Google",
+   "purpose": "Tag Manager: loads analytics and ad tags",
+   "severity": "medium",
+   "note": "Some sites load functional scripts through GTM; blocked third-party only",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "analytics",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "Peter Lowe"
+    ],
+    "partial": []
+   },
+   "source_file": "analytics.toml"
+  },
+  {
+   "domain": "analytics.twitter.com",
+   "owner": "X Corp",
+   "purpose": "X conversion analytics",
+   "severity": "medium",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "analytics",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy"
+    ],
+    "partial": []
+   },
+   "source_file": "analytics.toml"
+  },
+  {
+   "domain": "clarity.ms",
+   "owner": "Microsoft",
+   "purpose": "Microsoft Clarity session recording (mouse, scroll, clicks)",
+   "severity": "high",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "analytics",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "analytics.toml"
+  },
+  {
+   "domain": "omtrdc.net",
+   "owner": "Adobe",
+   "purpose": "Adobe Analytics collection",
+   "severity": "medium",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "analytics",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "Peter Lowe"
+    ],
+    "partial": [
+     "HaGeZi Pro",
+     "HaGeZi native Samsung"
+    ]
+   },
+   "source_file": "analytics.toml"
+  },
+  {
+   "domain": "quantserve.com",
+   "owner": "Quantcast",
+   "purpose": "Audience measurement and ad targeting",
+   "severity": "high",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "analytics",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "Peter Lowe",
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "analytics.toml"
+  },
+  {
+   "domain": "scorecardresearch.com",
+   "owner": "Comscore",
+   "purpose": "Cross-site audience measurement",
+   "severity": "medium",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "analytics",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "Peter Lowe",
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "analytics.toml"
+  },
+  {
+   "domain": "hotjar.com",
+   "owner": "Hotjar",
+   "purpose": "Session recording and heatmaps",
+   "severity": "high",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "analytics",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "Peter Lowe",
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "analytics.toml"
+  },
+  {
+   "domain": "demdex.net",
+   "owner": "Adobe",
+   "purpose": "Adobe Audience Manager: data-management platform / ID sync",
+   "severity": "high",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "brokers",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "Peter Lowe",
+     "HaGeZi Pro"
+    ],
+    "partial": [
+     "HaGeZi native Samsung"
+    ]
+   },
+   "source_file": "brokers.toml"
+  },
+  {
+   "domain": "krxd.net",
+   "owner": "Salesforce",
+   "purpose": "Krux/Salesforce DMP: audience segments",
+   "severity": "high",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "brokers",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "Peter Lowe"
+    ],
+    "partial": [
+     "HaGeZi Pro"
+    ]
+   },
+   "source_file": "brokers.toml"
+  },
+  {
+   "domain": "rlcdn.com",
+   "owner": "LiveRamp",
+   "purpose": "Identity graph: links your browser to offline identity",
+   "severity": "high",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "brokers",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyList",
+     "Peter Lowe",
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "brokers.toml"
+  },
+  {
+   "domain": "widevine.com",
+   "owner": "Google",
+   "purpose": "Widevine vendor domain; licence servers are per-service, so this alone rarely stops DRM",
+   "severity": "low",
+   "level": "light",
+   "products": [
+    "web",
+    "tv"
+   ],
+   "added": "2026-12-13",
+   "category": "drm",
+   "opt_in": true,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [],
+    "partial": []
+   },
+   "source_file": "drm.toml"
+  },
+  {
+   "domain": "playready.com",
+   "owner": "Microsoft",
+   "purpose": "PlayReady vendor domain; licence servers are per-service",
+   "severity": "low",
+   "level": "light",
+   "products": [
+    "web",
+    "tv"
+   ],
+   "added": "2026-12-13",
+   "category": "drm",
+   "opt_in": true,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [],
+    "partial": []
+   },
+   "source_file": "drm.toml"
+  },
+  {
+   "domain": "netflix.com",
+   "owner": "Netflix",
+   "purpose": "Entire streaming service",
+   "severity": "low",
+   "level": "max",
+   "products": [
+    "web",
+    "tv"
+   ],
+   "added": "2026-12-13",
+   "category": "drm",
+   "opt_in": true,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [],
+    "partial": [
+     "EasyPrivacy",
+     "Peter Lowe",
+     "HaGeZi Pro"
+    ]
+   },
+   "source_file": "drm.toml"
+  },
+  {
+   "domain": "nflxext.com",
+   "owner": "Netflix",
+   "purpose": "Netflix assets",
+   "severity": "low",
+   "level": "max",
+   "products": [
+    "web",
+    "tv"
+   ],
+   "added": "2026-12-13",
+   "category": "drm",
+   "opt_in": true,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [],
+    "partial": []
+   },
+   "source_file": "drm.toml"
+  },
+  {
+   "domain": "disneyplus.com",
+   "owner": "Disney",
+   "purpose": "Entire streaming service",
+   "severity": "low",
+   "level": "max",
+   "products": [
+    "web",
+    "tv"
+   ],
+   "added": "2026-12-13",
+   "category": "drm",
+   "opt_in": true,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [],
+    "partial": [
+     "EasyPrivacy",
+     "Peter Lowe"
+    ]
+   },
+   "source_file": "drm.toml"
+  },
+  {
+   "domain": "hbomax.com",
+   "owner": "Warner Bros. Discovery",
+   "purpose": "Entire streaming service",
+   "severity": "low",
+   "level": "max",
+   "products": [
+    "web",
+    "tv"
+   ],
+   "added": "2026-12-13",
+   "category": "drm",
+   "opt_in": true,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [],
+    "partial": [
+     "HaGeZi Pro"
+    ]
+   },
+   "source_file": "drm.toml"
+  },
+  {
+   "domain": "hbo.com",
+   "owner": "Warner Bros. Discovery",
+   "purpose": "Entire streaming service",
+   "severity": "low",
+   "level": "max",
+   "products": [
+    "web",
+    "tv"
+   ],
+   "added": "2026-12-13",
+   "category": "drm",
+   "opt_in": true,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [],
+    "partial": [
+     "EasyPrivacy"
+    ]
+   },
+   "source_file": "drm.toml"
+  },
+  {
+   "domain": "fpnpmcdn.net",
+   "owner": "Fingerprint",
+   "purpose": "FingerprintJS Pro agent CDN",
+   "severity": "medium",
+   "note": "Also used for fraud checks; some logins may fail",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "fingerprinting",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyList",
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "fingerprinting.toml"
+  },
+  {
+   "domain": "battleye.com",
+   "owner": "BattlEye",
+   "purpose": "Kernel anti-cheat vendor endpoint",
+   "severity": "medium",
+   "level": "light",
+   "products": [
+    "games"
+   ],
+   "added": "2026-12-13",
+   "category": "games",
+   "opt_in": true,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [],
+    "partial": []
+   },
+   "source_file": "games.toml"
+  },
+  {
+   "domain": "easyanticheat.net",
+   "owner": "Epic (Easy Anti-Cheat)",
+   "purpose": "Kernel anti-cheat vendor endpoint",
+   "severity": "medium",
+   "level": "light",
+   "products": [
+    "games"
+   ],
+   "added": "2026-12-13",
+   "category": "games",
+   "opt_in": true,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [],
+    "partial": []
+   },
+   "source_file": "games.toml"
+  },
+  {
+   "domain": "even-balance.com",
+   "owner": "Even Balance (PunkBuster)",
+   "purpose": "Kernel anti-cheat vendor endpoint",
+   "severity": "medium",
+   "level": "moderate",
+   "products": [
+    "games"
+   ],
+   "added": "2026-12-13",
+   "category": "games",
+   "opt_in": true,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [],
+    "partial": []
+   },
+   "source_file": "games.toml"
+  },
+  {
+   "domain": "punkbuster.com",
+   "owner": "Even Balance (PunkBuster)",
+   "purpose": "Kernel anti-cheat vendor endpoint",
+   "severity": "medium",
+   "level": "moderate",
+   "products": [
+    "games"
+   ],
+   "added": "2026-12-13",
+   "category": "games",
+   "opt_in": true,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [],
+    "partial": []
+   },
+   "source_file": "games.toml"
+  },
+  {
+   "domain": "wellbia.com",
+   "owner": "Wellbia (XIGNCODE3)",
+   "purpose": "Kernel anti-cheat vendor endpoint",
+   "severity": "medium",
+   "level": "moderate",
+   "products": [
+    "games"
+   ],
+   "added": "2026-12-13",
+   "category": "games",
+   "opt_in": true,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [],
+    "partial": []
+   },
+   "source_file": "games.toml"
+  },
+  {
+   "domain": "nprotect.com",
+   "owner": "INCA (nProtect GameGuard)",
+   "purpose": "Kernel anti-cheat vendor endpoint",
+   "severity": "medium",
+   "level": "moderate",
+   "products": [
+    "games"
+   ],
+   "added": "2026-12-13",
+   "category": "games",
+   "opt_in": true,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [],
+    "partial": []
+   },
+   "source_file": "games.toml"
+  },
+  {
+   "domain": "riotgames.com",
+   "owner": "Riot Games",
+   "purpose": "Entire Riot platform (Vanguard)",
+   "severity": "medium",
+   "level": "max",
+   "products": [
+    "games"
+   ],
+   "added": "2026-12-13",
+   "category": "games",
+   "opt_in": true,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [],
+    "partial": [
+     "EasyPrivacy",
+     "HaGeZi Pro"
+    ]
+   },
+   "source_file": "games.toml"
+  },
+  {
+   "domain": "app-measurement.com",
+   "owner": "Google",
+   "purpose": "Firebase/Google Analytics for apps",
+   "severity": "medium",
+   "products": [
+    "android",
+    "ios"
+   ],
+   "added": "2026-12-13",
+   "category": "mobile-sdks",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "Peter Lowe",
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "mobile-sdks.toml"
+  },
+  {
+   "domain": "firebaselogging-pa.googleapis.com",
+   "owner": "Google",
+   "purpose": "Firebase logging",
+   "severity": "medium",
+   "products": [
+    "android",
+    "ios"
+   ],
+   "added": "2026-12-13",
+   "category": "mobile-sdks",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "mobile-sdks.toml"
+  },
+  {
+   "domain": "crashlyticsreports-pa.googleapis.com",
+   "owner": "Google",
+   "purpose": "Crashlytics crash/usage reports",
+   "severity": "medium",
+   "products": [
+    "android",
+    "ios"
+   ],
+   "added": "2026-12-13",
+   "category": "mobile-sdks",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "Peter Lowe",
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "mobile-sdks.toml"
+  },
+  {
+   "domain": "firebase-settings.crashlytics.com",
+   "owner": "Google",
+   "purpose": "Crashlytics config",
+   "severity": "medium",
+   "products": [
+    "android",
+    "ios"
+   ],
+   "added": "2026-12-13",
+   "category": "mobile-sdks",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "Peter Lowe",
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "mobile-sdks.toml"
+  },
+  {
+   "domain": "app.adjust.com",
+   "owner": "Adjust",
+   "purpose": "Install attribution",
+   "severity": "high",
+   "note": "Some apps refuse to open when their attribution SDK is blocked",
+   "products": [
+    "android",
+    "ios"
+   ],
+   "added": "2026-12-13",
+   "category": "mobile-sdks",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyList",
+     "EasyPrivacy",
+     "Peter Lowe"
+    ],
+    "partial": []
+   },
+   "source_file": "mobile-sdks.toml"
+  },
+  {
+   "domain": "appsflyer.com",
+   "owner": "AppsFlyer",
+   "purpose": "Install attribution",
+   "severity": "high",
+   "note": "Some apps refuse to open when their attribution SDK is blocked",
+   "products": [
+    "android",
+    "ios"
+   ],
+   "added": "2026-12-13",
+   "category": "mobile-sdks",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "Peter Lowe"
+    ],
+    "partial": [
+     "EasyPrivacy",
+     "HaGeZi Pro"
+    ]
+   },
+   "source_file": "mobile-sdks.toml"
+  },
+  {
+   "domain": "appsflyersdk.com",
+   "owner": "AppsFlyer",
+   "purpose": "Install attribution SDK",
+   "severity": "high",
+   "note": "Some apps refuse to open when their attribution SDK is blocked",
+   "products": [
+    "android",
+    "ios"
+   ],
+   "added": "2026-12-13",
+   "category": "mobile-sdks",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro"
+    ],
+    "partial": [
+     "EasyPrivacy"
+    ]
+   },
+   "source_file": "mobile-sdks.toml"
+  },
+  {
+   "domain": "branch.io",
+   "owner": "Branch",
+   "purpose": "Deep-link attribution",
+   "severity": "high",
+   "note": "Some apps refuse to open when their attribution SDK is blocked",
+   "products": [
+    "android",
+    "ios"
+   ],
+   "added": "2026-12-13",
+   "category": "mobile-sdks",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "HaGeZi Pro"
+    ],
+    "partial": [
+     "Peter Lowe"
+    ]
+   },
+   "source_file": "mobile-sdks.toml"
+  },
+  {
+   "domain": "unityads.unity3d.com",
+   "owner": "Unity",
+   "purpose": "Unity Ads SDK",
+   "severity": "high",
+   "products": [
+    "android",
+    "ios"
+   ],
+   "added": "2026-12-13",
+   "category": "mobile-sdks",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro"
+    ],
+    "partial": [
+     "Peter Lowe"
+    ]
+   },
+   "source_file": "mobile-sdks.toml"
+  },
+  {
+   "domain": "applovin.com",
+   "owner": "AppLovin",
+   "purpose": "Ad SDK / mediation",
+   "severity": "high",
+   "products": [
+    "android",
+    "ios"
+   ],
+   "added": "2026-12-13",
+   "category": "mobile-sdks",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "Peter Lowe",
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "mobile-sdks.toml"
+  },
+  {
+   "domain": "applvn.com",
+   "owner": "AppLovin",
+   "purpose": "Ad SDK",
+   "severity": "high",
+   "products": [
+    "android",
+    "ios"
+   ],
+   "added": "2026-12-13",
+   "category": "mobile-sdks",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "mobile-sdks.toml"
+  },
+  {
+   "domain": "supersonicads.com",
+   "owner": "Unity (ironSource)",
+   "purpose": "Ad SDK",
+   "severity": "high",
+   "products": [
+    "android",
+    "ios"
+   ],
+   "added": "2026-12-13",
+   "category": "mobile-sdks",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "Peter Lowe",
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "mobile-sdks.toml"
+  },
+  {
+   "domain": "inmobi.com",
+   "owner": "InMobi",
+   "purpose": "Ad SDK",
+   "severity": "high",
+   "products": [
+    "android",
+    "ios"
+   ],
+   "added": "2026-12-13",
+   "category": "mobile-sdks",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "Peter Lowe"
+    ],
+    "partial": [
+     "EasyPrivacy",
+     "HaGeZi Pro"
+    ]
+   },
+   "source_file": "mobile-sdks.toml"
+  },
+  {
+   "domain": "vungle.com",
+   "owner": "Liftoff (Vungle)",
+   "purpose": "Ad SDK",
+   "severity": "high",
+   "products": [
+    "android",
+    "ios"
+   ],
+   "added": "2026-12-13",
+   "category": "mobile-sdks",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "Peter Lowe",
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "mobile-sdks.toml"
+  },
+  {
+   "domain": "chartboost.com",
+   "owner": "Chartboost",
+   "purpose": "Ad SDK",
+   "severity": "high",
+   "products": [
+    "android",
+    "ios"
+   ],
+   "added": "2026-12-13",
+   "category": "mobile-sdks",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "Peter Lowe",
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "mobile-sdks.toml"
+  },
+  {
+   "domain": "tracking.miui.com",
+   "owner": "Xiaomi",
+   "purpose": "MIUI tracking",
+   "severity": "high",
+   "products": [
+    "android"
+   ],
+   "added": "2026-12-13",
+   "category": "oem",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "Peter Lowe",
+     "HaGeZi Pro",
+     "HaGeZi native Xiaomi"
+    ],
+    "partial": []
+   },
+   "source_file": "oem.toml"
+  },
+  {
+   "domain": "data.mistat.xiaomi.com",
+   "owner": "Xiaomi",
+   "purpose": "MIUI usage statistics",
+   "severity": "high",
+   "products": [
+    "android"
+   ],
+   "added": "2026-12-13",
+   "category": "oem",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro",
+     "HaGeZi native Xiaomi"
+    ],
+    "partial": []
+   },
+   "source_file": "oem.toml"
+  },
+  {
+   "domain": "data.mistat.intl.xiaomi.com",
+   "owner": "Xiaomi",
+   "purpose": "MIUI usage statistics (global)",
+   "severity": "high",
+   "products": [
+    "android"
+   ],
+   "added": "2026-12-13",
+   "category": "oem",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro",
+     "HaGeZi native Xiaomi"
+    ],
+    "partial": []
+   },
+   "source_file": "oem.toml"
+  },
+  {
+   "domain": "api.ad.xiaomi.com",
+   "owner": "Xiaomi",
+   "purpose": "Xiaomi system ads",
+   "severity": "high",
+   "products": [
+    "android"
+   ],
+   "added": "2026-12-13",
+   "category": "oem",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyList",
+     "Peter Lowe",
+     "HaGeZi Pro",
+     "HaGeZi native Xiaomi"
+    ],
+    "partial": []
+   },
+   "source_file": "oem.toml"
+  },
+  {
+   "domain": "sdkconfig.ad.xiaomi.com",
+   "owner": "Xiaomi",
+   "purpose": "Xiaomi ad SDK config",
+   "severity": "high",
+   "products": [
+    "android"
+   ],
+   "added": "2026-12-13",
+   "category": "oem",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyList",
+     "Peter Lowe",
+     "HaGeZi Pro",
+     "HaGeZi native Xiaomi"
+    ],
+    "partial": []
+   },
+   "source_file": "oem.toml"
+  },
+  {
+   "domain": "samsungads.com",
+   "owner": "Samsung",
+   "purpose": "Samsung Ads",
+   "severity": "high",
+   "products": [
+    "android",
+    "smart-tv"
+   ],
+   "added": "2026-12-13",
+   "category": "oem",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyList",
+     "Peter Lowe",
+     "HaGeZi Pro",
+     "HaGeZi native Samsung"
+    ],
+    "partial": []
+   },
+   "source_file": "oem.toml"
+  },
+  {
+   "domain": "samsungacr.com",
+   "owner": "Samsung",
+   "purpose": "Automatic content recognition: reports what is on your TV screen",
+   "severity": "high",
+   "products": [
+    "smart-tv"
+   ],
+   "added": "2026-12-13",
+   "category": "smart-tv",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyList",
+     "Peter Lowe",
+     "HaGeZi Pro",
+     "HaGeZi native Samsung"
+    ],
+    "partial": []
+   },
+   "source_file": "smart-tv.toml"
+  },
+  {
+   "domain": "xp.apple.com",
+   "owner": "Apple",
+   "purpose": "Usage analytics",
+   "severity": "medium",
+   "products": [
+    "macos",
+    "ios"
+   ],
+   "added": "2026-12-13",
+   "category": "telemetry",
+   "opt_in": false,
+   "sub": "apple",
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi native Apple"
+    ],
+    "partial": []
+   },
+   "source_file": "telemetry/apple.toml"
+  },
+  {
+   "domain": "metrics.icloud.com",
+   "owner": "Apple",
+   "purpose": "iCloud metrics",
+   "severity": "medium",
+   "products": [
+    "macos",
+    "ios"
+   ],
+   "added": "2026-12-13",
+   "category": "telemetry",
+   "opt_in": false,
+   "sub": "apple",
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "Peter Lowe",
+     "HaGeZi Pro",
+     "HaGeZi native Apple"
+    ],
+    "partial": []
+   },
+   "source_file": "telemetry/apple.toml"
+  },
+  {
+   "domain": "iadsdk.apple.com",
+   "owner": "Apple",
+   "purpose": "Apple Search Ads attribution",
+   "severity": "medium",
+   "products": [
+    "macos",
+    "ios"
+   ],
+   "added": "2026-12-13",
+   "category": "telemetry",
+   "opt_in": false,
+   "sub": "apple",
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro",
+     "HaGeZi native Apple"
+    ],
+    "partial": []
+   },
+   "source_file": "telemetry/apple.toml"
+  },
+  {
+   "domain": "api-adservices.apple.com",
+   "owner": "Apple",
+   "purpose": "Apple Ads attribution",
+   "severity": "medium",
+   "products": [
+    "macos",
+    "ios"
+   ],
+   "added": "2026-12-13",
+   "category": "telemetry",
+   "opt_in": false,
+   "sub": "apple",
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro",
+     "HaGeZi native Apple"
+    ],
+    "partial": []
+   },
+   "source_file": "telemetry/apple.toml"
+  },
+  {
+   "domain": "books-analytics-events.apple.com",
+   "owner": "Apple",
+   "purpose": "Books analytics",
+   "severity": "medium",
+   "products": [
+    "macos",
+    "ios"
+   ],
+   "added": "2026-12-13",
+   "category": "telemetry",
+   "opt_in": false,
+   "sub": "apple",
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro",
+     "HaGeZi native Apple"
+    ],
+    "partial": []
+   },
+   "source_file": "telemetry/apple.toml"
+  },
+  {
+   "domain": "weather-analytics-events.apple.com",
+   "owner": "Apple",
+   "purpose": "Weather analytics",
+   "severity": "medium",
+   "products": [
+    "ios"
+   ],
+   "added": "2026-12-13",
+   "category": "telemetry",
+   "opt_in": false,
+   "sub": "apple",
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro",
+     "HaGeZi native Apple"
+    ],
+    "partial": []
+   },
+   "source_file": "telemetry/apple.toml"
+  },
+  {
+   "domain": "stocks-analytics-events.apple.com",
+   "owner": "Apple",
+   "purpose": "Stocks analytics",
+   "severity": "medium",
+   "products": [
+    "ios"
+   ],
+   "added": "2026-12-13",
+   "category": "telemetry",
+   "opt_in": false,
+   "sub": "apple",
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro",
+     "HaGeZi native Apple"
+    ],
+    "partial": []
+   },
+   "source_file": "telemetry/apple.toml"
+  },
+  {
+   "domain": "notes-analytics-events.apple.com",
+   "owner": "Apple",
+   "purpose": "Notes analytics",
+   "severity": "medium",
+   "products": [
+    "ios"
+   ],
+   "added": "2026-12-13",
+   "category": "telemetry",
+   "opt_in": false,
+   "sub": "apple",
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro",
+     "HaGeZi native Apple"
+    ],
+    "partial": []
+   },
+   "source_file": "telemetry/apple.toml"
+  },
+  {
+   "domain": "news-events.apple.com",
+   "owner": "Apple",
+   "purpose": "News analytics",
+   "severity": "medium",
+   "products": [
+    "ios"
+   ],
+   "added": "2026-12-13",
+   "category": "telemetry",
+   "opt_in": false,
+   "sub": "apple",
+   "references": [],
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro",
+     "HaGeZi native Apple"
+    ],
+    "partial": []
+   },
+   "source_file": "telemetry/apple.toml"
+  },
+  {
+   "domain": "v10.events.data.microsoft.com",
+   "owner": "Microsoft",
+   "purpose": "Diagnostic data upload",
+   "severity": "medium",
+   "products": [
+    "windows"
+   ],
+   "references": [
+    "https://learn.microsoft.com/windows/privacy/manage-windows-11-endpoints"
+   ],
+   "added": "2026-12-13",
+   "category": "telemetry",
+   "opt_in": false,
+   "sub": "microsoft",
+   "evidence": {
+    "listed": [
+     "HaGeZi native Windows/Office"
+    ],
+    "partial": []
+   },
+   "source_file": "telemetry/microsoft.toml"
+  },
+  {
+   "domain": "v20.events.data.microsoft.com",
+   "owner": "Microsoft",
+   "purpose": "Diagnostic data upload",
+   "severity": "medium",
+   "products": [
+    "windows"
+   ],
+   "references": [
+    "https://learn.microsoft.com/windows/privacy/manage-windows-11-endpoints"
+   ],
+   "added": "2026-12-13",
+   "category": "telemetry",
+   "opt_in": false,
+   "sub": "microsoft",
+   "evidence": {
+    "listed": [
+     "HaGeZi native Windows/Office"
+    ],
+    "partial": []
+   },
+   "source_file": "telemetry/microsoft.toml"
+  },
+  {
+   "domain": "self.events.data.microsoft.com",
+   "owner": "Microsoft",
+   "purpose": "Diagnostic data upload",
+   "severity": "medium",
+   "products": [
+    "windows"
+   ],
+   "references": [
+    "https://learn.microsoft.com/windows/privacy/manage-windows-11-endpoints"
+   ],
+   "added": "2026-12-13",
+   "category": "telemetry",
+   "opt_in": false,
+   "sub": "microsoft",
+   "evidence": {
+    "listed": [
+     "HaGeZi native Windows/Office"
+    ],
+    "partial": []
+   },
+   "source_file": "telemetry/microsoft.toml"
+  },
+  {
+   "domain": "umwatson.events.data.microsoft.com",
+   "owner": "Microsoft",
+   "purpose": "Windows Error Reporting",
+   "severity": "medium",
+   "products": [
+    "windows"
+   ],
+   "references": [
+    "https://learn.microsoft.com/windows/privacy/manage-windows-11-endpoints"
+   ],
+   "added": "2026-12-13",
+   "category": "telemetry",
+   "opt_in": false,
+   "sub": "microsoft",
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro",
+     "HaGeZi native Windows/Office"
+    ],
+    "partial": []
+   },
+   "source_file": "telemetry/microsoft.toml"
+  },
+  {
+   "domain": "watson.telemetry.microsoft.com",
+   "owner": "Microsoft",
+   "purpose": "Windows Error Reporting",
+   "severity": "medium",
+   "products": [
+    "windows"
+   ],
+   "references": [
+    "https://learn.microsoft.com/windows/privacy/manage-windows-11-endpoints"
+   ],
+   "added": "2026-12-13",
+   "category": "telemetry",
+   "opt_in": false,
+   "sub": "microsoft",
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro",
+     "HaGeZi native Windows/Office"
+    ],
+    "partial": []
+   },
+   "source_file": "telemetry/microsoft.toml"
+  },
+  {
+   "domain": "vortex.data.microsoft.com",
+   "owner": "Microsoft",
+   "purpose": "Legacy telemetry",
+   "severity": "medium",
+   "products": [
+    "windows"
+   ],
+   "references": [
+    "https://learn.microsoft.com/windows/privacy/manage-windows-11-endpoints"
+   ],
+   "added": "2026-12-13",
+   "category": "telemetry",
+   "opt_in": false,
+   "sub": "microsoft",
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "HaGeZi Pro",
+     "HaGeZi native Windows/Office"
+    ],
+    "partial": []
+   },
+   "source_file": "telemetry/microsoft.toml"
+  },
+  {
+   "domain": "vortex-win.data.microsoft.com",
+   "owner": "Microsoft",
+   "purpose": "Legacy telemetry",
+   "severity": "medium",
+   "products": [
+    "windows"
+   ],
+   "references": [
+    "https://learn.microsoft.com/windows/privacy/manage-windows-11-endpoints"
+   ],
+   "added": "2026-12-13",
+   "category": "telemetry",
+   "opt_in": false,
+   "sub": "microsoft",
+   "evidence": {
+    "listed": [
+     "HaGeZi Pro",
+     "HaGeZi native Windows/Office"
+    ],
+    "partial": []
+   },
+   "source_file": "telemetry/microsoft.toml"
+  },
+  {
+   "domain": "connect.facebook.net",
+   "owner": "Meta",
+   "purpose": "Meta Pixel / Facebook SDK script host",
+   "severity": "high",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "tracking-pixels",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy"
+    ],
+    "partial": []
+   },
+   "source_file": "tracking-pixels.toml"
+  },
+  {
+   "domain": "ads-twitter.com",
+   "owner": "X Corp",
+   "purpose": "X (Twitter) pixel script host",
+   "severity": "high",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "tracking-pixels",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "Peter Lowe",
+     "HaGeZi Pro"
+    ],
+    "partial": [
+     "EasyList"
+    ]
+   },
+   "source_file": "tracking-pixels.toml"
+  },
+  {
+   "domain": "bat.bing.com",
+   "owner": "Microsoft",
+   "purpose": "Microsoft Ads UET conversion pixel",
+   "severity": "high",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "tracking-pixels",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "Peter Lowe",
+     "HaGeZi Pro",
+     "HaGeZi native Windows/Office"
+    ],
+    "partial": []
+   },
+   "source_file": "tracking-pixels.toml"
+  },
+  {
+   "domain": "px.ads.linkedin.com",
+   "owner": "LinkedIn",
+   "purpose": "LinkedIn Insight Tag pixel",
+   "severity": "high",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "tracking-pixels",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyList",
+     "Peter Lowe",
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "tracking-pixels.toml"
+  },
+  {
+   "domain": "analytics.tiktok.com",
+   "owner": "ByteDance",
+   "purpose": "TikTok Pixel",
+   "severity": "high",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "tracking-pixels",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "Peter Lowe",
+     "HaGeZi Pro",
+     "HaGeZi native TikTok"
+    ],
+    "partial": []
+   },
+   "source_file": "tracking-pixels.toml"
+  },
+  {
+   "domain": "ct.pinterest.com",
+   "owner": "Pinterest",
+   "purpose": "Pinterest Tag conversion pixel",
+   "severity": "high",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "tracking-pixels",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "tracking-pixels.toml"
+  },
+  {
+   "domain": "tr.snapchat.com",
+   "owner": "Snap",
+   "purpose": "Snap Pixel collection",
+   "severity": "high",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "tracking-pixels",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "tracking-pixels.toml"
+  },
+  {
+   "domain": "sc-static.net",
+   "owner": "Snap",
+   "purpose": "Snap Pixel script host",
+   "severity": "medium",
+   "products": [
+    "web"
+   ],
+   "added": "2026-12-13",
+   "category": "tracking-pixels",
+   "opt_in": false,
+   "sub": null,
+   "references": [],
+   "evidence": {
+    "listed": [
+     "EasyPrivacy",
+     "HaGeZi Pro"
+    ],
+    "partial": []
+   },
+   "source_file": "tracking-pixels.toml"
+  }
+ ]
+}
