@@ -68,7 +68,7 @@ Read EPUBs with [Foliate](https://johnfactotum.github.io/foliate/) (GNU/Linux),
 
 ## Everyday phone apps without ads or trackers
 
-Small utility apps (weather, flashlight, compass) are among the worst
+Small utility apps (weather, flashlight, scanner) are among the worst
 location sellers on a phone: free versions ask for precise location and pass
 it to ad networks and data brokers. These Android apps do the same job with
 no ads or trackers.
@@ -77,6 +77,7 @@ no ads or trackers.
 |---|---|
 | [Breezy Weather](https://github.com/breezy-weather/breezy-weather) | replaces The Weather Channel and AccuWeather: a choice of weather sources (Open-Meteo and others), widgets and alerts. LGPL-3.0, on F-Droid and IzzyOnDroid. Give it a city instead of GPS access if you don't need live location. |
 | [Omni](https://apt.izzysoft.de/fdroid/index/apk/uk.akane.omni) | replaces ad-filled flashlight, compass and ruler apps: compass with coordinates, spirit level, ruler, adjustable flashlight. GPL-3.0, on IzzyOnDroid ([source](https://github.com/FoedusProgramme/Omni)). |
+| [OSS Document Scanner](https://apt.izzysoft.de/fdroid/index/apk/com.akylas.documentscanner) | replaces CamScanner and Adobe Scan: scan documents and receipts to PDF with automatic edge detection, bulk scanning, filters and offline OCR for searchable PDFs. MIT, on IzzyOnDroid ([source](https://github.com/ossappscollective/OSS-DocumentScanner)). Sync is optional: WebDAV or a local folder keeps scans off Google Drive and OneDrive. |
 
 ## Choosing between alternatives
 
