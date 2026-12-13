@@ -30,6 +30,16 @@ companies. Every entry needs evidence, and this must pass:
 python3 tools/verify.py && python3 tools/build.py --strict
 ```
 
+**Reviewing** (maintainers): `python3 tools/review.py --by <handle>` shows each
+unreviewed entry with its evidence and a live DNS check. Press `v` only after
+you checked it yourself (traffic capture, vendor docs, or a source you trust).
+That sets `verified` / `verified_by`. Re-review entries older than a year.
+
+**Upstream:** `python3 tools/upstream.py` lists corroborated entries that
+Portmaster's (safing/intel-data) and AdGuard's lists don't cover yet, with
+draft report text in `dist/upstream/report.md`. Read each row and check the
+list's issue tracker for earlier decisions before filing.
+
 ## Catalog changes
 
 Each alternative needs its SPDX license. `tools/build.py` derives the class

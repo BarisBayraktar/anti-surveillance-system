@@ -55,6 +55,11 @@
         "path": "rules/privacy.json"
       },
       {
+        "id": "cookies",
+        "enabled": true,
+        "path": "rules/cookies.json"
+      },
+      {
         "id": "anticheat",
         "enabled": false,
         "path": "rules/anticheat.json"

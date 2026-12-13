@@ -57,3 +57,7 @@ block with no tracking claim (opt-in lists).
    it does. `python3 tools/build.py --strict` fails on unverified entries.
 3. Run `python3 tools/verify.py && python3 tools/build.py --strict` before
    sending a change.
+4. Maintainers review entries with `python3 tools/review.py --by <handle>`
+   (`--report` shows progress by category).
+5. `python3 tools/upstream.py` finds entries that Portmaster's and AdGuard's
+   lists miss and drafts reports for their trackers.

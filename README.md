@@ -16,7 +16,7 @@ reach: apps, OS telemetry, smart TVs and phones.
            os/windows/kernel-anticheat.ps1   report / firewall / disable / restore ring-0 anti-cheat
            os/macos  os/android  os/ios      telemetry packs, Orbot (Tor) setup, encrypted-DNS profile
  install   install-guard/             factual privacy warning before installing from surveillance vendors
-           catalog/ALTERNATIVES.md    35 categories, 186 alternatives, license-classed
+           catalog/ALTERNATIVES.md    39 categories, 216 alternatives, license-classed
  brokers   brokers/                   getting existing data deleted (BADBOOL, DROP, GDPR)
 ```
 
@@ -29,7 +29,9 @@ Not sure where to start? See [RECOMMENDED-SOFTWARE.md](RECOMMENDED-SOFTWARE.md).
 python3 tools/verify.py          # corroborate TrackerDB against EasyList/EasyPrivacy/HaGeZi/Peter Lowe
 python3 tools/build.py --strict  # build everything; fails on unverified entries
 python3 tools/explain.py ads.example.com   # why is this blocked?
-python3 tools/dashboard.py --extension export.json --adguard http://localhost:3000   # data-exposure report
+python3 tools/dashboard.py --extension export.json --adguard http://localhost:3000 --portmaster   # data-exposure report
+python3 tools/review.py --by <handle>    # maintainer review pass over TrackerDB
+python3 tools/upstream.py               # what Portmaster's / AdGuard's lists miss, with draft reports
 ```
 
 No dependencies beyond Python 3.11+.
@@ -57,6 +59,7 @@ bypass it.
 |---|---|---|
 | trackers | on | third-party requests to advertising, analytics, broker, pixel, fingerprinting and SDK endpoints |
 | privacy | on | blocks `<a ping>` pings, strips `utm_*`, `fbclid`, `gclid` and other click IDs, drops Chrome's `X-Client-Data` |
+| cookies | on | **cookie blocker**: removes `Cookie` / `Set-Cookie` on third-party requests, so embedded content can't recognise you across sites. Frames are left alone so embedded logins and 3-D Secure payment pages keep working |
 | anticheat | off | anti-cheat vendor domains (breaks those games online) |
 | drm | off | DRM / streaming services (breaks streaming) |
 
@@ -123,9 +126,16 @@ a large community list (HaGeZi, OISD) for breadth.
 ### Dashboard
 
 `tools/dashboard.py` merges the extension's exported totals with AdGuard
-Home's statistics and/or blocky's query log. It sorts every blocked request
-into a TrackerDB category and owner, then prints a summary and writes
-`dist/dashboard.html`. That file is your own traffic, so it's gitignored.
+Home's statistics, blocky's query log and/or **Portmaster's** connection
+database. It sorts every blocked request into a TrackerDB category and owner,
+then prints a summary and writes `dist/dashboard.html`. That file is your own
+traffic, so it's gitignored.
+
+With Portmaster it also shows **which application** tried to connect. Create
+an API key in Portmaster (*Settings > Developer > API Keys*, entry
+`<key>?read=user&write=user`), then run
+`PORTMASTER_API_KEY=<key> python3 tools/dashboard.py --portmaster`. It queries
+`http://127.0.0.1:817/api/v1/netquery/query` locally.
 
 ## Operating systems (`os/`)
 
@@ -178,6 +188,21 @@ warning" wording instead.
   Downloads and Applications, asks, and moves the item to the Trash if you
   decline. Needs `python3` (Xcode Command Line Tools). `--uninstall` removes
   it.
+- **GNU/Linux** (`sudo install-guard/linux/install.sh`): hooks the package
+  manager and asks on the terminal before a listed package is installed.
+  Saying no aborts the transaction.
+  - **pacman:** pre-transaction hook, new installs only.
+  - **APT:** `DPkg::Pre-Install-Pkgs`; packages already installed (upgrades)
+    are skipped.
+  - **Flatpak:** a wrapper for `flatpak install` in a terminal.
+
+  Packages are matched by exact name or Flatpak ID (`linux_ids` in the
+  catalog), e.g. `google-chrome-stable`, `com.spotify.Client`,
+  `com.discordapp.Discord`. If it can't ask (unattended upgrades), it allows
+  the install and logs it to `/var/log/ass-install-guard.log`, so automation
+  never breaks. Not covered: graphical stores (GNOME Software, Discover) and
+  dnf/zypper; for those run `ass-install-guard --check NAME`.
+  `--uninstall` removes it.
 
 ## Data brokers
 

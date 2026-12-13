@@ -5,3 +5,5 @@ __pycache__/
 .Rhistory
 # personal traffic report from tools/dashboard.py
 dist/dashboard.html
+# upstream comparison drafts from tools/upstream.py
+dist/upstream/

@@ -131,6 +131,20 @@ def write_rulesets(entries):
     labels = {"privacy": {1: "link-audit pings", 2: "tracking parameters stripped",
                           3: "Google X-Client-Data removed"}}
 
+    # Cookie blocker: strip cookies on third-party requests so they can't be used
+    # to recognise you across sites. Frames (logins, 3-D Secure payment pages,
+    # embeds) are left alone; tracker frames are blocked by "trackers" anyway.
+    cookie_types = ["stylesheet", "script", "image", "font", "object", "xmlhttprequest",
+                    "ping", "csp_report", "media", "websocket", "other"]
+    (RULES / "cookies.json").write_text(json.dumps([{
+        "id": 1, "priority": 1,
+        "action": {"type": "modifyHeaders",
+                   "requestHeaders": [{"header": "cookie", "operation": "remove"}],
+                   "responseHeaders": [{"header": "set-cookie", "operation": "remove"}]},
+        "condition": {"domainType": "thirdParty", "resourceTypes": cookie_types}}], indent=1) + "\n")
+    resources.append({"id": "cookies", "enabled": True, "path": "rules/cookies.json"})
+    labels["cookies"] = {1: "third-party cookies stripped"}
+
     for rid, cat in (("anticheat", "games"), ("drm", "drm")):
         doms = collapse(e["domain"] for e in entries if e["category"] == cat)
         (RULES / f"{rid}.json").write_text(json.dumps([{
@@ -212,7 +226,14 @@ LICENSE_CLASSES = [
     ("copyleft", re.compile(r"^(A?GPL|EUPL)")),
     ("weak copyleft", re.compile(r"^(LGPL|MPL|EPL)")),
     ("permissive", re.compile(r"^(MIT|BSD|Apache|ISC|Unlicense|Zlib)")),
+    # licenses that restrict who may use the code: not OSI/FSF free software
+    ("source available", re.compile(r"^Anti-Capitalist")),
 ]
+
+
+def license_cell(a):
+    """License text, linked when the entry gives a license_url."""
+    return f"[{a['license']}]({a['license_url']})" if a.get("license_url") else a["license"]
 
 
 def license_class(lic):
@@ -248,7 +269,7 @@ def write_catalog():
         out.append(f"**Replaces:** {', '.join(c['replaces'])}\n")
         out.append("| | License | Class | Notes |\n|---|---|---|---|")
         for a in c["alternatives"]:
-            out.append(f"| [{a['name']}]({a['url']}) | {a['license']} | {a['class']} | "
+            out.append(f"| [{a['name']}]({a['url']}) | {license_cell(a)} | {a['class']} | "
                        f"{a.get('note', '')} |")
     out.append("\n## Vendors the install guard warns about\n")
     out.append("| Vendor | Example apps | Characteristics | See |\n|---|---|---|---|")
@@ -274,7 +295,7 @@ def write_recommended():
     out = [REC_BEGIN, "",
            f"## Every recommendation, by category ({len(cat['categories'])} categories, "
            f"{total} alternatives)", "",
-           "The first entry in each category is the default pick; the order is the "
+           "⭐ marks the recommended pick(s) in each category; the order is the "
            "order the install guard suggests them in.", ""]
     out += [" · ".join(f"[{c['name']}](#rec-{c['id']})" for c in cat["categories"]), ""]
     for c in cat["categories"]:
@@ -282,8 +303,11 @@ def write_recommended():
                 f"**Replaces:** {', '.join(c['replaces'])}", "",
                 "| | License | Class | Notes |", "|---|---|---|---|"]
         for i, a in enumerate(c["alternatives"]):
-            star = " ⭐" if i == 0 else ""
-            out.append(f"| [{a['name']}]({a['url']}){star} | {a['license']} | {a['class']} | "
+            # ⭐ = recommended pick: entries with "pick": true, else the first entry
+            # any explicit "pick" (true or false) in a category switches off the default
+            picks = any("pick" in x for x in c["alternatives"])
+            star = " ⭐" if (a.get("pick") if picks else i == 0) else ""
+            out.append(f"| [{a['name']}]({a['url']}){star} | {license_cell(a)} | {a['class']} | "
                        f"{a.get('note', '')} |")
         out.append("")
     out.append(REC_END)

@@ -27,6 +27,20 @@ Re-download the file after `git pull` (or a release) to update it.
 
 ## Upstream
 
-Portmaster accepts filter-list contributions. Endpoints that TrackerDB
-corroborates but Portmaster's lists miss are good candidates to report to
-<https://github.com/safing/portmaster>.
+Portmaster's filter lists live in
+<https://github.com/safing/intel-data> (`lists/`, CC BY-SA 4.0).
+`python3 tools/upstream.py` compares TrackerDB with every tracker-category
+source in its `lists/sources.yml` and drafts a report for what's missing
+(`dist/upstream/report.md`).
+
+## Dashboard
+
+`tools/dashboard.py --portmaster` reads Portmaster's connection database
+through its local API and shows which applications tried to reach trackers.
+
+1. Portmaster > **Settings** > **Developer** > **API Keys**: add
+   `<some-random-key>?read=user&write=user`.
+2. `PORTMASTER_API_KEY=<some-random-key> python3 tools/dashboard.py --portmaster`
+
+Add `--portmaster-history` if Portmaster's network history is enabled, to
+include past connections as well as current ones.

@@ -14,8 +14,10 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 ## Contents
 
 - [Web browser](#browser)
+- [Browser add-ons](#browser_addons)
 - [Search engine](#search)
 - [Email](#email)
+- [Email aliases](#email_aliases)
 - [Messaging](#messaging)
 - [Video calls](#video_calls)
 - [Social networks](#social)
@@ -28,12 +30,14 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 - [Two-factor authentication](#2fa)
 - [VPN & DNS](#vpn_dns)
 - [Firewall / network monitor](#firewall)
-- [Operating system](#os)
+- [GNU/Linux distributions](#os)
+- [Android](#mobile_os)
 - [App store (Android)](#appstore)
 - [Keyboard](#keyboard)
 - [Writing assistant](#writing)
 - [Media players & servers](#media)
 - [Music](#music)
+- [Books & reading](#books)
 - [Photos](#photos)
 - [AI assistants](#ai)
 - [Code editor & hosting](#code)
@@ -65,7 +69,24 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) | BSD-3-Clause | permissive | if you need Chromium |
 | [Helium](https://helium.computer) | GPL-3.0-only | copyleft | Chromium-based (ungoogled-chromium), keeps Manifest V2: full uBlock Origin built in (with CNAME uncloaking) |
 | [IronFox](https://gitlab.com/ironfox-oss/IronFox) | MPL-2.0 | weak copyleft | hardened Firefox for Android |
-| [Cromite](https://github.com/uazo/cromite) | GPL-3.0-only | copyleft | hardened Chromium for Android |
+| [Cromite](https://github.com/uazo/cromite) | GPL-3.0-only | copyleft | hardened Chromium (Bromite successor) for Android, Windows and GNU/Linux |
+
+<a id="browser_addons"></a>
+## Browser add-ons
+
+**Replaces:** data-harvesting "free" extensions (coupon finders, free VPNs, PDF helpers)
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [uBlock Origin](https://ublockorigin.com) | GPL-3.0-only | copyleft | blocks ads, trackers and malware; the base layer |
+| [Privacy Badger](https://privacybadger.org) | GPL-3.0-only | copyleft | EFF; learns which third parties follow you across sites and blocks them, sends Global Privacy Control |
+| [AdNauseam](https://adnauseam.io) | GPL-3.0-only | copyleft | uBlock Origin-based: blocks ads and quietly "clicks" them to fill your ad profile with noise. Replaces uBlock Origin (never run both); needs Manifest V2 on Chromium (e.g. Helium). See integrations/README.md for what the clicks really do |
+| [Consent-O-Matic](https://github.com/cavi-au/Consent-O-Matic) | MIT | permissive | answers cookie banners with "reject all" |
+| [I Still Don't Care About Cookies](https://github.com/OhMyGuus/I-Still-Dont-Care-About-Cookies) | GPL-3.0-only | copyleft | hides cookie banners; community fork of "I don't care about cookies", whose original was bought by Avast in 2022. It may accept cookies to make a banner go away, so prefer Consent-O-Matic |
+| [SponsorBlock](https://sponsor.ajay.app) | GPL-3.0-only | copyleft | skips sponsor segments in YouTube videos (crowd-sourced); also works in FreeTube and Tubular |
+| [Don't Track Me Google](https://github.com/Rob--W/dont-track-me-google) | MIT | permissive | removes Google's click-tracking redirects from search results |
+| [Consumer Rights Wiki](https://github.com/FULU-Foundation/CRW-Extension) | MIT | permissive | FULU Foundation; warns when a site, product or service has an article on consumerrights.wiki |
+| [Snowflake (run a proxy)](https://addons.mozilla.org/firefox/addon/torproject-snowflake/) | BSD-2-Clause | permissive | Tor Project extension: turns your browser into a proxy that helps people in censored countries reach Tor. Their traffic exits through Tor, not your IP. Chrome: Web Store ID mafpmfcccpbjnhfhjnllmmalhifmlcie |
 
 <a id="search"></a>
 ## Search engine
@@ -93,6 +114,18 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [mailbox.org](https://mailbox.org) | service | service | full suite, PGP |
 | [Thunderbird](https://www.thunderbird.net) | MPL-2.0 | weak copyleft | desktop + Android client |
 | [FairEmail](https://email.faircode.eu) | GPL-3.0-or-later | copyleft | privacy-focused Android client |
+
+<a id="email_aliases"></a>
+## Email aliases
+
+**Replaces:** giving your real address to every site and shop
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [DuckDuckGo Email Protection](https://duckduckgo.com/email/) | service | service | free @duck.com aliases that forward to your inbox and strip email trackers |
+| [Firefox Relay](https://relay.firefox.com) | MPL-2.0 | weak copyleft | Mozilla's email masks; free tier, built into Firefox |
+| [Proton (SimpleLogin / Proton Pass aliases)](https://simplelogin.io) | AGPL-3.0-only | copyleft | SimpleLogin is Proton's alias service; Proton Pass creates an alias when it saves a login |
+| [addy.io](https://addy.io) | AGPL-3.0-only | copyleft | formerly AnonAddy; open source and self-hostable |
 
 <a id="messaging"></a>
 ## Messaging
@@ -138,7 +171,9 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [Lemmy](https://join-lemmy.org) | AGPL-3.0-only | copyleft | federated link aggregator |
 | [PeerTube](https://joinpeertube.org) | AGPL-3.0-only | copyleft | federated video |
 | [Friendica](https://friendi.ca) | AGPL-3.0-only | copyleft | federated Facebook-style network |
+| [BookWyrm](https://bookwyrm.social) | [Anti-Capitalist Software License v1.4](https://anticapitalist.software/) | source available | federated Goodreads replacement (ActivityPub): track, review and share books. Its license restricts commercial use, so it isn't OSI/FSF free software |
 | [LibRedirect](https://libredirect.github.io) | GPL-3.0-only | copyleft | browser add-on that redirects big platforms to private front-ends |
+| [Facebook Container](https://addons.mozilla.org/firefox/addon/facebook-container/) | MPL-2.0 | weak copyleft | Mozilla's Firefox add-on: keeps Facebook, Instagram and Messenger in their own container so Meta can't follow you to other sites |
 
 <a id="video"></a>
 ## YouTube & video
@@ -151,6 +186,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [NewPipe](https://newpipe.net) | GPL-3.0-or-later | copyleft | Android, no Google account |
 | [Tubular](https://github.com/polymorphicshade/Tubular) | GPL-3.0-or-later | copyleft | NewPipe fork with SponsorBlock |
 | [LibreTube](https://libretube.dev) | GPL-3.0-only | copyleft | Android, plays through Piped proxies so Google never sees your IP |
+| [SmartTube](https://smarttubeapp.github.io) | MIT | permissive | YouTube on Android TV / Google TV without ads, SponsorBlock built in |
 | [Invidious](https://invidious.io) | AGPL-3.0-only | copyleft | web front-end |
 | [Framatube](https://framatube.org) | service | service | PeerTube instance run by the non-profit Framasoft (PeerTube's developers) |
 | [Odysee](https://odysee.com) | service | service | hosted video platform (LBRY protocol); web client MIT-licensed |
@@ -241,9 +277,11 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 |---|---|---|---|
 | [Orbot](https://orbot.app) | BSD-3-Clause | permissive | Android/iOS: routes apps through Tor; use with Always-on VPN + block connections without VPN |
 | [Tor (daemon) / Tor Browser](https://www.torproject.org) | BSD-3-Clause | permissive | desktop equivalent of Orbot |
+| [Snowflake](https://snowflake.torproject.org) | BSD-3-Clause | permissive | Tor bridge that disguises traffic as a video call, to get past censorship; built into Tor Browser and Orbot (choose the Snowflake bridge) |
 | [Mullvad VPN](https://mullvad.net) | GPL-3.0-only | copyleft | no account, cash accepted |
 | [IVPN](https://www.ivpn.net) | GPL-3.0-only | copyleft | no email needed |
 | [Proton VPN](https://protonvpn.com) | GPL-3.0-only | copyleft | free tier without ads |
+| [Windscribe](https://windscribe.com) | GPL-2.0-only | copyleft | VPN with open-source apps (desktop and Android GPL-2.0, iOS GPL-3.0); free tier |
 | [AdGuard Home](https://adguard.com/adguard-home/overview.html) | GPL-3.0-only | copyleft | network-wide DNS filtering |
 | [Pi-hole](https://pi-hole.net) | EUPL-1.2 | copyleft | network-wide DNS filtering |
 | [Quad9](https://quad9.net) | service | service | non-profit, no logs, malware filtering |
@@ -264,15 +302,27 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [NetGuard](https://netguard.me) | GPL-3.0-or-later | copyleft | Android per-app firewall, no root |
 
 <a id="os"></a>
-## Operating system
+## GNU/Linux distributions
 
-**Replaces:** Windows, macOS, stock Android, ChromeOS
+**Replaces:** Windows, macOS, ChromeOS
 
 | | License | Class | Notes |
 |---|---|---|---|
-| [Linux Mint](https://linuxmint.com) | mixed | mixed (distribution) | easiest move from Windows |
-| [Fedora](https://fedoraproject.org) | mixed | mixed (distribution) | current, well-maintained |
+| [Mint](https://linuxmint.com) | mixed | mixed (distribution) | easiest move from Windows (linuxmint.com) |
 | [Debian](https://www.debian.org) | mixed | mixed (distribution) | stable, community-run |
+| [Arch](https://archlinux.org) | mixed | mixed (distribution) | rolling release, minimal: you build the system up yourself |
+| [Parabola](https://www.parabola.nu) | mixed | mixed (distribution) | Arch-based, only free software (FSF-endorsed) |
+| [GNU Guix](https://guix.gnu.org) | mixed | mixed (distribution) | GNU project, declarative and reproducible, only free software (FSF-endorsed) |
+| [Gentoo](https://www.gentoo.org) | mixed | mixed (distribution) | source-based; you choose every feature with USE flags |
+| [NixOS](https://nixos.org) | mixed | mixed (distribution) | declarative, reproducible configuration with atomic rollbacks |
+
+<a id="mobile_os"></a>
+## Android
+
+**Replaces:** stock Android, iOS
+
+| | License | Class | Notes |
+|---|---|---|---|
 | [GrapheneOS](https://grapheneos.org) | MIT | permissive | hardened Android for Pixel phones |
 | [CalyxOS](https://calyxos.org) | Apache-2.0 | permissive | privacy Android with microG |
 | [LineageOS](https://lineageos.org) | Apache-2.0 | permissive | widest device support |
@@ -340,6 +390,21 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [Funkwhale](https://www.funkwhale.audio) | AGPL-3.0-only | copyleft | federated music/podcasts |
 | [Bandcamp](https://bandcamp.com) | proprietary | proprietary | buy DRM-free from artists |
 | [AntennaPod](https://antennapod.org) | GPL-3.0-or-later | copyleft | podcasts on Android |
+
+<a id="books"></a>
+## Books & reading
+
+**Replaces:** Goodreads, Amazon Kindle, Google Play Books
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [BookWyrm](https://bookwyrm.social) | [Anti-Capitalist Software License v1.4](https://anticapitalist.software/) | source available | federated Goodreads replacement (ActivityPub): track, review and share books. Its license restricts commercial use, so it isn't OSI/FSF free software |
+| [Internet Archive](https://archive.org) | service | service | non-profit library: Wayback Machine, Open Library lending, public-domain books, audio and video |
+| [Project Gutenberg](https://www.gutenberg.org) | service | service | 70,000+ public-domain e-books, no DRM |
+| [Standard Ebooks](https://standardebooks.org) | service | service | carefully edited public-domain e-books |
+| [KOReader](https://koreader.rocks) | AGPL-3.0-only | copyleft | e-reader app for e-ink devices and Android |
+| [Foliate](https://johnfactotum.github.io/foliate/) | GPL-3.0-only | copyleft | EPUB reader for GNU/Linux |
+| [Thorium Reader](https://thorium.edrlab.org) | BSD-3-Clause | permissive | EPUB/PDF reader for Windows, macOS, GNU/Linux |
 
 <a id="photos"></a>
 ## Photos
@@ -471,6 +536,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [itch.io](https://itch.io) | proprietary | proprietary | DRM-free indie games |
 | [Heroic Games Launcher](https://heroicgameslauncher.com) | GPL-3.0-only | copyleft | open launcher for GOG/Epic/Amazon libraries |
 | [Lutris](https://lutris.net) | GPL-3.0-or-later | copyleft | GNU/Linux game manager |
+| [Amethyst Mod Manager](https://github.com/ChrisDKN/Amethyst-Mod-Manager) | GPL-3.0-only | copyleft | GNU/Linux-native mod manager (Mod Organizer 2 style): Nexus collections, Wabbajack lists, LOOT sorting |
 
 <a id="remote"></a>
 ## Remote desktop

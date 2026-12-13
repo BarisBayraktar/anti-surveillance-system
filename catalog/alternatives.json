@@ -77,8 +77,89 @@
      "name": "Cromite",
      "url": "https://github.com/uazo/cromite",
      "license": "GPL-3.0-only",
-     "note": "hardened Chromium for Android",
+     "note": "hardened Chromium (Bromite successor) for Android, Windows and GNU/Linux",
      "class": "copyleft"
+    }
+   ]
+  },
+  {
+   "id": "browser_addons",
+   "name": "Browser add-ons",
+   "replaces": [
+    "data-harvesting \"free\" extensions (coupon finders, free VPNs, PDF helpers)"
+   ],
+   "alternatives": [
+    {
+     "name": "uBlock Origin",
+     "url": "https://ublockorigin.com",
+     "license": "GPL-3.0-only",
+     "note": "blocks ads, trackers and malware; the base layer",
+     "pick": true,
+     "class": "copyleft"
+    },
+    {
+     "name": "Privacy Badger",
+     "url": "https://privacybadger.org",
+     "license": "GPL-3.0-only",
+     "note": "EFF; learns which third parties follow you across sites and blocks them, sends Global Privacy Control",
+     "pick": true,
+     "class": "copyleft"
+    },
+    {
+     "name": "AdNauseam",
+     "url": "https://adnauseam.io",
+     "license": "GPL-3.0-only",
+     "pick": true,
+     "note": "uBlock Origin-based: blocks ads and quietly \"clicks\" them to fill your ad profile with noise. Replaces uBlock Origin (never run both); needs Manifest V2 on Chromium (e.g. Helium). See integrations/README.md for what the clicks really do",
+     "class": "copyleft"
+    },
+    {
+     "name": "Consent-O-Matic",
+     "url": "https://github.com/cavi-au/Consent-O-Matic",
+     "license": "MIT",
+     "note": "answers cookie banners with \"reject all\"",
+     "pick": true,
+     "class": "permissive"
+    },
+    {
+     "name": "I Still Don't Care About Cookies",
+     "url": "https://github.com/OhMyGuus/I-Still-Dont-Care-About-Cookies",
+     "license": "GPL-3.0-only",
+     "note": "hides cookie banners; community fork of \"I don't care about cookies\", whose original was bought by Avast in 2022. It may accept cookies to make a banner go away, so prefer Consent-O-Matic",
+     "pick": true,
+     "class": "copyleft"
+    },
+    {
+     "name": "SponsorBlock",
+     "url": "https://sponsor.ajay.app",
+     "license": "GPL-3.0-only",
+     "note": "skips sponsor segments in YouTube videos (crowd-sourced); also works in FreeTube and Tubular",
+     "pick": true,
+     "class": "copyleft"
+    },
+    {
+     "name": "Don't Track Me Google",
+     "url": "https://github.com/Rob--W/dont-track-me-google",
+     "license": "MIT",
+     "note": "removes Google's click-tracking redirects from search results",
+     "pick": true,
+     "class": "permissive"
+    },
+    {
+     "name": "Consumer Rights Wiki",
+     "url": "https://github.com/FULU-Foundation/CRW-Extension",
+     "license": "MIT",
+     "note": "FULU Foundation; warns when a site, product or service has an article on consumerrights.wiki",
+     "pick": true,
+     "class": "permissive"
+    },
+    {
+     "name": "Snowflake (run a proxy)",
+     "url": "https://addons.mozilla.org/firefox/addon/torproject-snowflake/",
+     "license": "BSD-2-Clause",
+     "pick": true,
+     "note": "Tor Project extension: turns your browser into a proxy that helps people in censored countries reach Tor. Their traffic exits through Tor, not your IP. Chrome: Web Store ID mafpmfcccpbjnhfhjnllmmalhifmlcie",
+     "class": "permissive"
     }
    ]
   },
@@ -134,14 +215,16 @@
      "url": "https://proton.me/mail",
      "license": "GPL-3.0-only",
      "note": "E2EE hosted service; clients GPL",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Tuta",
      "url": "https://tuta.com",
      "license": "GPL-3.0-only",
      "note": "E2EE hosted service; clients GPL",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Aster Mail",
@@ -181,6 +264,47 @@
    ]
   },
   {
+   "id": "email_aliases",
+   "name": "Email aliases",
+   "replaces": [
+    "giving your real address to every site and shop"
+   ],
+   "alternatives": [
+    {
+     "name": "DuckDuckGo Email Protection",
+     "url": "https://duckduckgo.com/email/",
+     "license": "service",
+     "pick": true,
+     "note": "free @duck.com aliases that forward to your inbox and strip email trackers",
+     "class": "service"
+    },
+    {
+     "name": "Firefox Relay",
+     "url": "https://relay.firefox.com",
+     "license": "MPL-2.0",
+     "pick": true,
+     "note": "Mozilla's email masks; free tier, built into Firefox",
+     "class": "weak copyleft"
+    },
+    {
+     "name": "Proton (SimpleLogin / Proton Pass aliases)",
+     "url": "https://simplelogin.io",
+     "license": "AGPL-3.0-only",
+     "pick": true,
+     "note": "SimpleLogin is Proton's alias service; Proton Pass creates an alias when it saves a login",
+     "class": "copyleft"
+    },
+    {
+     "name": "addy.io",
+     "url": "https://addy.io",
+     "license": "AGPL-3.0-only",
+     "pick": true,
+     "note": "formerly AnonAddy; open source and self-hostable",
+     "class": "copyleft"
+    }
+   ]
+  },
+  {
    "id": "messaging",
    "name": "Messaging",
    "replaces": [
@@ -197,91 +321,104 @@
      "url": "https://signal.org",
      "license": "AGPL-3.0-only",
      "note": "E2EE by default, minimal metadata",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Molly",
      "url": "https://molly.im",
      "license": "AGPL-3.0-only",
      "note": "hardened Signal fork for Android: encrypted local database, optional no-Google (FOSS) build",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "SimpleX Chat",
      "url": "https://simplex.chat",
      "license": "AGPL-3.0-only",
      "note": "no user identifiers at all",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Session",
      "url": "https://getsession.org",
      "license": "GPL-3.0-only",
      "note": "no phone number, messages routed over an onion network",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     },
     {
      "name": "Element (Matrix)",
      "url": "https://element.io",
      "license": "AGPL-3.0-only",
      "note": "federated, Discord/Slack replacement",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     },
     {
      "name": "Fluxer",
      "url": "https://fluxer.com",
      "license": "AGPL-3.0-only",
      "note": "Discord-style servers, voice and video; self-hostable",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Stoat",
      "url": "https://stoat.chat",
      "license": "AGPL-3.0-only",
      "note": "Discord alternative (formerly Revolt); self-hostable",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     },
     {
      "name": "Briar",
      "url": "https://briarproject.org",
      "license": "GPL-3.0-only",
      "note": "peer-to-peer, works offline over Bluetooth/Wi-Fi",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     },
     {
      "name": "Jami",
      "url": "https://jami.net",
      "license": "GPL-3.0-or-later",
      "note": "GNU package, peer-to-peer (no servers), chat + audio/video calls, no phone number",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Delta Chat",
      "url": "https://delta.chat",
      "license": "GPL-3.0-only",
      "note": "E2EE chat over email or chatmail servers, no phone number",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     },
     {
      "name": "Conversations / Gajim (XMPP)",
      "url": "https://conversations.im",
      "license": "GPL-3.0-only",
      "note": "federated",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Zulip",
      "url": "https://zulip.com",
      "license": "Apache-2.0",
      "note": "team chat, self-hostable",
-     "class": "permissive"
+     "class": "permissive",
+     "pick": true
     },
     {
      "name": "Mattermost",
      "url": "https://mattermost.com",
      "license": "AGPL-3.0-only",
      "note": "Slack replacement, self-hostable",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     }
    ]
   },
@@ -335,42 +472,65 @@
      "url": "https://joinmastodon.org",
      "license": "AGPL-3.0-only",
      "note": "federated microblogging",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Pixelfed",
      "url": "https://pixelfed.org",
      "license": "AGPL-3.0-only",
      "note": "federated photo sharing",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     },
     {
      "name": "Lemmy",
      "url": "https://join-lemmy.org",
      "license": "AGPL-3.0-only",
      "note": "federated link aggregator",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "PeerTube",
      "url": "https://joinpeertube.org",
      "license": "AGPL-3.0-only",
      "note": "federated video",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Friendica",
      "url": "https://friendi.ca",
      "license": "AGPL-3.0-only",
      "note": "federated Facebook-style network",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
+    },
+    {
+     "name": "BookWyrm",
+     "url": "https://bookwyrm.social",
+     "license": "Anti-Capitalist Software License v1.4",
+     "note": "federated Goodreads replacement (ActivityPub): track, review and share books. Its license restricts commercial use, so it isn't OSI/FSF free software",
+     "pick": true,
+     "license_url": "https://anticapitalist.software/",
+     "class": "source available"
     },
     {
      "name": "LibRedirect",
      "url": "https://libredirect.github.io",
      "license": "GPL-3.0-only",
      "note": "browser add-on that redirects big platforms to private front-ends",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
+    },
+    {
+     "name": "Facebook Container",
+     "url": "https://addons.mozilla.org/firefox/addon/facebook-container/",
+     "license": "MPL-2.0",
+     "pick": false,
+     "note": "Mozilla's Firefox add-on: keeps Facebook, Instagram and Messenger in their own container so Meta can't follow you to other sites",
+     "class": "weak copyleft"
     }
    ]
   },
@@ -387,56 +547,72 @@
      "url": "https://freetubeapp.io",
      "license": "AGPL-3.0-only",
      "note": "desktop, local subscriptions",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "NewPipe",
      "url": "https://newpipe.net",
      "license": "GPL-3.0-or-later",
      "note": "Android, no Google account",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Tubular",
      "url": "https://github.com/polymorphicshade/Tubular",
      "license": "GPL-3.0-or-later",
      "note": "NewPipe fork with SponsorBlock",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     },
     {
      "name": "LibreTube",
      "url": "https://libretube.dev",
      "license": "GPL-3.0-only",
      "note": "Android, plays through Piped proxies so Google never sees your IP",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
+    },
+    {
+     "name": "SmartTube",
+     "url": "https://smarttubeapp.github.io",
+     "license": "MIT",
+     "pick": true,
+     "note": "YouTube on Android TV / Google TV without ads, SponsorBlock built in",
+     "class": "permissive"
     },
     {
      "name": "Invidious",
      "url": "https://invidious.io",
      "license": "AGPL-3.0-only",
      "note": "web front-end",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Framatube",
      "url": "https://framatube.org",
      "license": "service",
      "note": "PeerTube instance run by the non-profit Framasoft (PeerTube's developers)",
-     "class": "service"
+     "class": "service",
+     "pick": true
     },
     {
      "name": "Odysee",
      "url": "https://odysee.com",
      "license": "service",
      "note": "hosted video platform (LBRY protocol); web client MIT-licensed",
-     "class": "service"
+     "class": "service",
+     "pick": false
     },
     {
      "name": "yt-dlp",
      "url": "https://github.com/yt-dlp/yt-dlp",
      "license": "Unlicense",
      "note": "download for offline viewing",
-     "class": "permissive"
+     "class": "permissive",
+     "pick": false
     }
    ]
   },
@@ -487,35 +663,40 @@
      "url": "https://nextcloud.com",
      "license": "AGPL-3.0-or-later",
      "note": "self-hosted or a hosted provider",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Syncthing",
      "url": "https://syncthing.net",
      "license": "MPL-2.0",
      "note": "device-to-device, no server",
-     "class": "weak copyleft"
+     "class": "weak copyleft",
+     "pick": false
     },
     {
      "name": "Seafile",
      "url": "https://www.seafile.com",
      "license": "AGPL-3.0-only",
      "note": "fast self-hosted sync",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     },
     {
      "name": "Proton Drive",
      "url": "https://proton.me/drive",
      "license": "GPL-3.0-only",
      "note": "E2EE, open-source clients",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     },
     {
      "name": "Cryptomator",
      "url": "https://cryptomator.org",
      "license": "GPL-3.0-only",
      "note": "encrypt files before any cloud",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     }
    ]
   },
@@ -587,42 +768,48 @@
      "url": "https://joplinapp.org",
      "license": "AGPL-3.0-or-later",
      "note": "E2EE sync, Markdown",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Notesnook",
      "url": "https://notesnook.com",
      "license": "GPL-3.0-only",
      "note": "E2EE sync, Evernote/Notion replacement, self-hostable sync server",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Logseq",
      "url": "https://logseq.com",
      "license": "AGPL-3.0-only",
      "note": "outliner, local files",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     },
     {
      "name": "Trilium Notes",
      "url": "https://github.com/TriliumNext/Notes",
      "license": "AGPL-3.0-only",
      "note": "hierarchical knowledge base",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     },
     {
      "name": "Standard Notes",
      "url": "https://standardnotes.com",
      "license": "AGPL-3.0-only",
      "note": "E2EE",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     },
     {
      "name": "Obsidian",
      "url": "https://obsidian.md",
      "license": "proprietary",
      "note": "closed source, but local-only: notes are plain Markdown files on your disk, no account needed; optional paid Sync is E2EE",
-     "class": "proprietary"
+     "class": "proprietary",
+     "pick": true
     }
    ]
   },
@@ -640,28 +827,32 @@
      "url": "https://keepassxc.org",
      "license": "GPL-3.0-only",
      "note": "offline, desktop",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "KeePassDX",
      "url": "https://www.keepassdx.com",
      "license": "GPL-3.0-or-later",
      "note": "Android, same database format",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Bitwarden",
      "url": "https://bitwarden.com",
      "license": "GPL-3.0-only",
      "note": "synced; clients GPL, server AGPL; self-host with Vaultwarden",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Proton Pass",
      "url": "https://proton.me/pass",
      "license": "GPL-3.0-only",
      "note": "E2EE, aliases",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     }
    ]
   },
@@ -679,28 +870,32 @@
      "url": "https://getaegis.app",
      "license": "GPL-3.0-only",
      "note": "Android, encrypted local vault",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Stratum",
      "url": "https://stratumauth.com",
      "license": "GPL-3.0-only",
      "note": "Android + Wear OS (formerly Authenticator Pro), encrypted backups, imports from other apps",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Ente Auth",
      "url": "https://ente.io/auth",
      "license": "AGPL-3.0-only",
      "note": "cross-platform, E2EE backup",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     },
     {
      "name": "2FAS",
      "url": "https://2fas.com",
      "license": "GPL-3.0-only",
      "note": "iOS + Android",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     }
    ]
   },
@@ -718,13 +913,23 @@
      "url": "https://orbot.app",
      "license": "BSD-3-Clause",
      "note": "Android/iOS: routes apps through Tor; use with Always-on VPN + block connections without VPN",
-     "class": "permissive"
+     "class": "permissive",
+     "pick": true
     },
     {
      "name": "Tor (daemon) / Tor Browser",
      "url": "https://www.torproject.org",
      "license": "BSD-3-Clause",
      "note": "desktop equivalent of Orbot",
+     "class": "permissive",
+     "pick": false
+    },
+    {
+     "name": "Snowflake",
+     "url": "https://snowflake.torproject.org",
+     "license": "BSD-3-Clause",
+     "pick": true,
+     "note": "Tor bridge that disguises traffic as a video call, to get past censorship; built into Tor Browser and Orbot (choose the Snowflake bridge)",
      "class": "permissive"
     },
     {
@@ -732,20 +937,31 @@
      "url": "https://mullvad.net",
      "license": "GPL-3.0-only",
      "note": "no account, cash accepted",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     },
     {
      "name": "IVPN",
      "url": "https://www.ivpn.net",
      "license": "GPL-3.0-only",
      "note": "no email needed",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     },
     {
      "name": "Proton VPN",
      "url": "https://protonvpn.com",
      "license": "GPL-3.0-only",
      "note": "free tier without ads",
+     "class": "copyleft",
+     "pick": false
+    },
+    {
+     "name": "Windscribe",
+     "url": "https://windscribe.com",
+     "license": "GPL-2.0-only",
+     "note": "VPN with open-source apps (desktop and Android GPL-2.0, iOS GPL-3.0); free tier",
+     "pick": false,
      "class": "copyleft"
     },
     {
@@ -753,21 +969,24 @@
      "url": "https://adguard.com/adguard-home/overview.html",
      "license": "GPL-3.0-only",
      "note": "network-wide DNS filtering",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     },
     {
      "name": "Pi-hole",
      "url": "https://pi-hole.net",
      "license": "EUPL-1.2",
      "note": "network-wide DNS filtering",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     },
     {
      "name": "Quad9",
      "url": "https://quad9.net",
      "license": "service",
      "note": "non-profit, no logs, malware filtering",
-     "class": "service"
+     "class": "service",
+     "pick": true
     }
    ]
   },
@@ -783,110 +1002,165 @@
      "url": "https://safing.io",
      "license": "GPL-3.0-only",
      "note": "Windows + GNU/Linux, per-app rules, DNS filtering",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "OpenSnitch",
      "url": "https://github.com/evilsocket/opensnitch",
      "license": "GPL-3.0-only",
      "note": "GNU/Linux, interactive per-app firewall",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     },
     {
      "name": "LuLu",
      "url": "https://objective-see.org/products/lulu.html",
      "license": "GPL-3.0-only",
      "note": "macOS outbound firewall",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     },
     {
      "name": "simplewall",
      "url": "https://github.com/henrypp/simplewall",
      "license": "GPL-3.0-only",
      "note": "Windows Filtering Platform front-end",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     },
     {
      "name": "BlockAds",
      "url": "https://github.com/pass-with-high-score/blockads-android",
      "license": "GPL-3.0-only",
      "note": "Android system-wide ad/tracker blocking via local-VPN DNS, no root",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "RethinkDNS",
      "url": "https://rethinkdns.com",
      "license": "Apache-2.0",
      "note": "Android firewall + DNS, no root",
-     "class": "permissive"
+     "class": "permissive",
+     "pick": false
     },
     {
      "name": "NetGuard",
      "url": "https://netguard.me",
      "license": "GPL-3.0-or-later",
      "note": "Android per-app firewall, no root",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     }
    ]
   },
   {
    "id": "os",
-   "name": "Operating system",
+   "name": "GNU/Linux distributions",
    "replaces": [
     "Windows",
     "macOS",
-    "stock Android",
     "ChromeOS"
    ],
    "alternatives": [
     {
-     "name": "Linux Mint",
+     "name": "Mint",
      "url": "https://linuxmint.com",
      "license": "mixed",
-     "note": "easiest move from Windows",
-     "class": "mixed (distribution)"
-    },
-    {
-     "name": "Fedora",
-     "url": "https://fedoraproject.org",
-     "license": "mixed",
-     "note": "current, well-maintained",
-     "class": "mixed (distribution)"
+     "note": "easiest move from Windows (linuxmint.com)",
+     "class": "mixed (distribution)",
+     "pick": true
     },
     {
      "name": "Debian",
      "url": "https://www.debian.org",
      "license": "mixed",
      "note": "stable, community-run",
+     "class": "mixed (distribution)",
+     "pick": true
+    },
+    {
+     "name": "Arch",
+     "url": "https://archlinux.org",
+     "license": "mixed",
+     "pick": true,
+     "note": "rolling release, minimal: you build the system up yourself",
      "class": "mixed (distribution)"
     },
+    {
+     "name": "Parabola",
+     "url": "https://www.parabola.nu",
+     "license": "mixed",
+     "pick": true,
+     "note": "Arch-based, only free software (FSF-endorsed)",
+     "class": "mixed (distribution)"
+    },
+    {
+     "name": "GNU Guix",
+     "url": "https://guix.gnu.org",
+     "license": "mixed",
+     "note": "GNU project, declarative and reproducible, only free software (FSF-endorsed)",
+     "pick": true,
+     "class": "mixed (distribution)"
+    },
+    {
+     "name": "Gentoo",
+     "url": "https://www.gentoo.org",
+     "license": "mixed",
+     "note": "source-based; you choose every feature with USE flags",
+     "pick": true,
+     "class": "mixed (distribution)"
+    },
+    {
+     "name": "NixOS",
+     "url": "https://nixos.org",
+     "license": "mixed",
+     "note": "declarative, reproducible configuration with atomic rollbacks",
+     "pick": true,
+     "class": "mixed (distribution)"
+    }
+   ]
+  },
+  {
+   "id": "mobile_os",
+   "name": "Android",
+   "replaces": [
+    "stock Android",
+    "iOS"
+   ],
+   "alternatives": [
     {
      "name": "GrapheneOS",
      "url": "https://grapheneos.org",
      "license": "MIT",
      "note": "hardened Android for Pixel phones",
-     "class": "permissive"
+     "class": "permissive",
+     "pick": true
     },
     {
      "name": "CalyxOS",
      "url": "https://calyxos.org",
      "license": "Apache-2.0",
      "note": "privacy Android with microG",
-     "class": "permissive"
+     "class": "permissive",
+     "pick": false
     },
     {
      "name": "LineageOS",
      "url": "https://lineageos.org",
      "license": "Apache-2.0",
      "note": "widest device support",
-     "class": "permissive"
+     "class": "permissive",
+     "pick": true
     },
     {
      "name": "/e/OS",
      "url": "https://e.foundation",
      "license": "mixed",
      "note": "de-Googled Android, phones sold preinstalled",
-     "class": "mixed (distribution)"
+     "class": "mixed (distribution)",
+     "pick": false
     }
    ]
   },
@@ -902,28 +1176,32 @@
      "url": "https://f-droid.org",
      "license": "GPL-3.0-or-later",
      "note": "FOSS-only, built from source",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Obtainium",
      "url": "https://github.com/ImranR98/Obtainium",
      "license": "GPL-3.0-only",
      "note": "install updates straight from developers",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Accrescent",
      "url": "https://accrescent.app",
      "license": "ISC",
      "note": "secure store, used by GrapheneOS",
-     "class": "permissive"
+     "class": "permissive",
+     "pick": false
     },
     {
      "name": "Aurora Store",
      "url": "https://auroraoss.com",
      "license": "GPL-3.0-only",
      "note": "Play Store client without a Google account",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     }
    ]
   },
@@ -997,49 +1275,56 @@
      "url": "https://www.videolan.org",
      "license": "GPL-2.0-or-later",
      "note": "plays everything",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "mpv",
      "url": "https://mpv.io",
      "license": "GPL-2.0-or-later",
      "note": "minimal, scriptable",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Jellyfin",
      "url": "https://jellyfin.org",
      "license": "GPL-2.0-only",
      "note": "Plex replacement, no account",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Kodi",
      "url": "https://kodi.tv",
      "license": "GPL-2.0-or-later",
      "note": "home-theatre front-end",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Syncplay",
      "url": "https://syncplay.pl",
      "license": "Apache-2.0",
      "note": "watch together in sync over mpv/VLC/MPC, replaces Teleparty-style party features",
-     "class": "permissive"
+     "class": "permissive",
+     "pick": true
     },
     {
      "name": "Nuvio",
      "url": "https://nuvio.tv",
      "license": "GPL-3.0-only",
      "note": "media hub for Android, Android TV, webOS/Tizen (desktop in alpha); content comes from add-ons you choose",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Stremio",
      "url": "https://www.stremio.com",
      "license": "mixed",
      "note": "core MIT, apps GPL, but the bundled streaming server is closed source and sync needs an account; content comes from add-ons you choose",
-     "class": "mixed (distribution)"
+     "class": "mixed (distribution)",
+     "pick": true
     }
    ]
   },
@@ -1058,49 +1343,124 @@
      "url": "https://www.navidrome.org",
      "license": "GPL-3.0-only",
      "note": "self-hosted music streaming",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Strawberry",
      "url": "https://www.strawberrymusicplayer.org",
      "license": "GPL-3.0-or-later",
      "note": "desktop library player",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     },
     {
      "name": "Elisa",
      "url": "https://apps.kde.org/elisa/",
      "license": "LGPL-3.0-or-later",
      "note": "KDE music player, simple local library",
-     "class": "weak copyleft"
+     "class": "weak copyleft",
+     "pick": true
     },
     {
      "name": "fooyin",
      "url": "https://fooyin.org",
      "license": "GPL-3.0-only",
      "note": "customisable desktop music player (foobar2000-style)",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Funkwhale",
      "url": "https://www.funkwhale.audio",
      "license": "AGPL-3.0-only",
      "note": "federated music/podcasts",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     },
     {
      "name": "Bandcamp",
      "url": "https://bandcamp.com",
      "license": "proprietary",
      "note": "buy DRM-free from artists",
-     "class": "proprietary"
+     "class": "proprietary",
+     "pick": false
     },
     {
      "name": "AntennaPod",
      "url": "https://antennapod.org",
      "license": "GPL-3.0-or-later",
      "note": "podcasts on Android",
+     "class": "copyleft",
+     "pick": true
+    }
+   ]
+  },
+  {
+   "id": "books",
+   "name": "Books & reading",
+   "replaces": [
+    "Goodreads",
+    "Amazon Kindle",
+    "Google Play Books"
+   ],
+   "alternatives": [
+    {
+     "name": "BookWyrm",
+     "url": "https://bookwyrm.social",
+     "license": "Anti-Capitalist Software License v1.4",
+     "note": "federated Goodreads replacement (ActivityPub): track, review and share books. Its license restricts commercial use, so it isn't OSI/FSF free software",
+     "pick": true,
+     "class": "source available",
+     "license_url": "https://anticapitalist.software/"
+    },
+    {
+     "name": "Internet Archive",
+     "url": "https://archive.org",
+     "license": "service",
+     "note": "non-profit library: Wayback Machine, Open Library lending, public-domain books, audio and video",
+     "pick": true,
+     "class": "service"
+    },
+    {
+     "name": "Project Gutenberg",
+     "url": "https://www.gutenberg.org",
+     "license": "service",
+     "note": "70,000+ public-domain e-books, no DRM",
+     "pick": true,
+     "class": "service"
+    },
+    {
+     "name": "Standard Ebooks",
+     "url": "https://standardebooks.org",
+     "license": "service",
+     "note": "carefully edited public-domain e-books",
+     "pick": true,
+     "class": "service"
+    },
+    {
+     "name": "KOReader",
+     "url": "https://koreader.rocks",
+     "license": "AGPL-3.0-only",
+     "note": "e-reader app for e-ink devices and Android",
+     "pick": true,
      "class": "copyleft"
+    },
+    {
+     "name": "Foliate",
+     "url": "https://johnfactotum.github.io/foliate/",
+     "license": "GPL-3.0-only",
+     "note": "EPUB reader for GNU/Linux",
+     "pick": true,
+     "class": "copyleft"
+    },
+    {
+     "name": "Thorium Reader",
+     "url": "https://thorium.edrlab.org",
+     "license": "BSD-3-Clause",
+     "note": "EPUB/PDF reader for Windows, macOS, GNU/Linux",
+     "pick": false,
+     "class": "permissive"
     }
    ]
   },
@@ -1158,28 +1518,32 @@
      "url": "https://ollama.com",
      "license": "MIT",
      "note": "run open-weight models locally",
-     "class": "permissive"
+     "class": "permissive",
+     "pick": false
     },
     {
      "name": "llama.cpp",
      "url": "https://github.com/ggml-org/llama.cpp",
      "license": "MIT",
      "note": "local inference engine",
-     "class": "permissive"
+     "class": "permissive",
+     "pick": false
     },
     {
      "name": "Jan",
      "url": "https://jan.ai",
      "license": "Apache-2.0",
      "note": "offline desktop chat app",
-     "class": "permissive"
+     "class": "permissive",
+     "pick": false
     },
     {
      "name": "Open WebUI",
      "url": "https://openwebui.com",
      "license": "source-available",
      "note": "self-hosted chat front-end; BSD-3 with a branding clause since 2025, so not OSI-approved",
-     "class": "source available"
+     "class": "source available",
+     "pick": false
     }
    ]
   },
@@ -1196,63 +1560,72 @@
      "url": "https://zed.dev",
      "license": "GPL-3.0-or-later",
      "note": "fast native editor; turn off telemetry and AI features in settings",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Kate",
      "url": "https://kate-editor.org",
      "license": "LGPL-2.0-or-later",
      "note": "KDE editor",
-     "class": "weak copyleft"
+     "class": "weak copyleft",
+     "pick": true
     },
     {
      "name": "GNU Emacs",
      "url": "https://www.gnu.org/software/emacs/",
      "license": "GPL-3.0-or-later",
      "note": "extensible editor, GNU project",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "VSCodium",
      "url": "https://vscodium.com",
      "license": "MIT",
      "note": "VS Code without Microsoft telemetry",
-     "class": "permissive"
+     "class": "permissive",
+     "pick": false
     },
     {
      "name": "Neovim",
      "url": "https://neovim.io",
      "license": "Apache-2.0",
      "note": "terminal editor",
-     "class": "permissive"
+     "class": "permissive",
+     "pick": false
     },
     {
      "name": "Forgejo",
      "url": "https://forgejo.org",
      "license": "GPL-3.0-or-later",
      "note": "self-hosted Git forge",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Codeberg",
      "url": "https://codeberg.org",
      "license": "service",
      "note": "non-profit Forgejo hosting",
-     "class": "service"
+     "class": "service",
+     "pick": true
     },
     {
      "name": "CodeFloe",
      "url": "https://codefloe.com",
      "license": "service",
      "note": "community Forgejo hosting",
-     "class": "service"
+     "class": "service",
+     "pick": true
     },
     {
      "name": "GitLab CE",
      "url": "https://about.gitlab.com/install/?version=ce",
      "license": "MIT",
      "note": "self-hosted Community Edition (not gitlab.com)",
-     "class": "permissive"
+     "class": "permissive",
+     "pick": false
     }
    ]
   },
@@ -1545,27 +1918,39 @@
      "url": "https://www.gog.com",
      "license": "proprietary",
      "note": "DRM-free purchases",
-     "class": "proprietary"
+     "class": "proprietary",
+     "pick": true
     },
     {
      "name": "itch.io",
      "url": "https://itch.io",
      "license": "proprietary",
      "note": "DRM-free indie games",
-     "class": "proprietary"
+     "class": "proprietary",
+     "pick": true
     },
     {
      "name": "Heroic Games Launcher",
      "url": "https://heroicgameslauncher.com",
      "license": "GPL-3.0-only",
      "note": "open launcher for GOG/Epic/Amazon libraries",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Lutris",
      "url": "https://lutris.net",
      "license": "GPL-3.0-or-later",
      "note": "GNU/Linux game manager",
+     "class": "copyleft",
+     "pick": true
+    },
+    {
+     "name": "Amethyst Mod Manager",
+     "url": "https://github.com/ChrisDKN/Amethyst-Mod-Manager",
+     "license": "GPL-3.0-only",
+     "note": "GNU/Linux-native mod manager (Mod Organizer 2 style): Nexus collections, Wabbajack lists, LOOT sorting",
+     "pick": true,
      "class": "copyleft"
     }
    ]
@@ -1584,7 +1969,8 @@
      "url": "https://rustdesk.com",
      "license": "AGPL-3.0-only",
      "note": "self-hostable relay",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     }
    ]
   },
@@ -1601,28 +1987,32 @@
      "url": "https://freshrss.org",
      "license": "AGPL-3.0-only",
      "note": "self-hosted reader",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Miniflux",
      "url": "https://miniflux.app",
      "license": "Apache-2.0",
      "note": "minimal self-hosted reader",
-     "class": "permissive"
+     "class": "permissive",
+     "pick": false
     },
     {
      "name": "Feeder",
      "url": "https://github.com/spacecowboy/Feeder",
      "license": "GPL-3.0-or-later",
      "note": "Android RSS",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     },
     {
      "name": "NetNewsWire",
      "url": "https://netnewswire.com",
      "license": "MIT",
      "note": "macOS/iOS RSS",
-     "class": "permissive"
+     "class": "permissive",
+     "pick": false
     }
    ]
   },
@@ -1640,28 +2030,32 @@
      "url": "https://plausible.io",
      "license": "AGPL-3.0-only",
      "note": "cookieless",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     },
     {
      "name": "Umami",
      "url": "https://umami.is",
      "license": "MIT",
      "note": "cookieless, self-hosted",
-     "class": "permissive"
+     "class": "permissive",
+     "pick": false
     },
     {
      "name": "GoatCounter",
      "url": "https://www.goatcounter.com",
      "license": "EUPL-1.2",
      "note": "tiny, cookieless",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     },
     {
      "name": "Matomo",
      "url": "https://matomo.org",
      "license": "GPL-3.0-or-later",
      "note": "full GA replacement",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     }
    ]
   },
@@ -1712,6 +2106,14 @@
     "ads",
     "tracking",
     "telemetry"
+   ],
+   "linux_ids": [
+    "google-chrome",
+    "google-chrome-stable",
+    "google-chrome-beta",
+    "google-chrome-unstable",
+    "com.google.Chrome",
+    "google-earth-pro-stable"
    ]
   },
   {
@@ -1801,6 +2203,19 @@
     "proprietary",
     "ads",
     "telemetry"
+   ],
+   "linux_ids": [
+    "microsoft-edge-stable",
+    "microsoft-edge-beta",
+    "microsoft-edge-dev",
+    "com.microsoft.Edge",
+    "code",
+    "com.visualstudio.code",
+    "visual-studio-code-bin",
+    "skypeforlinux",
+    "com.skype.Client",
+    "teams",
+    "intune-portal"
    ]
   },
   {
@@ -1834,6 +2249,10 @@
    "flags": [
     "proprietary",
     "telemetry"
+   ],
+   "linux_ids": [
+    "zoom",
+    "us.zoom.Zoom"
    ]
   },
   {
@@ -1854,6 +2273,12 @@
     "Fluxer",
     "Stoat",
     "Element (Matrix)"
+   ],
+   "linux_ids": [
+    "discord",
+    "discord-ptb",
+    "discord-canary",
+    "com.discordapp.Discord"
    ]
   },
   {
@@ -1869,6 +2294,10 @@
     "proprietary",
     "account",
     "telemetry"
+   ],
+   "linux_ids": [
+    "slack-desktop",
+    "com.slack.Slack"
    ]
   },
   {
@@ -1906,6 +2335,12 @@
     "ads",
     "account",
     "telemetry"
+   ],
+   "linux_ids": [
+    "spotify-client",
+    "spotify",
+    "spotify-launcher",
+    "com.spotify.Client"
    ]
   },
   {
@@ -1921,6 +2356,11 @@
     "proprietary",
     "account",
     "telemetry"
+   ],
+   "linux_ids": [
+    "dropbox",
+    "nautilus-dropbox",
+    "com.dropbox.Client"
    ]
   },
   {
@@ -1939,6 +2379,12 @@
     "account",
     "telemetry",
     "kernel"
+   ],
+   "linux_ids": [
+    "com.qq.QQ",
+    "com.tencent.WeChat",
+    "linuxqq",
+    "wechat"
    ]
   },
   {
@@ -2040,6 +2486,12 @@
     "proprietary",
     "ads",
     "telemetry"
+   ],
+   "linux_ids": [
+    "opera-stable",
+    "opera",
+    "opera-beta",
+    "com.opera.Opera"
    ]
   },
   {
@@ -2056,6 +2508,10 @@
     "ads",
     "tracking",
     "telemetry"
+   ],
+   "linux_ids": [
+    "yandex-browser-stable",
+    "yandex-browser-beta"
    ]
   },
   {
@@ -2102,6 +2558,10 @@
    "flags": [
     "proprietary",
     "telemetry"
+   ],
+   "linux_ids": [
+    "teamviewer",
+    "com.teamviewer.TeamViewer"
    ]
   },
   {
@@ -2116,6 +2576,10 @@
    "flags": [
     "proprietary",
     "telemetry"
+   ],
+   "linux_ids": [
+    "anydesk",
+    "com.anydesk.Anydesk"
    ]
   },
   {
@@ -2162,6 +2626,11 @@
     "ads",
     "account",
     "telemetry"
+   ],
+   "linux_ids": [
+    "plexmediaserver",
+    "tv.plex.PlexDesktop",
+    "plex-media-server"
    ]
   },
   {

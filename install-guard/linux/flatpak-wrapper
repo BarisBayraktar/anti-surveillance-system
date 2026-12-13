@@ -1,0 +1,22 @@
+#!/bin/sh
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Installed as /usr/local/bin/flatpak (ahead of /usr/bin in PATH).
+# For `flatpak install ...` it asks the install guard first, then always hands
+# over to the real flatpak. Graphical stores (GNOME Software, Discover) call
+# Flatpak's library directly and are NOT covered by this wrapper.
+REAL=/usr/bin/flatpak
+if [ "$1" = "install" ]; then
+  refs=""
+  for a in "$@"; do
+    case "$a" in
+      install|-*|*.flatpakref|*.flatpakrepo|flathub|fedora) ;;   # options, files, common remotes
+      *) refs="$refs $a" ;;
+    esac
+  done
+  # shellcheck disable=SC2086
+  if [ -n "$refs" ] && ! /usr/local/bin/ass-install-guard --check $refs; then
+    echo "Install cancelled." >&2
+    exit 1
+  fi
+fi
+exec "$REAL" "$@"

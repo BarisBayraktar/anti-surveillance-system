@@ -12,6 +12,21 @@ from their official stores.
 | [uBlock Origin Lite](https://github.com/uBlockOrigin/uBOL-home) | [Chrome Web Store](https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh) | [GitHub](https://github.com/uBlockOrigin/uBOL-home) |
 | [Chameleon](https://github.com/sereneblue/chameleon) | [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/chameleon-ext/) | [GitHub](https://github.com/sereneblue/chameleon) |
 | [AdNauseam](https://adnauseam.io) | [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/adnauseam/) | [GitHub](https://github.com/dhowe/AdNauseam) |
+| [Facebook Container](https://addons.mozilla.org/firefox/addon/facebook-container/) | [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/facebook-container/) | [GitHub](https://github.com/mozilla/contain-facebook) |
+| [Consent-O-Matic](https://github.com/cavi-au/Consent-O-Matic) | [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/consent-o-matic/) · [Chrome Web Store](https://chromewebstore.google.com/detail/mdjildafknihdffpkfmmpnpoiajfjnjd) | [GitHub](https://github.com/cavi-au/Consent-O-Matic) |
+
+### Optional add-ons (not installed by the policies)
+
+Each extra extension makes your browser a little more unique, and several of
+these overlap with what the profiles already install. Add the ones you need.
+
+| Add-on | Firefox | Chromium | What it adds |
+|---|---|---|---|
+| [Privacy Badger](https://privacybadger.org) (EFF, GPL-3.0) | [Add-ons](https://addons.mozilla.org/firefox/addon/privacy-badger17/) | [Web Store](https://chromewebstore.google.com/detail/pkehgijcmpdhfbdbbnkijodmdjhbjlgp) | learns trackers by behaviour, catching ones no list has yet; fine alongside uBlock Origin |
+| [SponsorBlock](https://sponsor.ajay.app) (GPL-3.0) | [Add-ons](https://addons.mozilla.org/firefox/addon/sponsorblock/) | [Web Store](https://chromewebstore.google.com/detail/mnjggcdmjocbbbhaepdhchncahnbgone) | skips sponsor segments in YouTube videos |
+| [I Still Don't Care About Cookies](https://github.com/OhMyGuus/I-Still-Dont-Care-About-Cookies) (GPL-3.0) | [Add-ons](https://addons.mozilla.org/firefox/addon/istilldontcareaboutcookies/) | [Web Store](https://chromewebstore.google.com/detail/edibdbjcniadpccecjdfdjjppcpchdlm) | hides cookie banners Consent-O-Matic can't answer. It may *accept* cookies to close a banner, so keep Consent-O-Matic as the first line. Use this fork: the original "I don't care about cookies" was bought by Avast in 2022 and hasn't been updated since 2023 |
+| [Don't Track Me Google](https://github.com/Rob--W/dont-track-me-google) (MIT) | [Add-ons](https://addons.mozilla.org/firefox/addon/dont-track-me-google1/) | [Web Store](https://chromewebstore.google.com/detail/gdbofhhdmcladcmmfjolgndfkpobecpg) | rewrites Google result links to point straight at the site. This project's extension already unwraps `google.com/url` redirects; this also fixes the link before you click |
+| [Consumer Rights Wiki](https://github.com/FULU-Foundation/CRW-Extension) (FULU Foundation, MIT) | [Add-ons](https://addons.mozilla.org/firefox/addon/consumer-rights-wiki/) | [Web Store](https://chromewebstore.google.com/detail/consumer-rights-wiki/bppajinomefndbbmopljhbdfefnefdha) | warns when a site, product or service has an article on [consumerrights.wiki](https://consumerrights.wiki) |
 
 ## Firefox and Firefox-based browsers
 
@@ -55,6 +70,8 @@ All three profiles also:
 - turn on [Enhanced Tracking Protection](https://support.mozilla.org/kb/enhanced-tracking-protection-firefox-desktop) (trackers, cryptominers, fingerprinters, email trackers)
 - set encrypted DNS ([AdGuard DNS](https://adguard-dns.io) over HTTPS)
 - stop **[WebRTC](https://webrtc.org) IP leaks**: only the default route or proxied address is exposed, never local IPs (`media.peerconnection.ice.*`)
+- install **[Facebook Container](https://github.com/mozilla/contain-facebook)**, which isolates Facebook, Instagram and Messenger in their own container so Meta can't follow you across other sites
+- handle **cookie banners**: install [Consent-O-Matic](https://github.com/cavi-au/Consent-O-Matic) (MIT, Aarhus University), which answers consent pop-ups with "reject all". The uBlock Origin profiles also turn on uBO's and EasyList's *Cookie Notices* lists to hide the banners that remain, and subscribe uBO to this project's TrackerDB list
 
 Check the result at `about:policies`.
 
@@ -107,8 +124,10 @@ extension does **not** click ads. It blocks them.
 **[uBlock Origin Lite](https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh)**
 (the Manifest V3 version of uBO). It also turns off metrics, Privacy Sandbox ad
 topics and measurement, sign-in and sync, the password manager and autofill.
-It sets encrypted DNS and HTTPS-Only, and stops WebRTC IP leaks
-(`WebRtcIPHandling: disable_non_proxied_udp`). Every key is documented in the
+It sets encrypted DNS and HTTPS-Only, stops WebRTC IP leaks
+(`WebRtcIPHandling: disable_non_proxied_udp`), blocks third-party cookies, and
+force-installs [Consent-O-Matic](https://chromewebstore.google.com/detail/mdjildafknihdffpkfmmpnpoiajfjnjd)
+to reject cookie banners. Every key is documented in the
 [Chrome policy list](https://chromeenterprise.google/policies/).
 
 | Browser | GNU/Linux | Windows registry | macOS preferences domain |

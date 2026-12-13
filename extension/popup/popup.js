@@ -5,6 +5,7 @@ const isFirefox = typeof globalThis.browser !== "undefined" && !!api.dns;
 const RULESETS = {
   trackers: "Ads, trackers, pixels, brokers, fingerprinting",
   privacy: "Strip tracking params, block ping, drop X-Client-Data",
+  cookies: "Cookie blocker: strip third-party cookies (logins in frames still work)",
   anticheat: "Anti-cheat vendors (breaks those games online)",
   drm: "DRM / streaming services (breaks streaming)",
 };

@@ -87,7 +87,9 @@
     },
     "Extensions": {
       "Install": [
-        "https://addons.mozilla.org/firefox/downloads/latest/adnauseam/latest.xpi"
+        "https://addons.mozilla.org/firefox/downloads/latest/adnauseam/latest.xpi",
+        "https://addons.mozilla.org/firefox/downloads/latest/consent-o-matic/latest.xpi",
+        "https://addons.mozilla.org/firefox/downloads/latest/facebook-container/latest.xpi"
       ],
       "Uninstall": [
         "uBlock0@raymondhill.net"

@@ -4,6 +4,9 @@
   "2": "tracking parameters stripped",
   "3": "Google X-Client-Data removed"
  },
+ "cookies": {
+  "1": "third-party cookies stripped"
+ },
  "anticheat": {
   "1": "anticheat requests"
  },

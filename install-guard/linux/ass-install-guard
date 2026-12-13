@@ -1,0 +1,160 @@
+#!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+"""Install guard for GNU/Linux: warn before installing software from
+surveillance vendors (catalog/alternatives.json, vendors[].linux_ids).
+
+    ass-install-guard --check NAME...   used by the Flatpak wrapper / by hand
+    ass-install-guard --pacman          pacman PreTransaction hook (targets on stdin)
+    ass-install-guard --apt             APT DPkg::Pre-Install-Pkgs (.deb paths on stdin)
+
+Exit 0 = go ahead, 1 = the user declined (the package manager aborts).
+It asks on the terminal (/dev/tty), or with zenity/kdialog when there is no
+terminal. If it can't ask at all (unattended upgrades, CI), it allows the
+install and only logs, so it never breaks automation.
+"""
+import json
+import os
+import shutil
+import subprocess
+import sys
+from datetime import datetime
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+CATALOG_PATHS = [HERE / "alternatives.json",
+                 HERE.parent.parent / "catalog" / "alternatives.json",
+                 Path("/usr/local/lib/ass-install-guard/alternatives.json")]
+LOG = Path(os.environ.get("ASS_GUARD_LOG", "/var/log/ass-install-guard.log"))
+
+
+def load_catalog():
+    for p in CATALOG_PATHS:
+        if p.exists():
+            return json.loads(p.read_text())
+    sys.exit(0)  # no catalog: never block installs
+
+
+def flatpak_id(ref):
+    # app/com.spotify.Client/x86_64/stable  or  com.spotify.Client//stable
+    parts = [p for p in ref.split("/") if p]
+    if parts and parts[0] in ("app", "runtime"):
+        parts = parts[1:]
+    return parts[0] if parts else ref
+
+
+def find(names, cat):
+    hits = []
+    for raw in names:
+        name = flatpak_id(raw.strip())
+        for v in cat["vendors"]:
+            if name in v.get("linux_ids", []):
+                hits.append((name, v))
+                break
+    return hits
+
+
+def message(hits, cat):
+    g = cat["guard"]
+    lines = [g["forceful_message"] if g.get("style") == "forceful" else g["factual_message"], ""]
+    cats = {c["id"]: c for c in cat["categories"]}
+    for name, v in hits:
+        lines.append(f"{name}  ({v['name']})")
+        lines += [f"  ⚠ {g['flags'][f]}" for f in v.get("flags", [])]
+        sug = v.get("suggest", [])
+        for cid in v["categories"]:
+            c = cats[cid]
+            alts = sorted(c["alternatives"],
+                          key=lambda a: sug.index(a["name"]) if a["name"] in sug else len(sug))
+            lines.append(f"  {c['name']}: " + ", ".join(
+                f"{a['name']} ({a['class']})" for a in alts[:3]))
+        lines.append("")
+    lines.append("Full list: catalog/ALTERNATIVES.md")
+    return "\n".join(lines)
+
+
+def ask(text):
+    """True = install anyway, False = cancel, None = could not ask."""
+    try:
+        with open("/dev/tty", "r+") as tty:
+            tty.write("\n" + text + "\n\nInstall anyway? [y/N] ")
+            tty.flush()
+            return tty.readline().strip().lower() in ("y", "yes")
+    except OSError:
+        pass
+    # GUI dialogs only for a normal user session: package managers run as root,
+    # where X/Wayland access usually fails and a failed dialog must not count
+    # as "Cancel".
+    if os.geteuid() == 0 or not (os.environ.get("DISPLAY") or os.environ.get("WAYLAND_DISPLAY")):
+        return None
+    dialogs = []
+    if shutil.which("zenity"):
+        dialogs.append(["zenity", "--question", "--title", "Install warning", "--width", "520",
+                        "--text", text, "--ok-label", "Install anyway", "--cancel-label", "Cancel"])
+    if shutil.which("kdialog"):
+        dialogs.append(["kdialog", "--title", "Install warning", "--warningyesno", text,
+                        "--yes-label", "Install anyway", "--no-label", "Cancel"])
+    for cmd in dialogs:
+        r = subprocess.run(cmd, capture_output=True, text=True)
+        err = r.stderr.lower()
+        if "display" in err or "authorization" in err or r.returncode not in (0, 1):
+            continue  # dialog could not open: try the next one, else "could not ask"
+        return r.returncode == 0
+    return None
+
+
+def log(line):
+    try:
+        with LOG.open("a") as f:
+            f.write(f"{datetime.now().isoformat(timespec='seconds')} {line}\n")
+    except OSError:
+        pass
+
+
+def apt_new_packages(paths):
+    """Package names from .deb paths that are not installed yet (skip upgrades)."""
+    out = []
+    for p in paths:
+        p = p.strip()
+        if not p.endswith(".deb"):
+            continue
+        name = Path(p).name.split("_", 1)[0]
+        try:
+            st = subprocess.run(["dpkg-query", "-W", "-f=${db:Status-Status}", name],
+                                capture_output=True, text=True).stdout
+        except OSError:
+            st = ""
+        if st.strip() != "installed":
+            out.append(name)
+    return out
+
+
+def main():
+    args = sys.argv[1:]
+    if not args:
+        print(__doc__)
+        return 0
+    mode = args[0]
+    if mode == "--check":
+        names = args[1:]
+    elif mode == "--pacman":
+        names = sys.stdin.read().split()
+    elif mode == "--apt":
+        names = apt_new_packages(sys.stdin.read().splitlines())
+    else:
+        print(__doc__, file=sys.stderr)
+        return 2
+    cat = load_catalog()
+    hits = find(names, cat)
+    if not hits:
+        return 0
+    answer = ask(message(hits, cat))
+    who = ", ".join(n for n, _ in hits)
+    if answer is None:
+        log(f"allowed (no way to ask) {who}")
+        return 0
+    log(("allowed " if answer else "blocked ") + who)
+    return 0 if answer else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

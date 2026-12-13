@@ -22,10 +22,14 @@ clicks.
 
 ## Next
 
-- [ ] Portmaster in the dashboard (needs its local query API documented and tested)
-- [ ] Install warning on GNU/Linux (hook for Flatpak / package-manager installs)
-- [ ] Maintainer review pass: set `verified` / `verified_by` on TrackerDB entries
-- [ ] Submit corroborated endpoints that Portmaster's and AdGuard's lists miss upstream
+- [x] Portmaster in the dashboard: netquery API (`127.0.0.1:817`, API key), incl. per-app view
+- [x] Install warning on GNU/Linux: pacman + APT hooks, Flatpak CLI wrapper
+- [x] Review tooling: `tools/review.py` (the review itself is a human pass, see below)
+- [x] Upstream report: `tools/upstream.py` drafts what Portmaster / AdGuard lists miss
+- [x] Cookie blocker: third-party cookie stripping (extension), cookie-banner rejection (Consent-O-Matic + uBO cookie lists)
+- [ ] **Maintainer:** run `tools/review.py --by <handle>` over the 123 entries
+- [ ] **Maintainer:** file the drafts in `dist/upstream/report.md` after reviewing them
+- [ ] Install warning in graphical stores (GNOME Software / Discover plugins) and dnf/zypper
 
 ## Larger pieces: build on existing GPL projects instead of rewriting them
 
@@ -43,5 +47,5 @@ clicks.
 | DNS filtering | yes | yes | yes | yes (Private DNS / local VPN) | yes (DNS profile) |
 | Per-app firewall | yes (WFP) | yes (Network Extension) | yes (nftables/eBPF) | yes, no root (local VPN) | **no** |
 | OS telemetry settings | yes | partly | n/a (distro) | partly (ADB) | **manual only** |
-| Install warning | yes | yes | not yet | no | no |
+| Install warning | yes | yes | yes (pacman, APT, Flatpak CLI) | no | no |
 | Kernel anti-cheat control | yes | n/a | n/a | n/a | n/a |

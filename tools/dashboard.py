@@ -10,6 +10,8 @@ Sources (use any combination):
   --extension FILE   the extension popup's "Export for dashboard" file (repeatable)
   --adguard URL      AdGuard Home; credentials from AGH_USER / AGH_PASS
   --blocky-log PATH  blocky CSV query log file or directory
+  --portmaster [URL] Portmaster (default http://127.0.0.1:817); key from
+                     PORTMASTER_API_KEY. Adds "which app contacted what".
 
 Writes a terminal summary and dist/dashboard.html (override with --out).
 Nothing is sent anywhere: AdGuard Home is queried on the URL you give.
@@ -69,6 +71,42 @@ def from_adguard(url):
             "blocked": s.get("num_blocked_filtering", 0), "domains": top}
 
 
+def from_portmaster(url, history=False):
+    """Blocked connections per domain and app from Portmaster's netquery API.
+
+    Portmaster listens on 127.0.0.1:817. Its query endpoint needs an API key:
+    Settings > Developer > API Keys, add `<key>?read=user&write=user`, then
+    export PORTMASTER_API_KEY=<key>.
+    """
+    key = os.environ.get("PORTMASTER_API_KEY")
+    if not key:
+        raise RuntimeError("set PORTMASTER_API_KEY (Portmaster: Settings > API Keys, "
+                           "`<key>?read=user&write=user`)")
+    body = {
+        "select": ["domain", "profile_name", {"$count": {"field": "*", "as": "count"}}],
+        "query": {"allowed": {"$eq": False}},
+        "groupBy": ["domain", "profile_name"],
+        "orderBy": [{"field": "count", "desc": True}],
+        "pageSize": 5000,
+        "databases": ["main", "history"] if history else ["main"],
+    }
+    req = urllib.request.Request(url.rstrip("/") + "/api/v1/netquery/query",
+                                 data=json.dumps(body).encode(), method="POST",
+                                 headers={"Authorization": f"Bearer {key}",
+                                          "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        rows = json.load(r).get("results") or []
+    domains, apps = Counter(), Counter()
+    for row in rows:
+        n = int(row.get("count") or 0)
+        d = (row.get("domain") or "").rstrip(".").lower()
+        if d:
+            domains[d] += n
+        apps[row.get("profile_name") or "unknown"] += n
+    blocked = sum(apps.values())
+    return {"queries": None, "blocked": blocked, "domains": domains, "apps": apps}
+
+
 QUESTION_RE = re.compile(r"\b[A-Z]{1,6} \(([a-z0-9_.-]+?)\.?\)")
 
 
@@ -101,6 +139,10 @@ def render_terminal(rep):
         print("\nWho was trying to collect data")
         for owner, n in rep["top_owners"][:12]:
             print(f"  {owner:42} {n:>10,}")
+    if rep["top_apps"]:
+        print("\nApplications that tried (Portmaster)")
+        for app, n in rep["top_apps"][:12]:
+            print(f"  {app:42} {n:>10,}")
     if rep["top_domains"]:
         print("\nTop blocked domains (DNS)")
         for d, n, cat in rep["top_domains"][:15]:
@@ -140,6 +182,7 @@ ul{{margin:0;padding-left:18px;color:var(--muted)}}
 <div class="tiles"><div class="tile total"><div class="k">Total blocked</div><div class="v">{total:,}</div></div>{tiles}</div>
 <section><h2>Blocked, by category</h2><table>{rows(rep['by_category'], 2)}</table></section>
 <section><h2>Who was trying to collect data</h2><table>{rows(rep['top_owners'][:20], 2)}</table></section>
+{f'<section><h2>Applications that tried (Portmaster)</h2><table>{rows(rep["top_apps"][:30], 2)}</table></section>' if rep["top_apps"] else ''}
 <section><h2>Top blocked domains (DNS)</h2><table>{rows(rep['top_domains'][:40], 3)}</table></section>
 <section><h2>Sources</h2><ul>{''.join(f'<li>{html.escape(s)}</li>' for s in rep['sources'])}</ul></section>
 </main></body></html>
@@ -153,13 +196,16 @@ def main():
     ap.add_argument("--extension", action="append", default=[])
     ap.add_argument("--adguard")
     ap.add_argument("--blocky-log")
+    ap.add_argument("--portmaster", nargs="?", const="http://127.0.0.1:817")
+    ap.add_argument("--portmaster-history", action="store_true",
+                    help="also read Portmaster's history database (if history is enabled)")
     ap.add_argument("--out", default=str(ROOT / "dist" / "dashboard.html"))
     a = ap.parse_args()
-    if not (a.extension or a.adguard or a.blocky_log):
-        ap.error("give at least one of --extension, --adguard, --blocky-log")
+    if not (a.extension or a.adguard or a.blocky_log or a.portmaster):
+        ap.error("give at least one of --extension, --adguard, --blocky-log, --portmaster")
 
     db = load_db()
-    by_cat, owners, domains = Counter(), Counter(), Counter()
+    by_cat, owners, domains, apps = Counter(), Counter(), Counter(), Counter()
     sources = []
 
     for f in a.extension:
@@ -177,11 +223,18 @@ def main():
             print(f"! AdGuard Home: {e}", file=sys.stderr)
     if a.blocky_log:
         dns.append(("blocky log " + a.blocky_log, from_blocky(a.blocky_log)))
+    if a.portmaster:
+        try:
+            dns.append(("Portmaster " + a.portmaster, from_portmaster(a.portmaster, a.portmaster_history)))
+        except Exception as e:
+            print(f"! Portmaster: {e}", file=sys.stderr)
 
     for name, r in dns:
         listed = sum(r["domains"].values())
-        sources.append(f"{name}: {r['blocked']:,} of {r['queries']:,} queries blocked"
-                       + (" (category split covers top domains only)" if listed < r["blocked"] else ""))
+        total = f" of {r['queries']:,} queries" if r["queries"] is not None else " connections"
+        apps.update(r.get("apps", {}))
+        sources.append(f"{name}: {r['blocked']:,}{total} blocked"
+                       + (" (not every block has a domain listed)" if listed < r["blocked"] else ""))
         for d, n in r["domains"].items():
             cat, owner = classify(d, db)
             by_cat[cat] += n
@@ -189,7 +242,7 @@ def main():
             if owner:
                 owners[owner] += n
         if listed < r["blocked"]:
-            by_cat["DNS, not itemised"] += r["blocked"] - listed
+            by_cat["not itemised (IP-only or beyond the top-domains list)"] += r["blocked"] - listed
 
     cat_of = {d: classify(d, db)[0] for d in domains}
     rep = {
@@ -198,6 +251,7 @@ def main():
         "by_category": by_cat.most_common(),
         "top_owners": owners.most_common(),
         "top_domains": [(d, n, cat_of[d]) for d, n in domains.most_common()],
+        "top_apps": apps.most_common(),
     }
     render_terminal(rep)
     render_html(rep, Path(a.out))
