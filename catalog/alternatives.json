@@ -1313,6 +1313,7 @@
    "name": "Phone utilities",
    "replaces": [
     "ad-filled flashlight, compass and ruler apps",
+    "ad- and tracker-filled weather apps (The Weather Channel, AccuWeather)",
     "Facebook birthday reminders"
    ],
    "alternatives": [
@@ -1331,6 +1332,14 @@
      "pick": true,
      "note": "Android birthday and event reminders, kept on your phone instead of Facebook or Google Calendar",
      "class": "copyleft"
+    },
+    {
+     "name": "Breezy Weather",
+     "url": "https://github.com/breezy-weather/breezy-weather",
+     "license": "LGPL-3.0-only",
+     "pick": false,
+     "note": "Android weather app with many selectable sources (Open-Meteo and others), widgets and alerts; no ads or trackers (F-Droid, IzzyOnDroid)",
+     "class": "weak copyleft"
     }
    ]
   },

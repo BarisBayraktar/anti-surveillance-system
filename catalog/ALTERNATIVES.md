@@ -363,12 +363,13 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 <a id="phone_utils"></a>
 ## Phone utilities
 
-**Replaces:** ad-filled flashlight, compass and ruler apps, Facebook birthday reminders
+**Replaces:** ad-filled flashlight, compass and ruler apps, ad- and tracker-filled weather apps (The Weather Channel, AccuWeather), Facebook birthday reminders
 
 | | License | Class | Notes |
 |---|---|---|---|
 | [Omni](https://github.com/FoedusProgramme/Omni) | GPL-3.0-only | copyleft | Android toolbox: compass with coordinates, spirit level, ruler, adjustable flashlight; no ads or trackers (IzzyOnDroid) |
 | [Birday](https://github.com/m-i-n-a-r/birday) | GPL-3.0-only | copyleft | Android birthday and event reminders, kept on your phone instead of Facebook or Google Calendar |
+| [Breezy Weather](https://github.com/breezy-weather/breezy-weather) | LGPL-3.0-only | weak copyleft | Android weather app with many selectable sources (Open-Meteo and others), widgets and alerts; no ads or trackers (F-Droid, IzzyOnDroid) |
 
 <a id="keyboard"></a>
 ## Keyboard
