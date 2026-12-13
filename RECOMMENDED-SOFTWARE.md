@@ -66,15 +66,17 @@ Read EPUBs with [Foliate](https://johnfactotum.github.io/foliate/) (GNU/Linux),
 [Thorium](https://thorium.edrlab.org), or [KOReader](https://koreader.rocks)
 (e-ink and Android) instead of Kindle.
 
-## Weather without ads or trackers
+## Everyday phone apps without ads or trackers
 
-Popular weather apps (The Weather Channel, AccuWeather) are among the worst
-location sellers on a phone: they ask for precise location all the time and
-pass it to ad networks and data brokers. On Android, use
-[Breezy Weather](https://github.com/breezy-weather/breezy-weather) (LGPL-3.0)
-instead: no ads or trackers, a choice of weather sources (Open-Meteo and
-others), widgets and alerts. Install it from F-Droid or IzzyOnDroid, and
-give it a city instead of GPS access if you don't need live location.
+Small utility apps (weather, flashlight, compass) are among the worst
+location sellers on a phone: free versions ask for precise location and pass
+it to ad networks and data brokers. These Android apps do the same job with
+no ads or trackers.
+
+| | What |
+|---|---|
+| [Breezy Weather](https://github.com/breezy-weather/breezy-weather) | replaces The Weather Channel and AccuWeather: a choice of weather sources (Open-Meteo and others), widgets and alerts. LGPL-3.0, on F-Droid and IzzyOnDroid. Give it a city instead of GPS access if you don't need live location. |
+| [Omni](https://apt.izzysoft.de/fdroid/index/apk/uk.akane.omni) | replaces ad-filled flashlight, compass and ruler apps: compass with coordinates, spirit level, ruler, adjustable flashlight. GPL-3.0, on IzzyOnDroid ([source](https://github.com/FoedusProgramme/Omni)). |
 
 ## Choosing between alternatives
 
