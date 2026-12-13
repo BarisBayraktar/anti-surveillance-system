@@ -56,14 +56,14 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 
 | | License | Class | Notes |
 |---|---|---|---|
-| [Firefox + arkenfox user.js](https://github.com/arkenfox/user.js) | MPL-2.0 | weak copyleft | hardened prefs; or use integrations/firefox policies |
 | [LibreWolf](https://librewolf.net) | MPL-2.0 | weak copyleft | Firefox, hardened out of the box |
-| [GNU IceCat](https://www.gnu.org/software/gnuzilla/) | MPL-2.0 | weak copyleft | GNU's Firefox ESR fork, ships only free software |
 | [Zen Browser](https://zen-browser.app) | MPL-2.0 | weak copyleft | Firefox-based, vertical tabs and workspaces |
+| [Firefox + arkenfox user.js](https://github.com/arkenfox/user.js) | MPL-2.0 | weak copyleft | hardened prefs; or use integrations/firefox policies |
 | [Mullvad Browser](https://mullvad.net/browser) | MPL-2.0 | weak copyleft | Tor Browser's anti-fingerprinting without Tor |
 | [Tor Browser](https://www.torproject.org) | MPL-2.0 | weak copyleft | strongest anonymity |
+| [GNU IceCat](https://www.gnu.org/software/gnuzilla/) | MPL-2.0 | weak copyleft | GNU's Firefox ESR fork, ships only free software |
 | [ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) | BSD-3-Clause | permissive | if you need Chromium |
-| [Helium](https://helium.computer) | GPL-3.0-only | copyleft | Chromium-based (ungoogled-chromium), uBlock Origin built in |
+| [Helium](https://helium.computer) | GPL-3.0-only | copyleft | Chromium-based (ungoogled-chromium), keeps Manifest V2: full uBlock Origin built in (with CNAME uncloaking) |
 | [IronFox](https://gitlab.com/ironfox-oss/IronFox) | MPL-2.0 | weak copyleft | hardened Firefox for Android |
 | [Cromite](https://github.com/uazo/cromite) | GPL-3.0-only | copyleft | hardened Chromium for Android |
 

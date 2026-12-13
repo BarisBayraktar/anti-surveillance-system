@@ -13,17 +13,35 @@ from their official stores.
 | [Chameleon](https://github.com/sereneblue/chameleon) | [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/chameleon-ext/) | [GitHub](https://github.com/sereneblue/chameleon) |
 | [AdNauseam](https://adnauseam.io) | [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/adnauseam/) | [GitHub](https://github.com/dhowe/AdNauseam) |
 
-## Firefox / LibreWolf
+## Firefox and Firefox-based browsers
 
-For [Firefox](https://www.mozilla.org/firefox/) or
-[LibreWolf](https://librewolf.net), pick **one** profile and copy it as
-`policies.json` into:
+These profiles work in [LibreWolf](https://librewolf.net),
+[Zen Browser](https://zen-browser.app), [Firefox](https://www.mozilla.org/firefox/)
+and [GNU IceCat](https://www.gnu.org/software/gnuzilla/): every Firefox-based
+browser that keeps Firefox's policy engine. Pick **one** profile and
+copy it as `policies.json` into:
 
-| OS | Path |
-|---|---|
-| GNU/Linux | `/etc/firefox/policies/policies.json` (LibreWolf: `/usr/lib/librewolf/distribution/`) |
-| Windows | `C:\Program Files\Mozilla Firefox\distribution\policies.json` |
-| macOS | `/Applications/Firefox.app/Contents/Resources/distribution/policies.json` |
+| Browser | GNU/Linux | Windows | macOS |
+|---|---|---|---|
+| LibreWolf | `/usr/lib/librewolf/distribution/policies.json` | `C:\Program Files\LibreWolf\distribution\policies.json` | `/Applications/LibreWolf.app/Contents/Resources/distribution/policies.json` |
+| Zen Browser | `distribution/policies.json` in Zen's install folder | `C:\Program Files\Zen Browser\distribution\policies.json` | `/Applications/Zen.app/Contents/Resources/distribution/policies.json` |
+| Firefox | `/etc/firefox/policies/policies.json` | `C:\Program Files\Mozilla Firefox\distribution\policies.json` | `/Applications/Firefox.app/Contents/Resources/distribution/policies.json` |
+| GNU IceCat | `distribution/policies.json` in IceCat's install folder | same, next to `icecat.exe` | `/Applications/IceCat.app/Contents/Resources/distribution/policies.json` |
+
+- **Zen Browser:** some of Zen's own builds (such as the AppImage) already ship a
+  `distribution/policies.json` with update settings. Merge the `policies`
+  blocks instead of overwriting the file.
+- **GNU IceCat:** IceCat keeps Firefox's policy engine (GNU's `makeicecat`
+  build script doesn't remove it). It also ships LibreJS, which blocks
+  non-free JavaScript and works alongside uBlock Origin.
+- **[Mullvad Browser](https://mullvad.net/browser) and
+  [Tor Browser](https://www.torproject.org):** don't add these policies. Any
+  change to their settings or extensions makes you stand out from other users
+  of the same browser.
+
+The install-folder paths for Zen and IceCat depend on how you installed them
+(package, tarball, Flatpak). Use the folder that contains the browser's
+executable.
 
 | Profile | Installs | Use when |
 |---|---|---|
@@ -74,13 +92,16 @@ Before you choose it:
   doesn't reliably cost Google or Meta money.
 - Where a click *is* billed, the advertiser pays for it. That is often a small
   business, not the ad network.
-- Google removed it from the Chrome Web Store in 2017. On Chromium it is a
-  manual install from [adnauseam.io](https://adnauseam.io).
+- Google removed it from the Chrome Web Store in 2017. On Chromium-based
+  browsers it is a manual install from [adnauseam.io](https://adnauseam.io).
+  It is a Manifest V2 extension, so it needs a browser that still supports MV2,
+  such as **[Helium](https://helium.computer)**. There, turn off Helium's
+  bundled uBlock Origin first, because AdNauseam replaces it.
 
 This project bundles AdNauseam as an **opt-in** profile, and its own
 extension does **not** click ads. It blocks them.
 
-## Chromium / Chrome / Brave / Edge
+## Chromium-based browsers: Helium, Cromite, Chromium, Chrome, Brave, Edge
 
 [`chromium/policies.json`](chromium/policies.json) force-installs
 **[uBlock Origin Lite](https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh)**
@@ -90,15 +111,36 @@ It sets encrypted DNS and HTTPS-Only, and stops WebRTC IP leaks
 (`WebRtcIPHandling: disable_non_proxied_udp`). Every key is documented in the
 [Chrome policy list](https://chromeenterprise.google/policies/).
 
-| OS | How |
-|---|---|
-| GNU/Linux | copy to `/etc/chromium/policies/managed/` (Chrome: `/etc/opt/chrome/policies/managed/`) |
-| Windows | import the keys under `HKLM\SOFTWARE\Policies\Google\Chrome` (or `Chromium`, `BraveSoftware\Brave`) |
-| macOS | convert to a `.mobileconfig` or run `defaults write com.google.Chrome <key> <value>` |
+| Browser | GNU/Linux | Windows registry | macOS preferences domain |
+|---|---|---|---|
+| [Helium](https://helium.computer) | `/etc/chromium/policies/managed/` | `HKLM\SOFTWARE\Policies\Helium` | `net.imput.helium` |
+| [Cromite](https://github.com/uazo/cromite) | `/etc/chromium/policies/managed/` | `HKLM\SOFTWARE\Policies\Chromium` | (no macOS build) |
+| Chromium / [ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) | `/etc/chromium/policies/managed/` | `HKLM\SOFTWARE\Policies\Chromium` | `org.chromium.Chromium` |
+| Chrome | `/etc/opt/chrome/policies/managed/` | `HKLM\SOFTWARE\Policies\Google\Chrome` | `com.google.Chrome` |
+| Brave | `/etc/brave/policies/managed/` | `HKLM\SOFTWARE\Policies\BraveSoftware\Brave` | `com.brave.Browser` |
 
-Chameleon is Firefox-only. On Chromium, use the browser's own
-anti-fingerprinting ([Brave Shields](https://brave.com/shields/): "Strict"),
-or switch to [Firefox](https://www.mozilla.org/firefox/) or
+On GNU/Linux, copy `policies.json` into that folder. On Windows, create the
+keys under the registry path. On macOS, put the keys in a `.mobileconfig` for
+the preferences domain, or use `defaults write <domain> <key> <value>`.
+
+- **Helium** keeps **Manifest V2** support (it carries ungoogled-chromium's
+  MV2 patch), so full extensions still run there. It already bundles the full
+  [uBlock Origin](https://github.com/imputnet/uBlock), Helium's own fork with
+  CNAME uncloaking, not the Lite version. Remove the
+  `ExtensionInstallForcelist` entry (uBlock Origin Lite) so you don't run two
+  blockers. The registry key and macOS domain come from Helium's branding
+  patches; on GNU/Linux Helium keeps Chromium's policy folder.
+  This project's own extension has an MV2 build for Helium:
+  `dist/extension/chromium-mv2/`.
+- **Cromite** is built with Chromium's branding, so it reads Chromium's policy
+  locations. It also applies its own privacy defaults as policies; check the
+  combined result at `chrome://policy`. Cromite has built-in
+  anti-fingerprinting. On Android it doesn't read policy files.
+
+Chameleon is Firefox-only. On Chromium-based browsers, use the browser's own
+anti-fingerprinting (Cromite's built-in protection,
+[Brave Shields](https://brave.com/shields/): "Strict"), or switch to
+[Firefox](https://www.mozilla.org/firefox/) or
 [Mullvad Browser](https://mullvad.net/browser).
 
 ## System-wide tools

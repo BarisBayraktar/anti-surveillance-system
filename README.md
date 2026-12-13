@@ -70,13 +70,26 @@ The popup shows what was blocked on the current tab and running totals since
 install. **Export for dashboard** saves those totals for `tools/dashboard.py`.
 The toolbar badge shows the per-tab count where the browser supports it.
 
-`tools/build.py` writes a package per browser, because the permissions differ:
-`dist/extension/firefox/` (adds `dns` + blocking `webRequest`) and
-`dist/extension/chromium/`. Load one unpacked: Firefox `about:debugging` >
-*Load Temporary Add-on* > `dist/extension/firefox/manifest.json`. Chromium:
-`chrome://extensions` > Developer mode > *Load unpacked* >
-`dist/extension/chromium`. A permanent Firefox install needs AMO signing
-(`web-ext sign`).
+`tools/build.py` writes a package per target, because manifests and
+permissions differ:
+
+| Package | Manifest | For |
+|---|---|---|
+| `dist/extension/firefox/` | V3 (+ `dns`, blocking `webRequest`) | Firefox, LibreWolf, Zen, IceCat |
+| `dist/extension/chromium/` | V3 | Chrome, Edge, Brave, Cromite, Chromium |
+| `dist/extension/chromium-mv2/` | V2 | Helium, ungoogled-chromium and other browsers that keep Manifest V2 |
+| `dist/extension/firefox-mv2/` | V2 (+ `dns`, blocking `webRequest`) | Firefox-based browsers, if you prefer MV2 |
+
+The blocking rules are the same in every package; only the manifest
+differs. The MV2 Chromium build loads `compat.js`, which turns MV2 Chromium's
+callback-style APIs into promises so the same code runs unchanged. CNAME
+uncloaking needs Firefox's `dns` API, so it's Firefox-only in both manifest
+versions. On Helium, its bundled uBlock Origin already uncloaks CNAMEs.
+
+Load one unpacked: Firefox `about:debugging` > *Load Temporary Add-on* > the
+package's `manifest.json`. Chromium-based: `chrome://extensions` > Developer
+mode > *Load unpacked* > the package folder. A permanent Firefox install
+needs AMO signing (`web-ext sign`).
 
 It complements uBlock Origin (cosmetic filtering, community lists). For
 fingerprinting (Firefox's built-in protection by default, **Chameleon**

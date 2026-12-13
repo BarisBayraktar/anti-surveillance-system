@@ -11,13 +11,6 @@
    ],
    "alternatives": [
     {
-     "name": "Firefox + arkenfox user.js",
-     "url": "https://github.com/arkenfox/user.js",
-     "license": "MPL-2.0",
-     "note": "hardened prefs; or use integrations/firefox policies",
-     "class": "weak copyleft"
-    },
-    {
      "name": "LibreWolf",
      "url": "https://librewolf.net",
      "license": "MPL-2.0",
@@ -25,17 +18,17 @@
      "class": "weak copyleft"
     },
     {
-     "name": "GNU IceCat",
-     "url": "https://www.gnu.org/software/gnuzilla/",
-     "license": "MPL-2.0",
-     "note": "GNU's Firefox ESR fork, ships only free software",
-     "class": "weak copyleft"
-    },
-    {
      "name": "Zen Browser",
      "url": "https://zen-browser.app",
      "license": "MPL-2.0",
      "note": "Firefox-based, vertical tabs and workspaces",
+     "class": "weak copyleft"
+    },
+    {
+     "name": "Firefox + arkenfox user.js",
+     "url": "https://github.com/arkenfox/user.js",
+     "license": "MPL-2.0",
+     "note": "hardened prefs; or use integrations/firefox policies",
      "class": "weak copyleft"
     },
     {
@@ -53,6 +46,13 @@
      "class": "weak copyleft"
     },
     {
+     "name": "GNU IceCat",
+     "url": "https://www.gnu.org/software/gnuzilla/",
+     "license": "MPL-2.0",
+     "note": "GNU's Firefox ESR fork, ships only free software",
+     "class": "weak copyleft"
+    },
+    {
      "name": "ungoogled-chromium",
      "url": "https://github.com/ungoogled-software/ungoogled-chromium",
      "license": "BSD-3-Clause",
@@ -63,7 +63,7 @@
      "name": "Helium",
      "url": "https://helium.computer",
      "license": "GPL-3.0-only",
-     "note": "Chromium-based (ungoogled-chromium), uBlock Origin built in",
+     "note": "Chromium-based (ungoogled-chromium), keeps Manifest V2: full uBlock Origin built in (with CNAME uncloaking)",
      "class": "copyleft"
     },
     {

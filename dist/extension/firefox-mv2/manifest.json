@@ -1,0 +1,70 @@
+{
+  "manifest_version": 2,
+  "name": "Anti-Surveillance System",
+  "version": "2.2.0",
+  "description": "Blocks trackers, pixels, link-audit pings, click IDs and bounce redirects; stops WebRTC IP leaks; uncloaks CNAME trackers (Firefox). GPL-3.0-or-later.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "96": "icons/icon96.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "scripts": [
+      "background.js"
+    ],
+    "persistent": false
+  },
+  "permissions": [
+    "declarativeNetRequest",
+    "declarativeNetRequestFeedback",
+    "storage",
+    "alarms",
+    "privacy",
+    "webNavigation",
+    "dns",
+    "webRequest",
+    "webRequestBlocking",
+    "<all_urls>"
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "anti-surveillance-system@codefloe",
+      "strict_min_version": "128.0"
+    }
+  },
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "trackers",
+        "enabled": true,
+        "path": "rules/trackers.json"
+      },
+      {
+        "id": "privacy",
+        "enabled": true,
+        "path": "rules/privacy.json"
+      },
+      {
+        "id": "anticheat",
+        "enabled": false,
+        "path": "rules/anticheat.json"
+      },
+      {
+        "id": "drm",
+        "enabled": false,
+        "path": "rules/drm.json"
+      }
+    ]
+  },
+  "browser_action": {
+    "default_title": "Anti-Surveillance System",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    }
+  }
+}

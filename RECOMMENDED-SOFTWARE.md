@@ -9,7 +9,7 @@ category** with its license. The same data drives the install warning and
 
 | Step | Desktop | Phone |
 |---|---|---|
-| 1. Browser | [Firefox](https://www.mozilla.org/firefox/) + [uBlock Origin](https://ublockorigin.com), or [Mullvad Browser](https://mullvad.net/browser) | [IronFox](https://gitlab.com/ironfox-oss/IronFox) / [Cromite](https://github.com/uazo/cromite) (Android), Safari + content blocker (iOS) |
+| 1. Browser | [LibreWolf](https://librewolf.net) or [Zen Browser](https://zen-browser.app), with [uBlock Origin](https://ublockorigin.com). Also good: [Firefox](https://www.mozilla.org/firefox/), [Mullvad Browser](https://mullvad.net/browser), [GNU IceCat](https://www.gnu.org/software/gnuzilla/). If you need Chromium: [Helium](https://helium.computer), [Cromite](https://github.com/uazo/cromite) | [IronFox](https://gitlab.com/ironfox-oss/IronFox) / [Cromite](https://github.com/uazo/cromite) (Android), Safari + content blocker (iOS) |
 | 2. Block trackers everywhere | [Portmaster](https://safing.io) (Windows, GNU/Linux), [LuLu](https://objective-see.org/products/lulu.html) (macOS) | [BlockAds](https://github.com/pass-with-high-score/blockads-android) or [RethinkDNS](https://rethinkdns.com) (Android), encrypted-DNS profile (iOS) |
 | 3. Cut OS telemetry | [WinUtil](https://github.com/ChrisTitusTech/winutil) or `os/windows/harden.ps1`; `os/macos/harden.sh` | `os/android/harden.sh`; `os/ios/README.md` |
 | 4. Messaging | [Signal](https://signal.org) | Signal / [Molly](https://molly.im) |
@@ -89,14 +89,14 @@ The first entry in each category is the default pick; the order is the order the
 
 | | License | Class | Notes |
 |---|---|---|---|
-| [Firefox + arkenfox user.js](https://github.com/arkenfox/user.js) ⭐ | MPL-2.0 | weak copyleft | hardened prefs; or use integrations/firefox policies |
-| [LibreWolf](https://librewolf.net) | MPL-2.0 | weak copyleft | Firefox, hardened out of the box |
-| [GNU IceCat](https://www.gnu.org/software/gnuzilla/) | MPL-2.0 | weak copyleft | GNU's Firefox ESR fork, ships only free software |
+| [LibreWolf](https://librewolf.net) ⭐ | MPL-2.0 | weak copyleft | Firefox, hardened out of the box |
 | [Zen Browser](https://zen-browser.app) | MPL-2.0 | weak copyleft | Firefox-based, vertical tabs and workspaces |
+| [Firefox + arkenfox user.js](https://github.com/arkenfox/user.js) | MPL-2.0 | weak copyleft | hardened prefs; or use integrations/firefox policies |
 | [Mullvad Browser](https://mullvad.net/browser) | MPL-2.0 | weak copyleft | Tor Browser's anti-fingerprinting without Tor |
 | [Tor Browser](https://www.torproject.org) | MPL-2.0 | weak copyleft | strongest anonymity |
+| [GNU IceCat](https://www.gnu.org/software/gnuzilla/) | MPL-2.0 | weak copyleft | GNU's Firefox ESR fork, ships only free software |
 | [ungoogled-chromium](https://github.com/ungoogled-software/ungoogled-chromium) | BSD-3-Clause | permissive | if you need Chromium |
-| [Helium](https://helium.computer) | GPL-3.0-only | copyleft | Chromium-based (ungoogled-chromium), uBlock Origin built in |
+| [Helium](https://helium.computer) | GPL-3.0-only | copyleft | Chromium-based (ungoogled-chromium), keeps Manifest V2: full uBlock Origin built in (with CNAME uncloaking) |
 | [IronFox](https://gitlab.com/ironfox-oss/IronFox) | MPL-2.0 | weak copyleft | hardened Firefox for Android |
 | [Cromite](https://github.com/uazo/cromite) | GPL-3.0-only | copyleft | hardened Chromium for Android |
 

@@ -166,23 +166,45 @@ COMMON_PERMS = ["declarativeNetRequest", "declarativeNetRequestFeedback", "stora
                 "alarms", "privacy", "webNavigation"]
 
 
+FIREFOX_EXTRA = ["dns", "webRequest", "webRequestBlocking"]  # CNAME uncloaking
+
+
+def to_mv2(m):
+    """Manifest V3 -> V2: browser_action, host permissions in permissions."""
+    m["manifest_version"] = 2
+    m["browser_action"] = m.pop("action")
+    m["permissions"] = m["permissions"] + m.pop("host_permissions", [])
+    return m
+
+
 def package_extension(base):
-    """dist/extension/{chromium,firefox}: same code, browser-specific manifest."""
+    """dist/extension/<target>: same code, target-specific manifest.
+
+    chromium      MV3, service worker            Chrome, Edge, Brave, Cromite ...
+    firefox       MV3, event page + dns API      Firefox, LibreWolf, Zen, IceCat
+    chromium-mv2  MV2, event page + compat.js    Helium, ungoogled-chromium (MV2 kept)
+    firefox-mv2   MV2, event page + dns API      Firefox-based browsers, MV2 install
+    """
     src = ROOT / "extension"
-    for browser in ("chromium", "firefox"):
-        out = ROOT / "dist" / "extension" / browser
+    for target in ("chromium", "firefox", "chromium-mv2", "firefox-mv2"):
+        out = ROOT / "dist" / "extension" / target
         if out.exists():
             shutil.rmtree(out)
         shutil.copytree(src, out, ignore=shutil.ignore_patterns("manifest.json"))
         m = json.loads(json.dumps(base))
-        if browser == "chromium":
-            m["background"] = {"service_worker": "background.js"}
-            m["permissions"] = COMMON_PERMS
+        chromium = target.startswith("chromium")
+        m["permissions"] = COMMON_PERMS + ([] if chromium else FIREFOX_EXTRA)
+        if chromium:
             m.pop("browser_specific_settings", None)
-        else:
+        if target == "chromium":
+            m["background"] = {"service_worker": "background.js"}
+        elif target == "firefox":
             m["background"] = {"scripts": ["background.js"]}
-            # dns + blocking webRequest: CNAME uncloaking, Firefox only
-            m["permissions"] = COMMON_PERMS + ["dns", "webRequest", "webRequestBlocking"]
+        else:
+            m = to_mv2(m)
+            # compat.js turns MV2 Chromium's callback APIs into promises
+            m["background"] = {"scripts": (["compat.js"] if chromium else []) + ["background.js"],
+                               "persistent": False}
         (out / "manifest.json").write_text(json.dumps(m, indent=2) + "\n")
 
 
