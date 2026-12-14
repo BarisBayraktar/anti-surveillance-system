@@ -648,6 +648,14 @@
      "note": "download for offline viewing",
      "class": "permissive",
      "pick": false
+    },
+    {
+     "name": "cobalt",
+     "url": "https://cobalt.tools",
+     "license": "AGPL-3.0-only",
+     "note": "paste a link, get the video or audio file: YouTube, TikTok, Instagram, Reddit, SoundCloud and more, no ads or trackers; web app, self-hostable; API AGPL, web frontend CC-BY-NC-SA-4.0 (non-commercial)",
+     "class": "copyleft",
+     "pick": false
     }
    ]
   },
@@ -799,6 +807,49 @@
      "url": "https://www.qbittorrent.org",
      "license": "GPL-2.0-or-later",
      "note": "BitTorrent client without ads: built-in search, RSS auto-download, web UI, can bind to a VPN interface so traffic stops if the VPN drops; Windows, macOS, GNU/Linux",
+     "class": "copyleft",
+     "pick": true
+    }
+   ]
+  },
+  {
+   "id": "backup",
+   "name": "Backup & restore",
+   "replaces": [
+    "Acronis True Image",
+    "Macrium Reflect",
+    "EaseUS Todo Backup"
+   ],
+   "alternatives": [
+    {
+     "name": "BorgBackup",
+     "url": "https://www.borgbackup.org",
+     "license": "BSD-3-Clause",
+     "note": "deduplicating, compressed, encrypted (client-side) backups to a disk or any SSH server; command line, GNU/Linux and macOS",
+     "class": "permissive",
+     "pick": true
+    },
+    {
+     "name": "Vorta",
+     "url": "https://vorta.borgbase.com",
+     "license": "GPL-3.0-only",
+     "note": "desktop GUI for BorgBackup: schedules, archive browsing and restore; GNU/Linux, macOS",
+     "class": "copyleft",
+     "pick": true
+    },
+    {
+     "name": "Timeshift",
+     "url": "https://github.com/linuxmint/timeshift",
+     "license": "GPL-2.0-or-later",
+     "note": "system snapshots for GNU/Linux (rsync or Btrfs): roll back a broken update; not meant for personal files",
+     "class": "copyleft",
+     "pick": true
+    },
+    {
+     "name": "Rescuezilla",
+     "url": "https://rescuezilla.com",
+     "license": "GPL-3.0-or-later",
+     "note": "bootable USB for full-disk images: back up, restore and clone any OS, Clonezilla-compatible, no install",
      "class": "copyleft",
      "pick": true
     }
@@ -1294,6 +1345,42 @@
    ]
   },
   {
+   "id": "system_tools",
+   "name": "Disk & system tools",
+   "replaces": [
+    "CCleaner",
+    "CrystalDiskMark",
+    "EaseUS Partition Master",
+    "MiniTool Partition Wizard"
+   ],
+   "alternatives": [
+    {
+     "name": "GParted",
+     "url": "https://gparted.org",
+     "license": "GPL-2.0-or-later",
+     "note": "partition editor: create, resize, move and copy partitions; also as a bootable live USB",
+     "class": "copyleft",
+     "pick": true
+    },
+    {
+     "name": "KDiskMark",
+     "url": "https://github.com/JonMagon/KDiskMark",
+     "license": "GPL-3.0-only",
+     "note": "disk speed benchmark (CrystalDiskMark-style) for GNU/Linux, built on fio",
+     "class": "copyleft",
+     "pick": true
+    },
+    {
+     "name": "Stacer",
+     "url": "https://github.com/oguzhaninan/Stacer",
+     "license": "GPL-3.0-only",
+     "note": "GNU/Linux system monitor and cleaner (startup apps, services, caches); unmaintained since 2024",
+     "class": "copyleft",
+     "pick": true
+    }
+   ]
+  },
+  {
    "id": "mobile_os",
    "name": "Android",
    "replaces": [
@@ -1747,7 +1834,7 @@
      "url": "https://thorium.edrlab.org",
      "license": "BSD-3-Clause",
      "note": "EPUB/PDF reader for Windows, macOS, GNU/Linux",
-     "pick": false,
+     "pick": true,
      "class": "permissive"
     },
     {
@@ -2152,49 +2239,56 @@
      "url": "https://kdenlive.org",
      "license": "GPL-3.0-or-later",
      "note": "full non-linear editor",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Shotcut",
      "url": "https://shotcut.org",
      "license": "GPL-3.0-or-later",
      "note": "simple editor",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     },
     {
      "name": "OBS Studio",
      "url": "https://obsproject.com",
      "license": "GPL-2.0-or-later",
      "note": "recording and streaming",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Audacity",
      "url": "https://www.audacityteam.org",
      "license": "GPL-3.0-only",
      "note": "audio editing",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     },
     {
      "name": "Glaxnimate",
      "url": "https://glaxnimate.org",
      "license": "GPL-3.0-or-later",
      "note": "KDE vector animation & motion graphics (Lottie, SVG, GIF); After Effects-style",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     },
     {
      "name": "FilmCraft",
      "url": "https://getartcraft.com/apps/filmcraft",
      "license": "Apache-2.0",
      "note": "non-linear video editor in Rust; early: v0.x, started autumn 2026, nightly builds",
-     "class": "permissive"
+     "class": "permissive",
+     "pick": false
     },
     {
      "name": "EffectCraft",
      "url": "https://getartcraft.com/apps/effectcraft",
      "license": "Apache-2.0",
      "note": "motion graphics & compositing (After Effects-style); early: v0.x, started autumn 2026, nightly builds",
-     "class": "permissive"
+     "class": "permissive",
+     "pick": false
     }
    ]
   },

@@ -26,6 +26,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 - [Cloud storage & sync](#cloud)
 - [Phone link & nearby sharing](#file_sharing)
 - [File sharing](#p2p)
+- [Backup & restore](#backup)
 - [Office suite](#office)
 - [Notes & knowledge](#notes)
 - [Password manager](#passwords)
@@ -34,6 +35,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 - [VPN & DNS](#vpn_dns)
 - [Firewall / network monitor](#firewall)
 - [GNU/Linux distributions](#os)
+- [Disk & system tools](#system_tools)
 - [Android](#mobile_os)
 - [App store (Android)](#appstore)
 - [Phone utilities](#phone_utils)
@@ -198,6 +200,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [Framatube](https://framatube.org) | service | service | PeerTube instance run by the non-profit Framasoft (PeerTube's developers) |
 | [Odysee](https://odysee.com) | service | service | hosted video platform (LBRY protocol); web client MIT-licensed |
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | Unlicense | permissive | download for offline viewing |
+| [cobalt](https://cobalt.tools) | AGPL-3.0-only | copyleft | paste a link, get the video or audio file: YouTube, TikTok, Instagram, Reddit, SoundCloud and more, no ads or trackers; web app, self-hostable; API AGPL, web frontend CC-BY-NC-SA-4.0 (non-commercial) |
 
 <a id="maps"></a>
 ## Maps & navigation
@@ -244,6 +247,18 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | | License | Class | Notes |
 |---|---|---|---|
 | [qBittorrent](https://www.qbittorrent.org) | GPL-2.0-or-later | copyleft | BitTorrent client without ads: built-in search, RSS auto-download, web UI, can bind to a VPN interface so traffic stops if the VPN drops; Windows, macOS, GNU/Linux |
+
+<a id="backup"></a>
+## Backup & restore
+
+**Replaces:** Acronis True Image, Macrium Reflect, EaseUS Todo Backup
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [BorgBackup](https://www.borgbackup.org) | BSD-3-Clause | permissive | deduplicating, compressed, encrypted (client-side) backups to a disk or any SSH server; command line, GNU/Linux and macOS |
+| [Vorta](https://vorta.borgbase.com) | GPL-3.0-only | copyleft | desktop GUI for BorgBackup: schedules, archive browsing and restore; GNU/Linux, macOS |
+| [Timeshift](https://github.com/linuxmint/timeshift) | GPL-2.0-or-later | copyleft | system snapshots for GNU/Linux (rsync or Btrfs): roll back a broken update; not meant for personal files |
+| [Rescuezilla](https://rescuezilla.com) | GPL-3.0-or-later | copyleft | bootable USB for full-disk images: back up, restore and clone any OS, Clonezilla-compatible, no install |
 
 <a id="office"></a>
 ## Office suite
@@ -359,6 +374,17 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [Gentoo](https://www.gentoo.org) | mixed | mixed (distribution) | source-based; you choose every feature with USE flags |
 | [NixOS](https://nixos.org) | mixed | mixed (distribution) | declarative, reproducible configuration with atomic rollbacks |
 | [Ventoy](https://www.ventoy.net) | GPL-3.0-or-later | copyleft | copy any number of ISO images onto one USB stick and pick one at boot: try or install several distributions without reflashing |
+
+<a id="system_tools"></a>
+## Disk & system tools
+
+**Replaces:** CCleaner, CrystalDiskMark, EaseUS Partition Master, MiniTool Partition Wizard
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [GParted](https://gparted.org) | GPL-2.0-or-later | copyleft | partition editor: create, resize, move and copy partitions; also as a bootable live USB |
+| [KDiskMark](https://github.com/JonMagon/KDiskMark) | GPL-3.0-only | copyleft | disk speed benchmark (CrystalDiskMark-style) for GNU/Linux, built on fio |
+| [Stacer](https://github.com/oguzhaninan/Stacer) | GPL-3.0-only | copyleft | GNU/Linux system monitor and cleaner (startup apps, services, caches); unmaintained since 2024 |
 
 <a id="mobile_os"></a>
 ## Android
