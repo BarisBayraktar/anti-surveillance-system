@@ -1008,6 +1008,14 @@
      "note": "iOS + Android",
      "class": "copyleft",
      "pick": false
+    },
+    {
+     "name": "Keysmith",
+     "url": "https://apps.kde.org/keysmith/",
+     "license": "GPL-3.0-or-later",
+     "note": "KDE 2FA code generator (TOTP/HOTP) for the GNU/Linux desktop and Plasma Mobile; codes stay encrypted on your device (Flathub)",
+     "class": "copyleft",
+     "pick": true
     }
    ]
   },
@@ -1931,35 +1939,88 @@
      "url": "https://octave.org",
      "license": "GPL-3.0-or-later",
      "note": "MATLAB-compatible language, runs most .m files",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Scilab",
      "url": "https://www.scilab.org",
      "license": "GPL-2.0-only",
      "note": "numerical computing, Simulink-like Xcos",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
     },
     {
      "name": "R",
      "url": "https://www.r-project.org",
      "license": "GPL-2.0-or-later",
      "note": "statistics (SPSS replacement)",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
+    },
+    {
+     "name": "GNU PSPP",
+     "url": "https://www.gnu.org/software/pspp/",
+     "license": "GPL-3.0-or-later",
+     "note": "SPSS replacement: reads .sav files, same syntax, statistics with a spreadsheet-style GUI",
+     "class": "copyleft",
+     "pick": true
     },
     {
      "name": "Jupyter",
      "url": "https://jupyter.org",
      "license": "BSD-3-Clause",
      "note": "notebooks for Python, Julia, R, Octave",
-     "class": "permissive"
+     "class": "permissive",
+     "pick": true
+    },
+    {
+     "name": "IPython",
+     "url": "https://ipython.org",
+     "license": "BSD-3-Clause",
+     "note": "interactive Python shell with completion and magics; the Python kernel behind Jupyter",
+     "class": "permissive",
+     "pick": true
     },
     {
      "name": "Maxima",
      "url": "https://maxima.sourceforge.io",
      "license": "GPL-2.0-only",
      "note": "computer algebra (Mathematica-style symbolic math)",
-     "class": "copyleft"
+     "class": "copyleft",
+     "pick": false
+    },
+    {
+     "name": "Qalculate!",
+     "url": "https://qalculate.github.io",
+     "license": "GPL-2.0-or-later",
+     "note": "desktop calculator with units, currency conversion, symbolic math and plotting; Windows, macOS, GNU/Linux",
+     "class": "copyleft",
+     "pick": true
+    },
+    {
+     "name": "SAOImage DS9",
+     "url": "https://ds9.si.edu",
+     "license": "GPL-3.0-or-later",
+     "note": "astronomical image viewer for FITS data, from the Smithsonian Astrophysical Observatory",
+     "class": "copyleft",
+     "pick": true
+    },
+    {
+     "name": "Stellarium",
+     "url": "https://stellarium.org",
+     "license": "GPL-2.0-or-later",
+     "note": "planetarium: a realistic 3D sky with 600,000+ stars, telescope control; Windows, macOS, GNU/Linux",
+     "class": "copyleft",
+     "pick": true
+    },
+    {
+     "name": "StellarSolver",
+     "url": "https://github.com/rlancaste/stellarsolver",
+     "license": "GPL-3.0-or-later",
+     "note": "offline astrometric plate solver and star extractor (from astrometry.net and SEP), used by KStars/Ekos",
+     "class": "copyleft",
+     "pick": true
     }
    ]
   },

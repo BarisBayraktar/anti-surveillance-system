@@ -297,6 +297,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [Stratum](https://stratumauth.com) | GPL-3.0-only | copyleft | Android + Wear OS (formerly Authenticator Pro), encrypted backups, imports from other apps |
 | [Ente Auth](https://ente.io/auth) | AGPL-3.0-only | copyleft | cross-platform, E2EE backup |
 | [2FAS](https://2fas.com) | GPL-3.0-only | copyleft | iOS + Android |
+| [Keysmith](https://apps.kde.org/keysmith/) | GPL-3.0-or-later | copyleft | KDE 2FA code generator (TOTP/HOTP) for the GNU/Linux desktop and Plasma Mobile; codes stay encrypted on your device (Flathub) |
 
 <a id="encryption"></a>
 ## File & disk encryption
@@ -522,8 +523,14 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [GNU Octave](https://octave.org) | GPL-3.0-or-later | copyleft | MATLAB-compatible language, runs most .m files |
 | [Scilab](https://www.scilab.org) | GPL-2.0-only | copyleft | numerical computing, Simulink-like Xcos |
 | [R](https://www.r-project.org) | GPL-2.0-or-later | copyleft | statistics (SPSS replacement) |
+| [GNU PSPP](https://www.gnu.org/software/pspp/) | GPL-3.0-or-later | copyleft | SPSS replacement: reads .sav files, same syntax, statistics with a spreadsheet-style GUI |
 | [Jupyter](https://jupyter.org) | BSD-3-Clause | permissive | notebooks for Python, Julia, R, Octave |
+| [IPython](https://ipython.org) | BSD-3-Clause | permissive | interactive Python shell with completion and magics; the Python kernel behind Jupyter |
 | [Maxima](https://maxima.sourceforge.io) | GPL-2.0-only | copyleft | computer algebra (Mathematica-style symbolic math) |
+| [Qalculate!](https://qalculate.github.io) | GPL-2.0-or-later | copyleft | desktop calculator with units, currency conversion, symbolic math and plotting; Windows, macOS, GNU/Linux |
+| [SAOImage DS9](https://ds9.si.edu) | GPL-3.0-or-later | copyleft | astronomical image viewer for FITS data, from the Smithsonian Astrophysical Observatory |
+| [Stellarium](https://stellarium.org) | GPL-2.0-or-later | copyleft | planetarium: a realistic 3D sky with 600,000+ stars, telescope control; Windows, macOS, GNU/Linux |
+| [StellarSolver](https://github.com/rlancaste/stellarsolver) | GPL-3.0-or-later | copyleft | offline astrometric plate solver and star extractor (from astrometry.net and SEP), used by KStars/Ekos |
 
 <a id="graphics"></a>
 ## Graphics & design
