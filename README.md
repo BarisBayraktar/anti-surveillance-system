@@ -146,7 +146,7 @@ Every script saves the old values first and has an undo.
 | Windows | `harden.ps1 -WhatIf`, then without (`-Hosts` optional), **or** a WinUtil preset, see [os/windows/README.md](os/windows/README.md) | `-Undo` / restore point |
 | Windows anti-cheat | `kernel-anticheat.ps1` (report), `-BlockNetwork`, `-Disable` | `-UnblockNetwork`, `-Restore` |
 | macOS | `os/macos/harden.sh --dry-run`, then without (`--hosts` optional) | `--undo` |
-| Android | `os/android/harden.sh` over ADB (disables packages, sets private DNS) | `--undo` |
+| Android | `os/android/harden.sh --dry-run`, then without, over ADB: sets private DNS and disables known telemetry apps plus preinstalled bloat rated *Recommended* by [Universal Android Debloater](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) (`--advanced` for more, `--keep` to spare apps; apps you installed, the launcher, keyboard, browser, dialer and SMS app are never touched) | `--undo` |
 | Android + Tor | `os/android/harden.sh --orbot [--orbot-apk Orbot.apk]`: Orbot as always-on VPN with "block connections without VPN" | turn off Always-on VPN |
 | iOS | `os/ios/adguard-dns.mobileconfig` + checklist in [os/ios/README.md](os/ios/README.md) (with Orbot) | remove profile |
 | GNU/Linux | `gnu⁄linux-telemetry-reduction.md` | |
@@ -203,6 +203,12 @@ warning" wording instead.
   never breaks. Not covered: graphical stores (GNOME Software, Discover) and
   dnf/zypper; for those run `ass-install-guard --check NAME`.
   `--uninstall` removes it.
+- **Android** (`install-guard/android/guard.py`, from a computer over ADB):
+  Android won't let a non-root tool stop an install, so `--watch` reacts right
+  after one. When a new app from a listed vendor (`android_ids` in the
+  catalog) or from the UAD bloat list appears, it shows the warning and asks
+  whether to uninstall it (default: keep). `--scan` reports what is already
+  installed. `--check PKG` works without a phone.
 
 ## Data brokers
 

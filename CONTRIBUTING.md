@@ -21,6 +21,12 @@ Don't copy material whose license is incompatible with GPL-3.0, such as the
 EasyList filter text itself (corroborate against it with `tools/verify.py`,
 but don't import it).
 
+`os/android/uad-packages.tsv` is imported from
+[UAD-ng](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation)
+and stays under its GPL-3.0 license. Don't edit it by hand: fix the entry
+upstream, then bump the pinned commit in `tools/uad.py` and run
+`python3 tools/uad.py`.
+
 ## TrackerDB changes
 
 Read `trackerdb/README.md`. In short: block endpoints by purpose, never whole
