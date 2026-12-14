@@ -75,10 +75,11 @@ def message(hits, cat):
 def ask(text):
     """True = install anyway, False = cancel, None = could not ask."""
     try:
-        with open("/dev/tty", "r+") as tty:
-            tty.write("\n" + text + "\n\nInstall anyway? [y/N] ")
-            tty.flush()
-            return tty.readline().strip().lower() in ("y", "yes")
+        # separate handles: text mode "r+" needs a seekable file, a tty isn't
+        with open("/dev/tty", "w") as out, open("/dev/tty") as inp:
+            out.write("\n" + text + "\n\nInstall anyway? [y/N] ")
+            out.flush()
+            return inp.readline().strip().lower() in ("y", "yes")
     except OSError:
         pass
     # GUI dialogs only for a normal user session: package managers run as root,
