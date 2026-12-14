@@ -1371,10 +1371,10 @@
      "pick": true
     },
     {
-     "name": "Stacer",
-     "url": "https://github.com/oguzhaninan/Stacer",
+     "name": "Nexis",
+     "url": "https://github.com/s4solutionsllc/Nexis",
      "license": "GPL-3.0-only",
-     "note": "GNU/Linux system monitor and cleaner (startup apps, services, caches); unmaintained since 2024",
+     "note": "actively maintained successor to Stacer, rebuilt on Qt 6: system monitor (CPU, GPU, disk SMART, battery health), cleaner with scheduled cleaning, process and service manager; GNU/Linux and macOS (PPA, AUR)",
      "class": "copyleft",
      "pick": true
     }

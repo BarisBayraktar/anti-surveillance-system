@@ -384,7 +384,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [GParted](https://gparted.org) | GPL-2.0-or-later | copyleft | partition editor: create, resize, move and copy partitions; also as a bootable live USB |
 | [Ventoy](https://www.ventoy.net) | GPL-3.0-or-later | copyleft | copy any number of ISO images onto one USB stick and pick one at boot: try or install several distributions without reflashing |
 | [KDiskMark](https://github.com/JonMagon/KDiskMark) | GPL-3.0-only | copyleft | disk speed benchmark (CrystalDiskMark-style) for GNU/Linux, built on fio |
-| [Stacer](https://github.com/oguzhaninan/Stacer) | GPL-3.0-only | copyleft | GNU/Linux system monitor and cleaner (startup apps, services, caches); unmaintained since 2024 |
+| [Nexis](https://github.com/s4solutionsllc/Nexis) | GPL-3.0-only | copyleft | actively maintained successor to Stacer, rebuilt on Qt 6: system monitor (CPU, GPU, disk SMART, battery health), cleaner with scheduled cleaning, process and service manager; GNU/Linux and macOS (PPA, AUR) |
 
 <a id="mobile_os"></a>
 ## Android
