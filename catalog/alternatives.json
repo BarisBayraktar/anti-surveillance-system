@@ -1573,12 +1573,13 @@
   },
   {
    "id": "media",
-   "name": "Media players & servers",
+   "name": "Media players, servers & streaming",
    "replaces": [
     "Plex",
     "Windows Media Player",
     "iTunes",
-    "TV Time"
+    "TV Time",
+    "Streamlabs Desktop"
    ],
    "alternatives": [
     {
@@ -1644,6 +1645,14 @@
      "pick": true,
      "note": "Android tracker for TV shows and movies you watch; syncs through a Trakt account, so your watch history lives on Trakt's servers",
      "class": "copyleft"
+    },
+    {
+     "name": "OBS Studio",
+     "url": "https://obsproject.com",
+     "license": "GPL-2.0-or-later",
+     "note": "record your screen and stream live to Twitch, YouTube, PeerTube or Owncast",
+     "class": "copyleft",
+     "pick": true
     }
    ]
   },
@@ -2227,7 +2236,7 @@
   },
   {
    "id": "video_edit",
-   "name": "Video & streaming",
+   "name": "Video editing",
    "replaces": [
     "Adobe Premiere",
     "CapCut",
@@ -2249,14 +2258,6 @@
      "note": "simple editor",
      "class": "copyleft",
      "pick": false
-    },
-    {
-     "name": "OBS Studio",
-     "url": "https://obsproject.com",
-     "license": "GPL-2.0-or-later",
-     "note": "recording and streaming",
-     "class": "copyleft",
-     "pick": true
     },
     {
      "name": "Audacity",
@@ -2329,7 +2330,7 @@
      "name": "OSS Document Scanner",
      "url": "https://github.com/ossappscollective/OSS-DocumentScanner",
      "license": "MIT",
-     "pick": false,
+     "pick": true,
      "note": "Android/iOS: scan documents and receipts to PDF with automatic edge detection, bulk scanning, offline (IzzyOnDroid)",
      "class": "permissive"
     },

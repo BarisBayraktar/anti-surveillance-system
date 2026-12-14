@@ -141,7 +141,7 @@ no ads or trackers.
 
 ⭐ marks the recommended pick(s) in each category; the order is the order the install guard suggests them in.
 
-[Web browser](#rec-browser) · [Browser add-ons](#rec-browser_addons) · [Search engine](#rec-search) · [Email](#rec-email) · [Email aliases](#rec-email_aliases) · [Messaging](#rec-messaging) · [Video calls](#rec-video_calls) · [Social networks](#rec-social) · [YouTube & video](#rec-video) · [Maps & navigation](#rec-maps) · [Cloud storage & sync](#rec-cloud) · [Phone link & nearby sharing](#rec-file_sharing) · [File sharing](#rec-p2p) · [Backup & restore](#rec-backup) · [Office suite](#rec-office) · [Notes & knowledge](#rec-notes) · [Password manager](#rec-passwords) · [Two-factor authentication](#rec-2fa) · [File & disk encryption](#rec-encryption) · [VPN & DNS](#rec-vpn_dns) · [Firewall / network monitor](#rec-firewall) · [GNU/Linux distributions](#rec-os) · [Disk & system tools](#rec-system_tools) · [Android](#rec-mobile_os) · [App store (Android)](#rec-appstore) · [Phone utilities](#rec-phone_utils) · [Keyboard](#rec-keyboard) · [Writing assistant](#rec-writing) · [Media players & servers](#rec-media) · [Music](#rec-music) · [Books & reading](#rec-books) · [Photos](#rec-photos) · [AI assistants](#rec-ai) · [Code editor & hosting](#rec-code) · [Math & scientific computing](#rec-science) · [Graphics & design](#rec-graphics) · [CAD & 3D design](#rec-cad) · [Video & streaming](#rec-video_edit) · [PDF](#rec-pdf) · [Antivirus / 'security suites'](#rec-antivirus) · [Games](#rec-gaming) · [Remote desktop](#rec-remote) · [News & feeds](#rec-feeds) · [Website analytics (site owners)](#rec-analytics) · [Smart home & assistants](#rec-smart_home)
+[Web browser](#rec-browser) · [Browser add-ons](#rec-browser_addons) · [Search engine](#rec-search) · [Email](#rec-email) · [Email aliases](#rec-email_aliases) · [Messaging](#rec-messaging) · [Video calls](#rec-video_calls) · [Social networks](#rec-social) · [YouTube & video](#rec-video) · [Maps & navigation](#rec-maps) · [Cloud storage & sync](#rec-cloud) · [Phone link & nearby sharing](#rec-file_sharing) · [File sharing](#rec-p2p) · [Backup & restore](#rec-backup) · [Office suite](#rec-office) · [Notes & knowledge](#rec-notes) · [Password manager](#rec-passwords) · [Two-factor authentication](#rec-2fa) · [File & disk encryption](#rec-encryption) · [VPN & DNS](#rec-vpn_dns) · [Firewall / network monitor](#rec-firewall) · [GNU/Linux distributions](#rec-os) · [Disk & system tools](#rec-system_tools) · [Android](#rec-mobile_os) · [App store (Android)](#rec-appstore) · [Phone utilities](#rec-phone_utils) · [Keyboard](#rec-keyboard) · [Writing assistant](#rec-writing) · [Media players, servers & streaming](#rec-media) · [Music](#rec-music) · [Books & reading](#rec-books) · [Photos](#rec-photos) · [AI assistants](#rec-ai) · [Code editor & hosting](#rec-code) · [Math & scientific computing](#rec-science) · [Graphics & design](#rec-graphics) · [CAD & 3D design](#rec-cad) · [Video editing](#rec-video_edit) · [PDF](#rec-pdf) · [Antivirus / 'security suites'](#rec-antivirus) · [Games](#rec-gaming) · [Remote desktop](#rec-remote) · [News & feeds](#rec-feeds) · [Website analytics (site owners)](#rec-analytics) · [Smart home & assistants](#rec-smart_home)
 
 <a id="rec-browser"></a>
 ### Web browser
@@ -529,9 +529,9 @@ no ads or trackers.
 | [Harper](https://writewithharper.com) | Apache-2.0 | permissive | fully offline grammar checker |
 
 <a id="rec-media"></a>
-### Media players & servers
+### Media players, servers & streaming
 
-**Replaces:** Plex, Windows Media Player, iTunes, TV Time
+**Replaces:** Plex, Windows Media Player, iTunes, TV Time, Streamlabs Desktop
 
 | | License | Class | Notes |
 |---|---|---|---|
@@ -543,6 +543,7 @@ no ads or trackers.
 | [Nuvio](https://nuvio.tv) ⭐ | GPL-3.0-only | copyleft | media hub for Android, Android TV, webOS/Tizen (desktop in alpha); content comes from add-ons you choose |
 | [Stremio](https://www.stremio.com) ⭐ | mixed | mixed (distribution) | core MIT, apps GPL, but the bundled streaming server is closed source and sync needs an account; content comes from add-ons you choose |
 | [Showly](https://github.com/trakt/showly) ⭐ | GPL-3.0-only | copyleft | Android tracker for TV shows and movies you watch; syncs through a Trakt account, so your watch history lives on Trakt's servers |
+| [OBS Studio](https://obsproject.com) ⭐ | GPL-2.0-or-later | copyleft | record your screen and stream live to Twitch, YouTube, PeerTube or Owncast |
 
 <a id="rec-music"></a>
 ### Music
@@ -672,7 +673,7 @@ no ads or trackers.
 | [CADCraft](https://github.com/storytold/cadcraft) | Apache-2.0 | permissive | CAD and drafting in Rust; early: v0.x, started autumn 2026, nightly builds |
 
 <a id="rec-video_edit"></a>
-### Video & streaming
+### Video editing
 
 **Replaces:** Adobe Premiere, CapCut, Camtasia
 
@@ -680,7 +681,6 @@ no ads or trackers.
 |---|---|---|---|
 | [Kdenlive](https://kdenlive.org) ⭐ | GPL-3.0-or-later | copyleft | full non-linear editor |
 | [Shotcut](https://shotcut.org) | GPL-3.0-or-later | copyleft | simple editor |
-| [OBS Studio](https://obsproject.com) ⭐ | GPL-2.0-or-later | copyleft | recording and streaming |
 | [Audacity](https://www.audacityteam.org) | GPL-3.0-only | copyleft | audio editing |
 | [Glaxnimate](https://glaxnimate.org) | GPL-3.0-or-later | copyleft | KDE vector animation & motion graphics (Lottie, SVG, GIF); After Effects-style |
 | [FilmCraft](https://getartcraft.com/apps/filmcraft) | Apache-2.0 | permissive | non-linear video editor in Rust; early: v0.x, started autumn 2026, nightly builds |
@@ -696,7 +696,7 @@ no ads or trackers.
 | [Okular](https://okular.kde.org) ⭐ | GPL-2.0-or-later | copyleft | read, annotate, sign |
 | [SumatraPDF](https://www.sumatrapdfreader.org) | GPL-3.0-only | copyleft | tiny Windows reader |
 | [Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | MIT | permissive | self-hosted PDF toolbox |
-| [OSS Document Scanner](https://github.com/ossappscollective/OSS-DocumentScanner) | MIT | permissive | Android/iOS: scan documents and receipts to PDF with automatic edge detection, bulk scanning, offline (IzzyOnDroid) |
+| [OSS Document Scanner](https://github.com/ossappscollective/OSS-DocumentScanner) ⭐ | MIT | permissive | Android/iOS: scan documents and receipts to PDF with automatic edge detection, bulk scanning, offline (IzzyOnDroid) |
 | [PdfCraft](https://getartcraft.com/apps/pdfcraft) | Apache-2.0 | permissive | PDF reader & editor in Rust; early: v0.x, started autumn 2026, nightly builds |
 
 <a id="rec-antivirus"></a>

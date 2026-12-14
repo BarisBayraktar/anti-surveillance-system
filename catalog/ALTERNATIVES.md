@@ -41,7 +41,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 - [Phone utilities](#phone_utils)
 - [Keyboard](#keyboard)
 - [Writing assistant](#writing)
-- [Media players & servers](#media)
+- [Media players, servers & streaming](#media)
 - [Music](#music)
 - [Books & reading](#books)
 - [Photos](#photos)
@@ -50,7 +50,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 - [Math & scientific computing](#science)
 - [Graphics & design](#graphics)
 - [CAD & 3D design](#cad)
-- [Video & streaming](#video_edit)
+- [Video editing](#video_edit)
 - [PDF](#pdf)
 - [Antivirus / 'security suites'](#antivirus)
 - [Games](#gaming)
@@ -445,9 +445,9 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [Harper](https://writewithharper.com) | Apache-2.0 | permissive | fully offline grammar checker |
 
 <a id="media"></a>
-## Media players & servers
+## Media players, servers & streaming
 
-**Replaces:** Plex, Windows Media Player, iTunes, TV Time
+**Replaces:** Plex, Windows Media Player, iTunes, TV Time, Streamlabs Desktop
 
 | | License | Class | Notes |
 |---|---|---|---|
@@ -459,6 +459,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [Nuvio](https://nuvio.tv) | GPL-3.0-only | copyleft | media hub for Android, Android TV, webOS/Tizen (desktop in alpha); content comes from add-ons you choose |
 | [Stremio](https://www.stremio.com) | mixed | mixed (distribution) | core MIT, apps GPL, but the bundled streaming server is closed source and sync needs an account; content comes from add-ons you choose |
 | [Showly](https://github.com/trakt/showly) | GPL-3.0-only | copyleft | Android tracker for TV shows and movies you watch; syncs through a Trakt account, so your watch history lives on Trakt's servers |
+| [OBS Studio](https://obsproject.com) | GPL-2.0-or-later | copyleft | record your screen and stream live to Twitch, YouTube, PeerTube or Owncast |
 
 <a id="music"></a>
 ## Music
@@ -588,7 +589,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [CADCraft](https://github.com/storytold/cadcraft) | Apache-2.0 | permissive | CAD and drafting in Rust; early: v0.x, started autumn 2026, nightly builds |
 
 <a id="video_edit"></a>
-## Video & streaming
+## Video editing
 
 **Replaces:** Adobe Premiere, CapCut, Camtasia
 
@@ -596,7 +597,6 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 |---|---|---|---|
 | [Kdenlive](https://kdenlive.org) | GPL-3.0-or-later | copyleft | full non-linear editor |
 | [Shotcut](https://shotcut.org) | GPL-3.0-or-later | copyleft | simple editor |
-| [OBS Studio](https://obsproject.com) | GPL-2.0-or-later | copyleft | recording and streaming |
 | [Audacity](https://www.audacityteam.org) | GPL-3.0-only | copyleft | audio editing |
 | [Glaxnimate](https://glaxnimate.org) | GPL-3.0-or-later | copyleft | KDE vector animation & motion graphics (Lottie, SVG, GIF); After Effects-style |
 | [FilmCraft](https://getartcraft.com/apps/filmcraft) | Apache-2.0 | permissive | non-linear video editor in Rust; early: v0.x, started autumn 2026, nightly builds |
