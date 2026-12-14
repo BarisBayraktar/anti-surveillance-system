@@ -24,11 +24,13 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 - [YouTube & video](#video)
 - [Maps & navigation](#maps)
 - [Cloud storage & sync](#cloud)
-- [File sharing & phone link](#file_sharing)
+- [Phone link & nearby sharing](#file_sharing)
+- [File sharing](#p2p)
 - [Office suite](#office)
 - [Notes & knowledge](#notes)
 - [Password manager](#passwords)
 - [Two-factor authentication](#2fa)
+- [File & disk encryption](#encryption)
 - [VPN & DNS](#vpn_dns)
 - [Firewall / network monitor](#firewall)
 - [GNU/Linux distributions](#os)
@@ -220,13 +222,12 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [Seafile](https://www.seafile.com) | AGPL-3.0-only | copyleft | fast self-hosted sync |
 | [Proton Drive](https://proton.me/drive) | GPL-3.0-only | copyleft | E2EE, open-source clients |
 | [Filen](https://filen.io) | AGPL-3.0-only | copyleft | E2EE hosted cloud storage (Germany); clients AGPL for desktop, mobile, web and CLI |
-| [Cryptomator](https://cryptomator.org) | GPL-3.0-only | copyleft | encrypt files before any cloud |
 | [MEGA](https://mega.io) | [MEGA Limited Code Licence](https://github.com/meganz/MEGAsync/blob/master/LICENCE.md) | source available | E2EE cloud storage, generous free tier; apps are source-available for review only (SDK is BSD-2), not free software |
 | [pCloud](https://www.pcloud.com) | proprietary | proprietary | Swiss cloud storage, lifetime plans; closed source, and end-to-end encryption only for the paid "pCloud Encryption" folder |
 | [Icedrive](https://icedrive.net) | proprietary | proprietary | UK cloud storage with lifetime plans; closed source, and client-side (zero-knowledge) encryption only in the encrypted folder of paid plans |
 
 <a id="file_sharing"></a>
-## File sharing & phone link
+## Phone link & nearby sharing
 
 **Replaces:** AirDrop, Quick Share / Nearby Share, Microsoft Phone Link
 
@@ -234,6 +235,15 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 |---|---|---|---|
 | [LocalSend](https://localsend.org) | Apache-2.0 | permissive | send files between any of your devices on the local network: no internet, no account; Windows, macOS, GNU/Linux, Android, iOS |
 | [KDE Connect](https://kdeconnect.kde.org) | GPL-2.0-or-later | copyleft | links phone and computer: files, clipboard, notifications, media and remote input; GNU/Linux, Windows, macOS, Android, iOS |
+
+<a id="p2p"></a>
+## File sharing
+
+**Replaces:** µTorrent / BitTorrent (ads, bundled crapware)
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [qBittorrent](https://www.qbittorrent.org) | GPL-2.0-or-later | copyleft | BitTorrent client without ads: built-in search, RSS auto-download, web UI, can bind to a VPN interface so traffic stops if the VPN drops; Windows, macOS, GNU/Linux |
 
 <a id="office"></a>
 ## Office suite
@@ -288,6 +298,18 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [Ente Auth](https://ente.io/auth) | AGPL-3.0-only | copyleft | cross-platform, E2EE backup |
 | [2FAS](https://2fas.com) | GPL-3.0-only | copyleft | iOS + Android |
 
+<a id="encryption"></a>
+## File & disk encryption
+
+**Replaces:** BitLocker, Boxcryptor, Symantec Encryption Desktop (PGP)
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [Cryptomator](https://cryptomator.org) | GPL-3.0-only | copyleft | encrypted vaults for files you put in any cloud (Nextcloud, Dropbox, Google Drive…); Windows, macOS, GNU/Linux, Android, iOS |
+| [VeraCrypt](https://veracrypt.io) | Apache-2.0 AND TrueCrypt-3.0 | permissive | encrypted containers, partitions and full-disk (system) encryption with hidden volumes; Windows, macOS, GNU/Linux; parts inherited from TrueCrypt keep the TrueCrypt License |
+| [GnuPG](https://gnupg.org) | GPL-3.0-or-later | copyleft | OpenPGP encryption and signing for files and email, verifies software downloads; command line, ships with most GNU/Linux distributions |
+| [Kleopatra](https://apps.kde.org/kleopatra/) | GPL-2.0-or-later | copyleft | graphical key manager and file encrypt/sign/verify for GnuPG; GNU/Linux, and Windows via Gpg4win |
+
 <a id="vpn_dns"></a>
 ## VPN & DNS
 
@@ -335,6 +357,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [GNU Guix](https://guix.gnu.org) | mixed | mixed (distribution) | GNU project, declarative and reproducible, only free software (FSF-endorsed) |
 | [Gentoo](https://www.gentoo.org) | mixed | mixed (distribution) | source-based; you choose every feature with USE flags |
 | [NixOS](https://nixos.org) | mixed | mixed (distribution) | declarative, reproducible configuration with atomic rollbacks |
+| [Ventoy](https://www.ventoy.net) | GPL-3.0-or-later | copyleft | copy any number of ISO images onto one USB stick and pick one at boot: try or install several distributions without reflashing |
 
 <a id="mobile_os"></a>
 ## Android
@@ -347,6 +370,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [CalyxOS](https://calyxos.org) | Apache-2.0 | permissive | privacy Android with microG |
 | [LineageOS](https://lineageos.org) | Apache-2.0 | permissive | widest device support |
 | [/e/OS](https://e.foundation) | mixed | mixed (distribution) | de-Googled Android, phones sold preinstalled |
+| [Universal Android Debloater](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) | GPL-3.0-only | copyleft | if you keep stock Android: desktop app (Windows, macOS, GNU/Linux) that removes or disables preinstalled Google, carrier and OEM apps over ADB, no root, with safety ratings and undo; maintained fork (UAD-ng) of 0x192/universal-android-debloater |
 
 <a id="appstore"></a>
 ## App store (Android)
@@ -363,13 +387,14 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 <a id="phone_utils"></a>
 ## Phone utilities
 
-**Replaces:** ad-filled flashlight, compass and ruler apps, ad- and tracker-filled weather apps (The Weather Channel, AccuWeather), Facebook birthday reminders
+**Replaces:** ad-filled flashlight, compass and ruler apps, ad- and tracker-filled weather apps (The Weather Channel, AccuWeather), Facebook birthday reminders, smartwatch and fitness-band vendor apps (Zepp, Mi Fitness, Huawei Health, Garmin Connect, Fitbit)
 
 | | License | Class | Notes |
 |---|---|---|---|
 | [Omni](https://github.com/FoedusProgramme/Omni) | GPL-3.0-only | copyleft | Android toolbox: compass with coordinates, spirit level, ruler, adjustable flashlight; no ads or trackers (IzzyOnDroid) |
 | [Birday](https://github.com/m-i-n-a-r/birday) | GPL-3.0-only | copyleft | Android birthday and event reminders, kept on your phone instead of Facebook or Google Calendar |
 | [Breezy Weather](https://github.com/breezy-weather/breezy-weather) | LGPL-3.0-only | weak copyleft | Android weather app with many selectable sources (Open-Meteo and others), widgets and alerts; no ads or trackers (F-Droid, IzzyOnDroid) |
+| [Gadgetbridge](https://gadgetbridge.org) | AGPL-3.0-only | copyleft | Android companion app for smartwatches and fitness bands (Amazfit/Zepp, Xiaomi, Huawei, Garmin, Pebble, Fossil and more) without the vendor's app or cloud; health data stays on your phone; some devices need a one-time key from the vendor app (F-Droid) |
 
 <a id="keyboard"></a>
 ## Keyboard
@@ -427,6 +452,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [Funkwhale](https://www.funkwhale.audio) | AGPL-3.0-only | copyleft | federated music/podcasts |
 | [Bandcamp](https://bandcamp.com) | proprietary | proprietary | buy DRM-free from artists |
 | [AntennaPod](https://antennapod.org) | GPL-3.0-or-later | copyleft | podcasts on Android |
+| [Kasts](https://apps.kde.org/kasts/) | GPL-2.0-only OR GPL-3.0-only | copyleft | KDE podcast app for GNU/Linux desktop and mobile (Plasma Mobile), also Windows and Android; can sync with gpodder.net or Nextcloud |
 
 <a id="books"></a>
 ## Books & reading
@@ -443,6 +469,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [KOReader](https://koreader.rocks) | AGPL-3.0-only | copyleft | e-reader app for e-ink devices and Android |
 | [Foliate](https://johnfactotum.github.io/foliate/) | GPL-3.0-only | copyleft | EPUB reader for GNU/Linux |
 | [Thorium Reader](https://thorium.edrlab.org) | BSD-3-Clause | permissive | EPUB/PDF reader for Windows, macOS, GNU/Linux |
+| [calibre](https://calibre-ebook.com) | GPL-3.0-only | copyleft | e-book library manager: convert between EPUB, MOBI/AZW3, PDF and more, edit metadata and books, send to e-readers over USB or Wi-Fi; Windows, macOS, GNU/Linux |
 
 <a id="photos"></a>
 ## Photos
@@ -596,6 +623,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [FreshRSS](https://freshrss.org) | AGPL-3.0-only | copyleft | self-hosted reader |
 | [Miniflux](https://miniflux.app) | Apache-2.0 | permissive | minimal self-hosted reader |
 | [Feeder](https://github.com/spacecowboy/Feeder) | GPL-3.0-or-later | copyleft | Android RSS |
+| [FeedFlow](https://www.feedflow.dev) | Apache-2.0 | permissive | minimalist RSS reader for Android, iOS, macOS, Windows and GNU/Linux; syncs through iCloud, Dropbox, Google Drive, FreshRSS, Miniflux, Feedbin or BazQux, no account of its own |
 | [NetNewsWire](https://netnewswire.com) | MIT | permissive | macOS/iOS RSS |
 | [Aftergleam](https://aftergleam.app) | GPL-3.0-or-later | copyleft | Android reader for new research papers: ranks them with a model trained on your phone, no account, nothing leaves the device (F-Droid) |
 

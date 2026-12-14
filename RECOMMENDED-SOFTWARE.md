@@ -41,6 +41,37 @@ app installs and update control. This repo ships two privacy-only presets:
 See [os/windows/README.md](os/windows/README.md) for what each preset does
 and how it compares with `harden.ps1`.
 
+### Android debloating
+Both tools use ADB (USB or wireless debugging) to remove or disable
+preinstalled Google, carrier and phone-maker apps without root. Removed apps
+can be restored, and a factory reset brings them all back.
+`os/android/harden.sh` uses UAD's list itself: it disables preinstalled apps
+rated *Recommended* (`--dry-run` shows the list first, `--undo` reverts), and
+`install-guard/android/guard.py --watch` warns when a listed app shows up.
+
+- [Universal Android Debloater (UAD-ng)](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation):
+  GPL-3.0, Windows, macOS and GNU/Linux. It has curated per-vendor lists with
+  a safety rating for each package, and undo. This is the maintained fork of
+  [0x192/universal-android-debloater](https://github.com/0x192/universal-android-debloater).
+- [ADB AppControl](https://adbappcontrol.com/en/): proprietary freeware
+  with a friendlier GUI for browsing, disabling and uninstalling apps. It is
+  free for personal use only, and decompiling is forbidden. Prefer UAD-ng.
+  - [Windows app](https://adbappcontrol.com/en/pc): the paid Extended
+    version adds a Debloat Wizard that suggests apps you can safely disable.
+    Its [terms](https://adbappcontrol.com/en/pc/terms) say it sends
+    anonymous usage statistics by default, including your device model and
+    the apps you disable or uninstall. The only way to opt out is to not use
+    it. The developer keeps your IP address and license key in server logs
+    for up to 12 months.
+  - [Android app](https://adbappcontrol.com/en/mobile) (Android 11+, APK or
+    Google Play): runs ADB locally over wireless debugging, so no PC is
+    needed. Its features include debloat tools, a per-app firewall and a
+    shell. PRO adds batch operations and full console access. Its
+    [terms](https://adbappcontrol.com/en/mobile/terms) say it checks for
+    updates by sending your device model, Android version and an
+    installation ID. It also has a statistics option that sends error details
+    and the names of apps you removed. Turn that option off.
+
 ## Learn the bigger picture
 
 ### FUTO: Introduction to a Self-Managed Life
@@ -53,6 +84,15 @@ stop depending on the platforms altogether. Many of the self-hosted tools it
 uses (Nextcloud, Immich, Home Assistant, Syncthing, Jellyfin) are in the
 catalog.
 
+### Techlore SPA Tools
+[tools.techlore.tech](https://tools.techlore.tech/)
+
+Techlore's independent directory of 140+ security, privacy and anonymity
+tools (browsers, VPNs, messengers, password managers, operating systems),
+filtered by category and by how far you want to go. No account needed. Its
+SPA Quiz scores your current habits, and Plexus checks which apps work on
+de-Googled Android. Use it as a second opinion next to this catalog.
+
 ## Books & papers without Amazon or Google
 
 | | What |
@@ -61,6 +101,8 @@ catalog.
 | [Open Library](https://openlibrary.org) | Internet Archive's lending library |
 | [Unpaywall](https://unpaywall.org) | finds the legal open-access copy of a paper |
 | [Anna's Archive](https://en.wikipedia.org/wiki/Anna%27s_Archive) | search engine across shadow libraries (LibGen, Z-Library, Sci-Hub). Much of it is copyrighted material shared without permission, so downloading it may be illegal where you live, and its domains are often seized. The Wikipedia article lists the current addresses. |
+| [ShareMania.US](https://sharemania.us) | forum where members post music (FLAC/lossless and MP3) and video rips; the index is readable without an account. Much of it is commercial releases shared without permission, with the same legal risk as above. |
+| [Soulseek](https://www.slsknet.org) | peer-to-peer network for sharing music, plus audiobooks and ebooks, straight from other users' computers. Use the free-software client [Nicotine+](https://nicotine-plus.org) (GPL-3.0-or-later) rather than the closed official one. Other peers see your IP address, and downloading copyrighted files may be illegal where you live. |
 
 Read EPUBs with [Foliate](https://johnfactotum.github.io/foliate/) (GNU/Linux),
 [Thorium](https://thorium.edrlab.org), or [KOReader](https://koreader.rocks)
@@ -78,6 +120,7 @@ no ads or trackers.
 | [Breezy Weather](https://github.com/breezy-weather/breezy-weather) | replaces The Weather Channel and AccuWeather: a choice of weather sources (Open-Meteo and others), widgets and alerts. LGPL-3.0, on F-Droid and IzzyOnDroid. Give it a city instead of GPS access if you don't need live location. |
 | [Omni](https://apt.izzysoft.de/fdroid/index/apk/uk.akane.omni) | replaces ad-filled flashlight, compass and ruler apps: compass with coordinates, spirit level, ruler, adjustable flashlight. GPL-3.0, on IzzyOnDroid ([source](https://github.com/FoedusProgramme/Omni)). |
 | [OSS Document Scanner](https://apt.izzysoft.de/fdroid/index/apk/com.akylas.documentscanner) | replaces CamScanner and Adobe Scan: scan documents and receipts to PDF with automatic edge detection, bulk scanning, filters and offline OCR for searchable PDFs. MIT, on IzzyOnDroid ([source](https://github.com/ossappscollective/OSS-DocumentScanner)). Sync is optional: WebDAV or a local folder keeps scans off Google Drive and OneDrive. |
+| [Gadgetbridge](https://gadgetbridge.org) | replaces the vendor apps for smartwatches and fitness bands (Zepp, Mi Fitness, Huawei Health, Garmin Connect, Fitbit): notifications, sleep, steps and heart rate for Amazfit, Xiaomi, Huawei, Garmin, Pebble, Fossil and more, with no account and no cloud, so health data stays on your phone. AGPL-3.0, on F-Droid ([source](https://codeberg.org/Freeyourgadget/Gadgetbridge)). Some devices need a one-time auth key taken from the vendor app first. Check the [supported devices](https://gadgetbridge.org/gadgets/) list before buying. |
 
 ## Choosing between alternatives
 
@@ -90,11 +133,11 @@ no ads or trackers.
 
 <!-- BEGIN FULL CATALOG: generated by tools/build.py, do not edit by hand -->
 
-## Every recommendation, by category (41 categories, 238 alternatives)
+## Every recommendation, by category (43 categories, 248 alternatives)
 
 ⭐ marks the recommended pick(s) in each category; the order is the order the install guard suggests them in.
 
-[Web browser](#rec-browser) · [Browser add-ons](#rec-browser_addons) · [Search engine](#rec-search) · [Email](#rec-email) · [Email aliases](#rec-email_aliases) · [Messaging](#rec-messaging) · [Video calls](#rec-video_calls) · [Social networks](#rec-social) · [YouTube & video](#rec-video) · [Maps & navigation](#rec-maps) · [Cloud storage & sync](#rec-cloud) · [File sharing & phone link](#rec-file_sharing) · [Office suite](#rec-office) · [Notes & knowledge](#rec-notes) · [Password manager](#rec-passwords) · [Two-factor authentication](#rec-2fa) · [VPN & DNS](#rec-vpn_dns) · [Firewall / network monitor](#rec-firewall) · [GNU/Linux distributions](#rec-os) · [Android](#rec-mobile_os) · [App store (Android)](#rec-appstore) · [Phone utilities](#rec-phone_utils) · [Keyboard](#rec-keyboard) · [Writing assistant](#rec-writing) · [Media players & servers](#rec-media) · [Music](#rec-music) · [Books & reading](#rec-books) · [Photos](#rec-photos) · [AI assistants](#rec-ai) · [Code editor & hosting](#rec-code) · [Math & scientific computing](#rec-science) · [Graphics & design](#rec-graphics) · [CAD & 3D design](#rec-cad) · [Video & streaming](#rec-video_edit) · [PDF](#rec-pdf) · [Antivirus / 'security suites'](#rec-antivirus) · [Games](#rec-gaming) · [Remote desktop](#rec-remote) · [News & feeds](#rec-feeds) · [Website analytics (site owners)](#rec-analytics) · [Smart home & assistants](#rec-smart_home)
+[Web browser](#rec-browser) · [Browser add-ons](#rec-browser_addons) · [Search engine](#rec-search) · [Email](#rec-email) · [Email aliases](#rec-email_aliases) · [Messaging](#rec-messaging) · [Video calls](#rec-video_calls) · [Social networks](#rec-social) · [YouTube & video](#rec-video) · [Maps & navigation](#rec-maps) · [Cloud storage & sync](#rec-cloud) · [Phone link & nearby sharing](#rec-file_sharing) · [File sharing](#rec-p2p) · [Office suite](#rec-office) · [Notes & knowledge](#rec-notes) · [Password manager](#rec-passwords) · [Two-factor authentication](#rec-2fa) · [File & disk encryption](#rec-encryption) · [VPN & DNS](#rec-vpn_dns) · [Firewall / network monitor](#rec-firewall) · [GNU/Linux distributions](#rec-os) · [Android](#rec-mobile_os) · [App store (Android)](#rec-appstore) · [Phone utilities](#rec-phone_utils) · [Keyboard](#rec-keyboard) · [Writing assistant](#rec-writing) · [Media players & servers](#rec-media) · [Music](#rec-music) · [Books & reading](#rec-books) · [Photos](#rec-photos) · [AI assistants](#rec-ai) · [Code editor & hosting](#rec-code) · [Math & scientific computing](#rec-science) · [Graphics & design](#rec-graphics) · [CAD & 3D design](#rec-cad) · [Video & streaming](#rec-video_edit) · [PDF](#rec-pdf) · [Antivirus / 'security suites'](#rec-antivirus) · [Games](#rec-gaming) · [Remote desktop](#rec-remote) · [News & feeds](#rec-feeds) · [Website analytics (site owners)](#rec-analytics) · [Smart home & assistants](#rec-smart_home)
 
 <a id="rec-browser"></a>
 ### Web browser
@@ -261,13 +304,12 @@ no ads or trackers.
 | [Seafile](https://www.seafile.com) | AGPL-3.0-only | copyleft | fast self-hosted sync |
 | [Proton Drive](https://proton.me/drive) | GPL-3.0-only | copyleft | E2EE, open-source clients |
 | [Filen](https://filen.io) | AGPL-3.0-only | copyleft | E2EE hosted cloud storage (Germany); clients AGPL for desktop, mobile, web and CLI |
-| [Cryptomator](https://cryptomator.org) ⭐ | GPL-3.0-only | copyleft | encrypt files before any cloud |
 | [MEGA](https://mega.io) | [MEGA Limited Code Licence](https://github.com/meganz/MEGAsync/blob/master/LICENCE.md) | source available | E2EE cloud storage, generous free tier; apps are source-available for review only (SDK is BSD-2), not free software |
 | [pCloud](https://www.pcloud.com) | proprietary | proprietary | Swiss cloud storage, lifetime plans; closed source, and end-to-end encryption only for the paid "pCloud Encryption" folder |
 | [Icedrive](https://icedrive.net) | proprietary | proprietary | UK cloud storage with lifetime plans; closed source, and client-side (zero-knowledge) encryption only in the encrypted folder of paid plans |
 
 <a id="rec-file_sharing"></a>
-### File sharing & phone link
+### Phone link & nearby sharing
 
 **Replaces:** AirDrop, Quick Share / Nearby Share, Microsoft Phone Link
 
@@ -275,6 +317,15 @@ no ads or trackers.
 |---|---|---|---|
 | [LocalSend](https://localsend.org) ⭐ | Apache-2.0 | permissive | send files between any of your devices on the local network: no internet, no account; Windows, macOS, GNU/Linux, Android, iOS |
 | [KDE Connect](https://kdeconnect.kde.org) ⭐ | GPL-2.0-or-later | copyleft | links phone and computer: files, clipboard, notifications, media and remote input; GNU/Linux, Windows, macOS, Android, iOS |
+
+<a id="rec-p2p"></a>
+### File sharing
+
+**Replaces:** µTorrent / BitTorrent (ads, bundled crapware)
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [qBittorrent](https://www.qbittorrent.org) ⭐ | GPL-2.0-or-later | copyleft | BitTorrent client without ads: built-in search, RSS auto-download, web UI, can bind to a VPN interface so traffic stops if the VPN drops; Windows, macOS, GNU/Linux |
 
 <a id="rec-office"></a>
 ### Office suite
@@ -329,6 +380,18 @@ no ads or trackers.
 | [Ente Auth](https://ente.io/auth) | AGPL-3.0-only | copyleft | cross-platform, E2EE backup |
 | [2FAS](https://2fas.com) | GPL-3.0-only | copyleft | iOS + Android |
 
+<a id="rec-encryption"></a>
+### File & disk encryption
+
+**Replaces:** BitLocker, Boxcryptor, Symantec Encryption Desktop (PGP)
+
+| | License | Class | Notes |
+|---|---|---|---|
+| [Cryptomator](https://cryptomator.org) ⭐ | GPL-3.0-only | copyleft | encrypted vaults for files you put in any cloud (Nextcloud, Dropbox, Google Drive…); Windows, macOS, GNU/Linux, Android, iOS |
+| [VeraCrypt](https://veracrypt.io) ⭐ | Apache-2.0 AND TrueCrypt-3.0 | permissive | encrypted containers, partitions and full-disk (system) encryption with hidden volumes; Windows, macOS, GNU/Linux; parts inherited from TrueCrypt keep the TrueCrypt License |
+| [GnuPG](https://gnupg.org) ⭐ | GPL-3.0-or-later | copyleft | OpenPGP encryption and signing for files and email, verifies software downloads; command line, ships with most GNU/Linux distributions |
+| [Kleopatra](https://apps.kde.org/kleopatra/) ⭐ | GPL-2.0-or-later | copyleft | graphical key manager and file encrypt/sign/verify for GnuPG; GNU/Linux, and Windows via Gpg4win |
+
 <a id="rec-vpn_dns"></a>
 ### VPN & DNS
 
@@ -376,6 +439,7 @@ no ads or trackers.
 | [GNU Guix](https://guix.gnu.org) ⭐ | mixed | mixed (distribution) | GNU project, declarative and reproducible, only free software (FSF-endorsed) |
 | [Gentoo](https://www.gentoo.org) ⭐ | mixed | mixed (distribution) | source-based; you choose every feature with USE flags |
 | [NixOS](https://nixos.org) ⭐ | mixed | mixed (distribution) | declarative, reproducible configuration with atomic rollbacks |
+| [Ventoy](https://www.ventoy.net) ⭐ | GPL-3.0-or-later | copyleft | copy any number of ISO images onto one USB stick and pick one at boot: try or install several distributions without reflashing |
 
 <a id="rec-mobile_os"></a>
 ### Android
@@ -388,6 +452,7 @@ no ads or trackers.
 | [CalyxOS](https://calyxos.org) | Apache-2.0 | permissive | privacy Android with microG |
 | [LineageOS](https://lineageos.org) ⭐ | Apache-2.0 | permissive | widest device support |
 | [/e/OS](https://e.foundation) | mixed | mixed (distribution) | de-Googled Android, phones sold preinstalled |
+| [Universal Android Debloater](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) ⭐ | GPL-3.0-only | copyleft | if you keep stock Android: desktop app (Windows, macOS, GNU/Linux) that removes or disables preinstalled Google, carrier and OEM apps over ADB, no root, with safety ratings and undo; maintained fork (UAD-ng) of 0x192/universal-android-debloater |
 
 <a id="rec-appstore"></a>
 ### App store (Android)
@@ -404,13 +469,14 @@ no ads or trackers.
 <a id="rec-phone_utils"></a>
 ### Phone utilities
 
-**Replaces:** ad-filled flashlight, compass and ruler apps, ad- and tracker-filled weather apps (The Weather Channel, AccuWeather), Facebook birthday reminders
+**Replaces:** ad-filled flashlight, compass and ruler apps, ad- and tracker-filled weather apps (The Weather Channel, AccuWeather), Facebook birthday reminders, smartwatch and fitness-band vendor apps (Zepp, Mi Fitness, Huawei Health, Garmin Connect, Fitbit)
 
 | | License | Class | Notes |
 |---|---|---|---|
 | [Omni](https://github.com/FoedusProgramme/Omni) ⭐ | GPL-3.0-only | copyleft | Android toolbox: compass with coordinates, spirit level, ruler, adjustable flashlight; no ads or trackers (IzzyOnDroid) |
 | [Birday](https://github.com/m-i-n-a-r/birday) ⭐ | GPL-3.0-only | copyleft | Android birthday and event reminders, kept on your phone instead of Facebook or Google Calendar |
 | [Breezy Weather](https://github.com/breezy-weather/breezy-weather) ⭐ | LGPL-3.0-only | weak copyleft | Android weather app with many selectable sources (Open-Meteo and others), widgets and alerts; no ads or trackers (F-Droid, IzzyOnDroid) |
+| [Gadgetbridge](https://gadgetbridge.org) ⭐ | AGPL-3.0-only | copyleft | Android companion app for smartwatches and fitness bands (Amazfit/Zepp, Xiaomi, Huawei, Garmin, Pebble, Fossil and more) without the vendor's app or cloud; health data stays on your phone; some devices need a one-time key from the vendor app (F-Droid) |
 
 <a id="rec-keyboard"></a>
 ### Keyboard
@@ -468,6 +534,7 @@ no ads or trackers.
 | [Funkwhale](https://www.funkwhale.audio) | AGPL-3.0-only | copyleft | federated music/podcasts |
 | [Bandcamp](https://bandcamp.com) | proprietary | proprietary | buy DRM-free from artists |
 | [AntennaPod](https://antennapod.org) ⭐ | GPL-3.0-or-later | copyleft | podcasts on Android |
+| [Kasts](https://apps.kde.org/kasts/) ⭐ | GPL-2.0-only OR GPL-3.0-only | copyleft | KDE podcast app for GNU/Linux desktop and mobile (Plasma Mobile), also Windows and Android; can sync with gpodder.net or Nextcloud |
 
 <a id="rec-books"></a>
 ### Books & reading
@@ -484,6 +551,7 @@ no ads or trackers.
 | [KOReader](https://koreader.rocks) ⭐ | AGPL-3.0-only | copyleft | e-reader app for e-ink devices and Android |
 | [Foliate](https://johnfactotum.github.io/foliate/) ⭐ | GPL-3.0-only | copyleft | EPUB reader for GNU/Linux |
 | [Thorium Reader](https://thorium.edrlab.org) | BSD-3-Clause | permissive | EPUB/PDF reader for Windows, macOS, GNU/Linux |
+| [calibre](https://calibre-ebook.com) ⭐ | GPL-3.0-only | copyleft | e-book library manager: convert between EPUB, MOBI/AZW3, PDF and more, edit metadata and books, send to e-readers over USB or Wi-Fi; Windows, macOS, GNU/Linux |
 
 <a id="rec-photos"></a>
 ### Photos
@@ -637,6 +705,7 @@ no ads or trackers.
 | [FreshRSS](https://freshrss.org) ⭐ | AGPL-3.0-only | copyleft | self-hosted reader |
 | [Miniflux](https://miniflux.app) | Apache-2.0 | permissive | minimal self-hosted reader |
 | [Feeder](https://github.com/spacecowboy/Feeder) ⭐ | GPL-3.0-or-later | copyleft | Android RSS |
+| [FeedFlow](https://www.feedflow.dev) ⭐ | Apache-2.0 | permissive | minimalist RSS reader for Android, iOS, macOS, Windows and GNU/Linux; syncs through iCloud, Dropbox, Google Drive, FreshRSS, Miniflux, Feedbin or BazQux, no account of its own |
 | [NetNewsWire](https://netnewswire.com) | MIT | permissive | macOS/iOS RSS |
 | [Aftergleam](https://aftergleam.app) ⭐ | GPL-3.0-or-later | copyleft | Android reader for new research papers: ranks them with a model trained on your phone, no account, nothing leaves the device (F-Droid) |
 

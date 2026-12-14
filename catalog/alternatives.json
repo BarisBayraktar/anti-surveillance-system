@@ -734,14 +734,6 @@
      "class": "copyleft"
     },
     {
-     "name": "Cryptomator",
-     "url": "https://cryptomator.org",
-     "license": "GPL-3.0-only",
-     "note": "encrypt files before any cloud",
-     "class": "copyleft",
-     "pick": true
-    },
-    {
      "name": "MEGA",
      "url": "https://mega.io",
      "license": "MEGA Limited Code Licence",
@@ -770,7 +762,7 @@
   },
   {
    "id": "file_sharing",
-   "name": "File sharing & phone link",
+   "name": "Phone link & nearby sharing",
    "replaces": [
     "AirDrop",
     "Quick Share / Nearby Share",
@@ -792,6 +784,23 @@
      "pick": true,
      "note": "links phone and computer: files, clipboard, notifications, media and remote input; GNU/Linux, Windows, macOS, Android, iOS",
      "class": "copyleft"
+    }
+   ]
+  },
+  {
+   "id": "p2p",
+   "name": "File sharing",
+   "replaces": [
+    "µTorrent / BitTorrent (ads, bundled crapware)"
+   ],
+   "alternatives": [
+    {
+     "name": "qBittorrent",
+     "url": "https://www.qbittorrent.org",
+     "license": "GPL-2.0-or-later",
+     "note": "BitTorrent client without ads: built-in search, RSS auto-download, web UI, can bind to a VPN interface so traffic stops if the VPN drops; Windows, macOS, GNU/Linux",
+     "class": "copyleft",
+     "pick": true
     }
    ]
   },
@@ -999,6 +1008,49 @@
      "note": "iOS + Android",
      "class": "copyleft",
      "pick": false
+    }
+   ]
+  },
+  {
+   "id": "encryption",
+   "name": "File & disk encryption",
+   "replaces": [
+    "BitLocker",
+    "Boxcryptor",
+    "Symantec Encryption Desktop (PGP)"
+   ],
+   "alternatives": [
+    {
+     "name": "Cryptomator",
+     "url": "https://cryptomator.org",
+     "license": "GPL-3.0-only",
+     "note": "encrypted vaults for files you put in any cloud (Nextcloud, Dropbox, Google Drive…); Windows, macOS, GNU/Linux, Android, iOS",
+     "class": "copyleft",
+     "pick": true
+    },
+    {
+     "name": "VeraCrypt",
+     "url": "https://veracrypt.io",
+     "license": "Apache-2.0 AND TrueCrypt-3.0",
+     "note": "encrypted containers, partitions and full-disk (system) encryption with hidden volumes; Windows, macOS, GNU/Linux; parts inherited from TrueCrypt keep the TrueCrypt License",
+     "class": "permissive",
+     "pick": true
+    },
+    {
+     "name": "GnuPG",
+     "url": "https://gnupg.org",
+     "license": "GPL-3.0-or-later",
+     "note": "OpenPGP encryption and signing for files and email, verifies software downloads; command line, ships with most GNU/Linux distributions",
+     "class": "copyleft",
+     "pick": true
+    },
+    {
+     "name": "Kleopatra",
+     "url": "https://apps.kde.org/kleopatra/",
+     "license": "GPL-2.0-or-later",
+     "note": "graphical key manager and file encrypt/sign/verify for GnuPG; GNU/Linux, and Windows via Gpg4win",
+     "class": "copyleft",
+     "pick": true
     }
    ]
   },
@@ -1222,6 +1274,14 @@
      "note": "declarative, reproducible configuration with atomic rollbacks",
      "pick": true,
      "class": "mixed (distribution)"
+    },
+    {
+     "name": "Ventoy",
+     "url": "https://www.ventoy.net",
+     "license": "GPL-3.0-or-later",
+     "note": "copy any number of ISO images onto one USB stick and pick one at boot: try or install several distributions without reflashing",
+     "class": "copyleft",
+     "pick": true
     }
    ]
   },
@@ -1264,6 +1324,14 @@
      "note": "de-Googled Android, phones sold preinstalled",
      "class": "mixed (distribution)",
      "pick": false
+    },
+    {
+     "name": "Universal Android Debloater",
+     "url": "https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation",
+     "license": "GPL-3.0-only",
+     "note": "if you keep stock Android: desktop app (Windows, macOS, GNU/Linux) that removes or disables preinstalled Google, carrier and OEM apps over ADB, no root, with safety ratings and undo; maintained fork (UAD-ng) of 0x192/universal-android-debloater",
+     "class": "copyleft",
+     "pick": true
     }
    ]
   },
@@ -1314,7 +1382,8 @@
    "replaces": [
     "ad-filled flashlight, compass and ruler apps",
     "ad- and tracker-filled weather apps (The Weather Channel, AccuWeather)",
-    "Facebook birthday reminders"
+    "Facebook birthday reminders",
+    "smartwatch and fitness-band vendor apps (Zepp, Mi Fitness, Huawei Health, Garmin Connect, Fitbit)"
    ],
    "alternatives": [
     {
@@ -1340,6 +1409,14 @@
      "pick": true,
      "note": "Android weather app with many selectable sources (Open-Meteo and others), widgets and alerts; no ads or trackers (F-Droid, IzzyOnDroid)",
      "class": "weak copyleft"
+    },
+    {
+     "name": "Gadgetbridge",
+     "url": "https://gadgetbridge.org",
+     "license": "AGPL-3.0-only",
+     "note": "Android companion app for smartwatches and fitness bands (Amazfit/Zepp, Xiaomi, Huawei, Garmin, Pebble, Fossil and more) without the vendor's app or cloud; health data stays on your phone; some devices need a one-time key from the vendor app (F-Droid)",
+     "class": "copyleft",
+     "pick": true
     }
    ]
   },
@@ -1580,6 +1657,14 @@
      "note": "podcasts on Android",
      "class": "copyleft",
      "pick": true
+    },
+    {
+     "name": "Kasts",
+     "url": "https://apps.kde.org/kasts/",
+     "license": "GPL-2.0-only OR GPL-3.0-only",
+     "note": "KDE podcast app for GNU/Linux desktop and mobile (Plasma Mobile), also Windows and Android; can sync with gpodder.net or Nextcloud",
+     "class": "copyleft",
+     "pick": true
     }
    ]
   },
@@ -1656,6 +1741,14 @@
      "note": "EPUB/PDF reader for Windows, macOS, GNU/Linux",
      "pick": false,
      "class": "permissive"
+    },
+    {
+     "name": "calibre",
+     "url": "https://calibre-ebook.com",
+     "license": "GPL-3.0-only",
+     "note": "e-book library manager: convert between EPUB, MOBI/AZW3, PDF and more, edit metadata and books, send to e-readers over USB or Wi-Fi; Windows, macOS, GNU/Linux",
+     "class": "copyleft",
+     "pick": true
     }
    ]
   },
@@ -2216,6 +2309,14 @@
      "pick": true
     },
     {
+     "name": "FeedFlow",
+     "url": "https://www.feedflow.dev",
+     "license": "Apache-2.0",
+     "note": "minimalist RSS reader for Android, iOS, macOS, Windows and GNU/Linux; syncs through iCloud, Dropbox, Google Drive, FreshRSS, Miniflux, Feedbin or BazQux, no account of its own",
+     "class": "permissive",
+     "pick": true
+    },
+    {
      "name": "NetNewsWire",
      "url": "https://netnewswire.com",
      "license": "MIT",
@@ -2331,6 +2432,13 @@
     "google-chrome-unstable",
     "com.google.Chrome",
     "google-earth-pro-stable"
+   ],
+   "android_ids": [
+    "com.android.chrome",
+    "com.google.android.apps.docs",
+    "com.google.earth",
+    "com.google.android.apps.tachyon",
+    "com.google.android.gm"
    ]
   },
   {
@@ -2355,6 +2463,16 @@
     "account",
     "telemetry",
     "data_sale"
+   ],
+   "android_ids": [
+    "com.whatsapp",
+    "com.whatsapp.w4b",
+    "com.facebook.orca",
+    "com.instagram.android",
+    "com.facebook.katana",
+    "com.facebook.lite",
+    "com.instagram.barcelona",
+    "com.oculus.twilight"
    ]
   },
   {
@@ -2377,6 +2495,13 @@
     "tracking",
     "account",
     "telemetry"
+   ],
+   "android_ids": [
+    "com.amazon.mp3",
+    "com.amazon.kindle",
+    "com.amazon.avod.thirdpartyclient",
+    "com.amazon.clouddrive.photos",
+    "com.amazon.mShop.android.shopping"
    ]
   },
   {
@@ -2394,6 +2519,9 @@
     "tracking",
     "account",
     "telemetry"
+   ],
+   "android_ids": [
+    "com.twitter.android"
    ]
   },
   {
@@ -2433,6 +2561,13 @@
     "com.skype.Client",
     "teams",
     "intune-portal"
+   ],
+   "android_ids": [
+    "com.microsoft.teams",
+    "com.microsoft.skydrive",
+    "com.microsoft.emmx",
+    "com.microsoft.office.officehubrow",
+    "com.microsoft.bing"
    ]
   },
   {
@@ -2452,6 +2587,13 @@
     "ads",
     "tracking",
     "telemetry"
+   ],
+   "android_ids": [
+    "com.zhiliaoapp.musically",
+    "com.ss.android.ugc.trill",
+    "com.zhiliaoapp.musically.go",
+    "com.lemon.lvoverseas",
+    "com.larksuite.suite"
    ]
   },
   {
@@ -2470,6 +2612,9 @@
    "linux_ids": [
     "zoom",
     "us.zoom.Zoom"
+   ],
+   "android_ids": [
+    "us.zoom.videomeetings"
    ]
   },
   {
@@ -2496,6 +2641,9 @@
     "discord-ptb",
     "discord-canary",
     "com.discordapp.Discord"
+   ],
+   "android_ids": [
+    "com.discord"
    ]
   },
   {
@@ -2515,6 +2663,9 @@
    "linux_ids": [
     "slack-desktop",
     "com.slack.Slack"
+   ],
+   "android_ids": [
+    "com.Slack"
    ]
   },
   {
@@ -2536,6 +2687,12 @@
     "proprietary",
     "account",
     "telemetry"
+   ],
+   "android_ids": [
+    "com.adobe.reader",
+    "com.adobe.lrmobile",
+    "com.adobe.psmobile",
+    "com.adobe.scan.android"
    ]
   },
   {
@@ -2558,6 +2715,9 @@
     "spotify",
     "spotify-launcher",
     "com.spotify.Client"
+   ],
+   "android_ids": [
+    "com.spotify.music"
    ]
   },
   {
@@ -2578,6 +2738,9 @@
     "dropbox",
     "nautilus-dropbox",
     "com.dropbox.Client"
+   ],
+   "android_ids": [
+    "com.dropbox.android"
    ]
   },
   {
@@ -2602,6 +2765,10 @@
     "com.tencent.WeChat",
     "linuxqq",
     "wechat"
+   ],
+   "android_ids": [
+    "com.tencent.mm",
+    "com.tencent.mobileqq"
    ]
   },
   {
@@ -2672,6 +2839,11 @@
     "telemetry",
     "kernel",
     "data_sale"
+   ],
+   "android_ids": [
+    "com.avast.android.mobilesecurity",
+    "com.antivirus",
+    "com.symantec.mobilesecurity"
    ]
   },
   {
@@ -2687,6 +2859,9 @@
     "proprietary",
     "telemetry",
     "kernel"
+   ],
+   "android_ids": [
+    "com.wsandroid.suite"
    ]
   },
   {
@@ -2709,6 +2884,11 @@
     "opera",
     "opera-beta",
     "com.opera.Opera"
+   ],
+   "android_ids": [
+    "com.opera.browser",
+    "com.opera.mini.native",
+    "com.opera.gx"
    ]
   },
   {
@@ -2729,6 +2909,9 @@
    "linux_ids": [
     "yandex-browser-stable",
     "yandex-browser-beta"
+   ],
+   "android_ids": [
+    "com.yandex.browser"
    ]
   },
   {
@@ -2745,6 +2928,9 @@
     "proprietary",
     "account",
     "telemetry"
+   ],
+   "android_ids": [
+    "com.grammarly.android.keyboard"
    ]
   },
   {
@@ -2761,6 +2947,9 @@
     "proprietary",
     "account",
     "telemetry"
+   ],
+   "android_ids": [
+    "notion.id"
    ]
   },
   {
@@ -2779,6 +2968,10 @@
    "linux_ids": [
     "teamviewer",
     "com.teamviewer.TeamViewer"
+   ],
+   "android_ids": [
+    "com.teamviewer.teamviewer.market.mobile",
+    "com.teamviewer.quicksupport.market"
    ]
   },
   {
@@ -2797,6 +2990,9 @@
    "linux_ids": [
     "anydesk",
     "com.anydesk.Anydesk"
+   ],
+   "android_ids": [
+    "com.anydesk.anydeskandroid"
    ]
   },
   {
@@ -2812,6 +3008,9 @@
     "proprietary",
     "account",
     "telemetry"
+   ],
+   "android_ids": [
+    "com.evernote"
    ]
   },
   {
@@ -2827,6 +3026,9 @@
     "proprietary",
     "account",
     "telemetry"
+   ],
+   "android_ids": [
+    "com.lastpass.lpandroid"
    ]
   },
   {
@@ -2848,6 +3050,9 @@
     "plexmediaserver",
     "tv.plex.PlexDesktop",
     "plex-media-server"
+   ],
+   "android_ids": [
+    "com.plexapp.android"
    ]
   },
   {
@@ -2866,6 +3071,9 @@
     "proprietary",
     "account",
     "telemetry"
+   ],
+   "android_ids": [
+    "com.apple.android.music"
    ]
   },
   {
