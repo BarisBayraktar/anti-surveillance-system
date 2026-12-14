@@ -373,7 +373,6 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | [GNU Guix](https://guix.gnu.org) | mixed | mixed (distribution) | GNU project, declarative and reproducible, only free software (FSF-endorsed) |
 | [Gentoo](https://www.gentoo.org) | mixed | mixed (distribution) | source-based; you choose every feature with USE flags |
 | [NixOS](https://nixos.org) | mixed | mixed (distribution) | declarative, reproducible configuration with atomic rollbacks |
-| [Ventoy](https://www.ventoy.net) | GPL-3.0-or-later | copyleft | copy any number of ISO images onto one USB stick and pick one at boot: try or install several distributions without reflashing |
 
 <a id="system_tools"></a>
 ## Disk & system tools
@@ -383,6 +382,7 @@ Generated from `catalog/alternatives.json` by `tools/build.py`; the install guar
 | | License | Class | Notes |
 |---|---|---|---|
 | [GParted](https://gparted.org) | GPL-2.0-or-later | copyleft | partition editor: create, resize, move and copy partitions; also as a bootable live USB |
+| [Ventoy](https://www.ventoy.net) | GPL-3.0-or-later | copyleft | copy any number of ISO images onto one USB stick and pick one at boot: try or install several distributions without reflashing |
 | [KDiskMark](https://github.com/JonMagon/KDiskMark) | GPL-3.0-only | copyleft | disk speed benchmark (CrystalDiskMark-style) for GNU/Linux, built on fio |
 | [Stacer](https://github.com/oguzhaninan/Stacer) | GPL-3.0-only | copyleft | GNU/Linux system monitor and cleaner (startup apps, services, caches); unmaintained since 2024 |
 

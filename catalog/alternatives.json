@@ -1333,14 +1333,6 @@
      "note": "declarative, reproducible configuration with atomic rollbacks",
      "pick": true,
      "class": "mixed (distribution)"
-    },
-    {
-     "name": "Ventoy",
-     "url": "https://www.ventoy.net",
-     "license": "GPL-3.0-or-later",
-     "note": "copy any number of ISO images onto one USB stick and pick one at boot: try or install several distributions without reflashing",
-     "class": "copyleft",
-     "pick": true
     }
    ]
   },
@@ -1359,6 +1351,14 @@
      "url": "https://gparted.org",
      "license": "GPL-2.0-or-later",
      "note": "partition editor: create, resize, move and copy partitions; also as a bootable live USB",
+     "class": "copyleft",
+     "pick": true
+    },
+    {
+     "name": "Ventoy",
+     "url": "https://www.ventoy.net",
+     "license": "GPL-3.0-or-later",
+     "note": "copy any number of ISO images onto one USB stick and pick one at boot: try or install several distributions without reflashing",
      "class": "copyleft",
      "pick": true
     },
