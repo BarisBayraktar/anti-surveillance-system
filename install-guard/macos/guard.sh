@@ -46,7 +46,7 @@ for v in cat["vendors"]:
         sug = v.get("suggest", [])
         alts = sorted(c["alternatives"], key=lambda a: (sug.index(a["name"]) if a["name"] in sug else len(sug)))
         lines += [f"   {a['name']}  {a['license']} ({a['class']})" for a in alts[:3]]
-    print(g["title"] + "\t" + v["name"] + "\t" + "\n".join(lines).replace("\\", "\\\\").replace('"', '\\"'))
+    print(g["title"] + "\t" + v["name"] + "\t" + "\n".join(lines))
     break
 PY
 }
@@ -63,11 +63,24 @@ for item in "$HOME/Downloads"/*.{dmg,pkg,app} /Applications/*.app; do
   IFS=$'\t' read -r title vendor _ <<< "$res"
   text=${res#*$'\t'*$'\t'}
 
-  answer=$(osascript -e "button returned of (display dialog \"$text\" \
-      with title \"$title\" with icon caution \
-      buttons {\"Install anyway\", \"Move to Trash\"} default button \"Move to Trash\")" 2>/dev/null)
+  # Text, title and path go in as arguments, never into the script source:
+  # a file name can contain quotes (e.g. from an archive) and would otherwise
+  # become AppleScript code.
+  answer=$(osascript - "$text" "$title" 2>/dev/null <<'AS'
+on run argv
+  set msg to item 1 of argv
+  set ttl to item 2 of argv
+  button returned of (display dialog msg with title ttl with icon caution buttons {"Install anyway", "Move to Trash"} default button "Move to Trash")
+end run
+AS
+)
   if [ "$answer" = "Move to Trash" ]; then
-    osascript -e "tell application \"Finder\" to delete (POSIX file \"$item\" as alias)" >/dev/null
+    osascript - "$item" >/dev/null <<'AS'
+on run argv
+  set f to (POSIX file (item 1 of argv)) as alias
+  tell application "Finder" to delete f
+end run
+AS
     echo "$(date -u +%FT%TZ) trashed  $vendor  $item" >> "$LOG"
   else
     echo "$(date -u +%FT%TZ) allowed  $vendor  $item" >> "$LOG"

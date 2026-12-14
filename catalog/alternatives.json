@@ -1090,7 +1090,7 @@
     {
      "name": "VeraCrypt",
      "url": "https://veracrypt.io",
-     "license": "Apache-2.0 AND TrueCrypt-3.0",
+     "license": "Apache-2.0 AND LicenseRef-TrueCrypt-3.0",
      "note": "encrypted containers, partitions and full-disk (system) encryption with hidden volumes; Windows, macOS, GNU/Linux; parts inherited from TrueCrypt keep the TrueCrypt License",
      "class": "permissive",
      "pick": true

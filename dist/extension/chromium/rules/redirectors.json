@@ -50,21 +50,6 @@
   ]
  },
  {
-  "host": "steamcommunity.com",
-  "path": "/linkfilter/",
-  "params": [
-   "url",
-   "u"
-  ]
- },
- {
-  "host": "linkedin.com",
-  "path": "/safety/go",
-  "params": [
-   "url"
-  ]
- },
- {
   "host": "slack-redir.net",
   "path": "/link",
   "params": [

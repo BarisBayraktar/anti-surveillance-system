@@ -406,7 +406,7 @@ no ads or trackers.
 | | License | Class | Notes |
 |---|---|---|---|
 | [Cryptomator](https://cryptomator.org) ⭐ | GPL-3.0-only | copyleft | encrypted vaults for files you put in any cloud (Nextcloud, Dropbox, Google Drive…); Windows, macOS, GNU/Linux, Android, iOS |
-| [VeraCrypt](https://veracrypt.io) ⭐ | Apache-2.0 AND TrueCrypt-3.0 | permissive | encrypted containers, partitions and full-disk (system) encryption with hidden volumes; Windows, macOS, GNU/Linux; parts inherited from TrueCrypt keep the TrueCrypt License |
+| [VeraCrypt](https://veracrypt.io) ⭐ | Apache-2.0 AND LicenseRef-TrueCrypt-3.0 | permissive | encrypted containers, partitions and full-disk (system) encryption with hidden volumes; Windows, macOS, GNU/Linux; parts inherited from TrueCrypt keep the TrueCrypt License |
 | [GnuPG](https://gnupg.org) ⭐ | GPL-3.0-or-later | copyleft | OpenPGP encryption and signing for files and email, verifies software downloads; command line, ships with most GNU/Linux distributions |
 | [Kleopatra](https://apps.kde.org/kleopatra/) ⭐ | GPL-2.0-or-later | copyleft | graphical key manager and file encrypt/sign/verify for GnuPG; GNU/Linux, and Windows via Gpg4win |
 

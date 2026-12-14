@@ -104,7 +104,7 @@ def ask(text):
         pass
     if not (os.environ.get("DISPLAY") or os.environ.get("WAYLAND_DISPLAY")):
         return None
-    for cmd in ([["zenity", "--question", "--title", "Android install warning", "--width", "520",
+    for cmd in ([["zenity", "--question", "--no-markup", "--title", "Android install warning", "--width", "520",
                   "--text", text, "--ok-label", "Uninstall", "--cancel-label", "Keep"]]
                 if shutil.which("zenity") else []) + \
                ([["kdialog", "--title", "Android install warning", "--warningyesno", text,

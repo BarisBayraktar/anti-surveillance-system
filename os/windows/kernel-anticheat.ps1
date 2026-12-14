@@ -62,9 +62,51 @@ if (($Disable -or $Restore -or $BlockNetwork -or $UnblockNetwork) -and -not ([Se
     throw 'Run elevated to change drivers.'
 }
 
+# ProgramData lets standard users create files in new subfolders, and they own
+# what they create. So a non-admin could plant a backup or script here that
+# this elevated code would then trust. Refuse anything not owned by an
+# administrator (or links), then limit the folder to SYSTEM + Administrators
+# (Users may only read).
+function Protect-StateDir([string]$Dir) {
+    $me = [Security.Principal.WindowsIdentity]::GetCurrent().User.Value
+    $trusted = @('S-1-5-18', 'S-1-5-32-544', $me)
+    if (-not (Test-Path -LiteralPath $Dir)) { New-Item -ItemType Directory -Path $Dir | Out-Null }
+    # A junction here would make Set-Acl below change some other folder.
+    if ((Get-Item -LiteralPath $Dir -Force).Attributes -band [IO.FileAttributes]::ReparsePoint) {
+        throw "$Dir is a link or junction. Check it, delete it, then run again."
+    }
+    # Lock first, check second: once Users can only read, nothing new can
+    # appear between the check and the moment this script trusts the folder.
+    $acl = New-Object Security.AccessControl.DirectorySecurity
+    $acl.SetAccessRuleProtection($true, $false)
+    foreach ($r in @(@('S-1-5-18', 'FullControl'), @('S-1-5-32-544', 'FullControl'), @('S-1-5-32-545', 'ReadAndExecute'))) {
+        $acl.AddAccessRule((New-Object Security.AccessControl.FileSystemAccessRule(
+            (New-Object Security.Principal.SecurityIdentifier $r[0]), $r[1],
+            'ContainerInherit, ObjectInherit', 'None', 'Allow')))
+    }
+    Set-Acl -LiteralPath $Dir -AclObject $acl
+    # Files planted earlier keep their owner (and the owner can always change
+    # their permissions back), so anything not owned by an admin is refused.
+    $items = @(Get-Item -LiteralPath $Dir -Force) + @(Get-ChildItem -LiteralPath $Dir -Recurse -Force)
+    foreach ($i in $items) {
+        if ($i.Attributes -band [IO.FileAttributes]::ReparsePoint) {
+            throw "$($i.FullName) is a link or junction. Check it, delete $Dir, then run again."
+        }
+        $owner = (Get-Acl -LiteralPath $i.FullName).GetOwner([Security.Principal.SecurityIdentifier]).Value
+        if ($trusted -notcontains $owner) {
+            throw "$($i.FullName) is owned by $owner, not an administrator, so it may have been planted. Check it, delete $Dir, then run again."
+        }
+    }
+}
+
+# Only names this script knows and valid start types: the backup is data.
+function Test-Entry($e) { $Known.Contains("$($e.name)") -and "$($e.start)" -match '^[0-4]$' }
+
 if ($Restore) {
     if (-not (Test-Path $Backup)) { throw "No backup at $Backup." }
+    Protect-StateDir $StateDir
     foreach ($e in (Get-Content $Backup -Raw | ConvertFrom-Json)) {
+        if (-not (Test-Entry $e)) { Write-Warning "Skipping unexpected backup entry: $($e.name) = $($e.start)"; continue }
         if ($PSCmdlet.ShouldProcess($e.name, "Restore Start=$($e.start)")) {
             Set-ItemProperty "$RegRoot\$($e.name)" -Name Start -Value $e.start -Type DWord
         }
@@ -132,9 +174,10 @@ if ($BlockNetwork) {
 }
 
 if ($Disable) {
-    New-Item -ItemType Directory -Force -Path $StateDir | Out-Null
+    Protect-StateDir $StateDir
     $prev = @()
-    if (Test-Path $Backup) { $prev = @(Get-Content $Backup -Raw | ConvertFrom-Json) }
+    # (...) makes PowerShell 5.1 enumerate the JSON array before filtering
+    if (Test-Path $Backup) { $prev = @((Get-Content $Backup -Raw | ConvertFrom-Json) | Where-Object { Test-Entry $_ }) }
     foreach ($f in $found | Where-Object Start -ne 4) {
         if ($PSCmdlet.ShouldProcess($f.Name, 'Set Start=4 (disabled)')) {
             if (-not ($prev | Where-Object name -eq $f.Name)) {

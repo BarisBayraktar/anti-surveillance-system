@@ -89,7 +89,7 @@ def ask(text):
         return None
     dialogs = []
     if shutil.which("zenity"):
-        dialogs.append(["zenity", "--question", "--title", "Install warning", "--width", "520",
+        dialogs.append(["zenity", "--question", "--no-markup", "--title", "Install warning", "--width", "520",
                         "--text", text, "--ok-label", "Install anyway", "--cancel-label", "Cancel"])
     if shutil.which("kdialog"):
         dialogs.append(["kdialog", "--title", "Install warning", "--warningyesno", text,

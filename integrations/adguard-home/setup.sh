@@ -8,7 +8,18 @@ set -euo pipefail
 : "${LISTS:=bundle-default}"
 : "${LISTS_BASE:=https://codefloe.com/BarisBayraktar/anti-surveillance-system/raw/branch/main/dist/lists}"
 
-api() { curl -fsS -u "$AGH_USER:$AGH_PASS" -H 'Content-Type: application/json' "$AGH_URL/control/$1" "${@:2}"; }
+case "$AGH_URL" in
+  https://*|http://localhost|http://localhost[:/]*|http://127.*|http://\[::1\]*) ;;
+  *) echo "warning: $AGH_URL is plain http, so the password crosses the network unencrypted" >&2 ;;
+esac
+
+# The credentials go to curl on stdin (-K -), not on its command line, where
+# any local user could read them in the process list.
+q() { local s=${1//\\/\\\\}; s=${s//\"/\\\"}; printf '%s' "${s//$'\n'/\\n}"; }
+api() {
+  printf 'user = "%s:%s"\n' "$(q "$AGH_USER")" "$(q "$AGH_PASS")" |
+    curl -K - -fsS -H 'Content-Type: application/json' "$AGH_URL/control/$1" "${@:2}"
+}
 
 IFS=, read -ra names <<< "$LISTS"
 for n in "${names[@]}"; do

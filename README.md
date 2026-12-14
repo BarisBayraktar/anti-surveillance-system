@@ -23,6 +23,23 @@ reach: apps, OS telemetry, smart TVs and phones.
 What's planned, and what each OS can and can't do: [ROADMAP.md](ROADMAP.md).
 Not sure where to start? See [RECOMMENDED-SOFTWARE.md](RECOMMENDED-SOFTWARE.md).
 
+> **Needs a real audit and test from a human developer.** The security and
+> privacy review so far was AI-assisted, and so was the testing. Nobody has
+> independently audited this code, and parts of it run with admin or root
+> rights. Until someone has, treat it as unreviewed:
+>
+> - **Windows** (`os/windows/*.ps1`, `install-guard/windows/`): the latest
+>   changes (state-folder lock-down, backup allow-lists) have never run, and
+>   not even been parsed by PowerShell.
+> - **macOS** (`os/macos/`, `install-guard/macos/`): never run on a Mac.
+> - **Android** (`os/android/harden.sh`, `install-guard/android/guard.py`):
+>   tested only against a simulated `adb`, never on a real phone.
+> - **GNU/Linux install guard and browser extension**: smoke-tested on one
+>   machine, not reviewed line by line.
+>
+> Read a script before running it, use `-WhatIf` / `--dry-run` first, and
+> please report anything you find (see [CONTRIBUTING.md](CONTRIBUTING.md)).
+
 ## Build
 
 ```sh
@@ -66,8 +83,8 @@ bypass it.
 | Feature (popup switch) | Default | What it does |
 |---|---|---|
 | WebRTC IP-leak protection | on | WebRTC may only use the proxied/default route, so sites can't read your local or real IP behind a VPN |
-| Bounce-redirect unwrapping | on | `google.com/url?q=…`, `l.facebook.com/l.php?u=…`, YouTube, Reddit, Steam, LinkedIn … go straight to the destination ([trackerdb/redirectors.toml](trackerdb/redirectors.toml)) |
-| CNAME-cloaked trackers | on (Firefox) | a "first-party" subdomain whose DNS CNAME points to a tracker (e.g. `metrics.shop.example → …omtrdc.net`) is blocked. Needs Firefox's `dns` API; Chromium has no equivalent |
+| Bounce-redirect unwrapping | on | `google.com/url?q=…`, `l.facebook.com/l.php?u=…`, YouTube, Reddit … go straight to the destination ([trackerdb/redirectors.toml](trackerdb/redirectors.toml)); scam-warning pages such as Steam's link filter are left alone |
+| CNAME-cloaked trackers | on (Firefox) | a "first-party" subdomain whose DNS CNAME points to a tracker (e.g. `metrics.shop.example → …omtrdc.net`) is blocked. Needs Firefox's `dns` API; Chromium has no equivalent. Skipped for proxied requests (Tor, SOCKS), so the lookup never bypasses the proxy's DNS |
 
 The popup shows what was blocked on the current tab and running totals since
 install. **Export for dashboard** saves those totals for `tools/dashboard.py`.
